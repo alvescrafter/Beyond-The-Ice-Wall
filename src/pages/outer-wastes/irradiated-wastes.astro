@@ -1,0 +1,52 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Irradiated Wastes"
+  globe="wastes"
+  breadcrumbs={[{ label: 'Outer Wastes', href: '/outer-wastes' }, { label: 'Irradiated Wastes' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="The Irradiated Wastes"
+    subtitle="Nuclear Hell on Earth"
+    quote="Nobody goes here and lives to tell the tale — where radiation births abominations beyond comprehension."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Irradiated Wastes are exactly what they sound like — the entire expanse is covered in nuclear
+      radiation. You cannot go there. You cannot survive there. You can't even breathe within hundreds of
+      miles of it. <strong>Nobody knows what it looks like</strong> because no one has ever been there and
+      lived to tell the tale.
+    </p>
+
+    <h2>The Creatures</h2>
+    <p>
+      If the sailors are to be believed, creatures of ungodly proportions thrive in these waters. Much like
+      animals exposed to nuclear fallout, the creatures here are <strong>gargantuan with multiple eyes, thousands
+      of wings, and millions of toes and hands</strong>. They're forgotten, old, disgusting, slimy things that
+      have been left to slink back into the irradiated wastes. Everything there is repulsive and not fit to
+      exist. These monsters swim in a nasty sewage water system that the radiation has caused.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Completely irradiated — no human can survive</li>
+      <li><strong>Atmosphere:</strong> Nuclear radiation permeates everything</li>
+      <li><strong>Inhabitants:</strong> Mutated abominations of unimaginable horror</li>
+      <li><strong>Status:</strong> The deadliest place in all of the ice wall lore</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+    { label: 'The Scorched Wastes', href: '/outer-wastes/scorched-wastes', type: 'location' },
+    { label: 'The Sunken Wastes', href: '/outer-wastes/sunken-wastes', type: 'location' },
+  ]} />
+</PageLayout>

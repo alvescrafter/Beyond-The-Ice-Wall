@@ -1,0 +1,70 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Shangri-La — Garden of the Vogel Folk"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Shangri-La' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Shangri-La"
+    subtitle="Garden of the Vogel Folk"
+    quote="Where sapient dinosaurs built peaceful trading societies — Dinotopia made real."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Shangri-La is one of the most famous and detailed lands in the Montaigne Ring. Named after the mythical
+      city from Tibetan legend, it is an idealized place with towering structures, no sickness, and wealth
+      in abundance. The sun always shines bright here, and everything is awesome and cool.
+    </p>
+
+    <h2>The Vogel Folk — Sapient Dinosaurs</h2>
+    <p>
+      The most remarkable inhabitants of Shangri-La are the <strong>Vogel Folk</strong> — a species of
+      sapient dinosaurs. They come from the Pachyrhinosaurus genome and have above-human-level intelligence.
+      These dinosaurs have developed societies, cultures, trading networks, and live in peace and harmony.
+    </p>
+    <p>
+      The history of the Vogel Folk begins with a lineage of Pachycephalosaurus that first attained the spark
+      of sapience over <strong>6 million years ago</strong>. They lived a hunter-gatherer lifestyle, used tools,
+      spoke languages, and explored beyond their homeland. Despite their intelligence and vast time to develop,
+      they never surpassed humans in technological advancement — instead, their societies developed far more
+      gradually and in a different way.
+    </p>
+
+    <h2>The Five Species</h2>
+    <p>
+      Without farmable crops in the valleys, the Vogel Folk maintained themselves as generalized nomadic
+      hunter-gatherers. But the abundance of plant and animal life was so great that they rarely found themselves
+      in conflict for food. Over a million years, they diverged into <strong>five distinct species</strong>,
+      each specialized for their environment:
+    </p>
+    <ul>
+      <li><strong>Valley Dwellers</strong> — Lived in the fertile lakeside valleys, trading with others</li>
+      <li><strong>Coastal Fishers</strong> — Settled along the coasts and lakes, specializing in fishing</li>
+      <li><strong>Forest Managers</strong> — Remained inland, managing the forests</li>
+      <li><strong>Cave Dwellers</strong> — Lived in extensive cave systems, collecting stones and hunting troglodytes</li>
+      <li><strong>Mountain Hunters</strong> — Followed and hunted herds of grazing animals in the desolate mountains</li>
+    </ul>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      Shangri-La is teeming with life and vibrancy. Giant cities exist alongside natural beauty. The mountains
+      between valleys discouraged invasions, fostering trade rather than war. It is, in essence, a real-life
+      Dinotopia — where sapient dinosaurs built peaceful, thriving civilizations.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Horus', href: '/akupara/horus', type: 'location' },
+    { label: 'Xia', href: '/akupara/xia', type: 'location' },
+  ]} />
+</PageLayout>

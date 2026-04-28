@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Serpentes"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Serpentes' }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="The Serpentes"
+    subtitle="Warriors of Tiger's Gate"
+    quote="A tribe of fierce warriors who harvest obsidian claws from the Tiger del Glaciar to forge legendary weapons."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Serpentes are a <strong>warrior tribe</strong> that inhabits Tiger's Gate, the second gate through
+      the Antarctic Ice Wall. They are named for their connection to the sea serpents of Serpent's Gate and
+      their serpentine fighting style. They are among the most dangerous human groups in the ice wall region.
+    </p>
+
+    <h2>Obsidian Weapons</h2>
+    <p>
+      The Serpentes' most distinctive feature is their <strong>obsidian weaponry</strong>. They harvest the
+      obsidian-like claws from dead Tiger del Glaciar and craft them into incredibly sharp, durable weapons.
+      These obsidian blades can cut through steel and never dull. The Serpentes have built their entire
+      warrior culture around these weapons.
+    </p>
+
+    <h2>Warrior Culture</h2>
+    <p>
+      Every Serpentes is trained in combat from childhood. Their fighting style emphasizes speed, precision,
+      and the use of their obsidian weapons. They are feared throughout the ice wall region and few dare to
+      challenge them.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Tiger's Gate", href: '/earth/tigers-gate', type: 'location' },
+    { label: "Serpent's Gate", href: '/earth/serpents-gate', type: 'location' },
+    { label: 'Tiger del Glaciar', href: '/bestiary/tiger-del-glaciar', type: 'creature' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Frozen Wastes"
+  globe="wastes"
+  breadcrumbs={[{ label: 'Outer Wastes', href: '/outer-wastes' }, { label: 'Frozen Wastes' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="The Frozen Wastes"
+    subtitle="Endless Ice & The Spotlight Sea"
+    quote="A neverending expanse of ice — where Cthulhu-like creatures swim beneath a star-lit sea."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Frozen Wastes are a neverending expanse of ice and snow — a completely flat plane with no mountains,
+      no valleys, nothing. Just ice and snow stretching to infinity. This is one of the only wastes that has
+      actually been traveled to and partially mapped, because it lies near the Fortress of Yakub on Patmos.
+    </p>
+
+    <h2>The Spotlight Sea</h2>
+    <p>
+      A group of unnamed sailors sailed beyond Patmos and found an inlet into the frozen expanse. They discovered
+      the <strong>Spotlight Sea</strong> — a gargantuan circular-shaped sea inside the Frozen Wastes. It's called
+      the Spotlight Sea because it is illuminated directly from above, not by a sun, but by a <strong>star</strong>
+      that acts as a spotlight on the murky waters below.
+    </p>
+    <p>
+      The star lit up the water just enough for the sailors to see <strong>dark, strange, eldritch things
+      swimming beneath them</strong>. Cthulhu-esque creatures would peek their heads out of the water. Tentacles
+      undulated beneath the surface. Massive silhouettes of unidentified creatures swam directly below the boat —
+      things that were 30, 40, 50 times bigger than the ship itself.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Completely flat ice and snow, no features whatsoever</li>
+      <li><strong>The Spotlight Sea:</strong> A circular sea illuminated by a star from above</li>
+      <li><strong>Inhabitants:</strong> Eldritch, Cthulhu-like creatures of unimaginable size</li>
+      <li><strong>Temperature:</strong> Beyond freezing — no human can survive here for long</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+    { label: 'The Scorched Wastes', href: '/outer-wastes/scorched-wastes', type: 'location' },
+    { label: 'The Sunken Wastes', href: '/outer-wastes/sunken-wastes', type: 'location' },
+    { label: 'Greater Lamuria', href: '/akupara/greater-lamuria', type: 'location' },
+  ]} />
+</PageLayout>

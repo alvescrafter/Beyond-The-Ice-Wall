@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Croatan"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Croatan' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Croatan"
+    subtitle="The Lost Colony Found"
+    quote="The vanished colonists of Roanoke — found at last in the land of Manurva."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Croatan are the <strong>descendants of the Lost Colony of Roanoke</strong> — the 117 English
+      colonists who vanished from Roanoke Island in 1590, leaving only the word "CROATOAN" carved into
+      a tree. In the Beyond the Ice Wall lore, they somehow made it through the ice wall and settled
+      in <strong>Manurva</strong>, which they renamed Croatan.
+    </p>
+
+    <h2>History</h2>
+    <p>
+      The Lost Colony of Roanoke is one of America's greatest historical mysteries. The colonists, led by
+      John White, were left on Roanoke Island while White returned to England for supplies. When he returned
+      three years later, the colony was abandoned. The only clues were the words "CROATOAN" carved into a
+      tree and "CRO" carved into another.
+    </p>
+
+    <h2>Life in Manurva</h2>
+    <p>
+      The Croatan have adapted to life in Akupara over the centuries. They maintain some English colonial
+      traditions while also adopting local practices. They are one of the few human settlements in Akupara
+      that maintains contact with Earth through secret trade routes.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Manurva', href: '/akupara/manurva', type: 'location' },
+    { label: 'Real-World Legends', href: '/mythology/real-world-legends', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

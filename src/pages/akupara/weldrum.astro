@@ -1,0 +1,56 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Weldrum — Land of Trolls"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Weldrum' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Weldrum"
+    subtitle="Land of Trolls"
+    quote="Where gnomes from Aten came and grew into giants — the land of Destiny Manifest."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Weldrum, nicknamed <strong>Destiny Manifest</strong>, is a sister continent nearly connected to Palibius
+      by a series of archipelagos. Its name directly translates to "the land of trolls," and that's exactly
+      what it is.
+    </p>
+
+    <h2>From Gnomes to Giants</h2>
+    <p>
+      The story of Weldrum is one of the most remarkable in all of Gaia. If you remember the goblins, orcs,
+      and gnomes from Aten in Atlas — they were short and stumpy because Aten didn't have enough natural
+      resources for them to grow fully. Well, a group of these goblins, orcs, and gnomes left Aten, sailed
+      through the Montaigne Ring, and found Weldrum.
+    </p>
+    <p>
+      Weldrum is massively rich in nutrients. The trees are huge, bearing fruits and vegetables. The grass and
+      wheat are plentiful. These small people from Aten found this paradise and <strong>they grew and grew and
+      grew</strong> — and now their descendants are gargantuan behemoths. The people that were short gnomes from
+      Aten came here and became giants. It's literally the perfect place to grow a civilization.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Trees:</strong> Massive, bearing abundant fruits and vegetables</li>
+      <li><strong>Grasslands:</strong> Plentiful wheat and grass</li>
+      <li><strong>Inhabitants:</strong> Giant descendants of Aten's gnomes, orcs, and goblins</li>
+      <li><strong>Atmosphere:</strong> Rich, nutrient-dense, perfect for growth</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Palibius', href: '/akupara/palibius', type: 'location' },
+    { label: 'Aten', href: '/atlas/aten', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>

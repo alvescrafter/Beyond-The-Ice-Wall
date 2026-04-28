@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Sky Caverns"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Sky Caverns' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Sky Caverns"
+    subtitle="Labyrinth of the Glidlings"
+    quote="Where intelligent flying creatures glide through massive stone caverns and catch fish from the rivers below."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Sky Caverns sit at the very top of Akupara — a rocky, mountainous, high and arid place with
+      massive stone structures, columns, gorges, rivers, and mountain ranges. The entirety of the Sky
+      Caverns is referred to by sailors and adventurers as the <strong>Labyrinth of the Glidlings</strong>.
+    </p>
+
+    <h2>The Glidlings</h2>
+    <p>
+      Glidlings are <strong>intelligent flying creatures</strong> — similar to harpies, but less human.
+      They have near-human levels of consciousness but not quite — they can develop societies and live
+      in big communities, but can't reach higher levels of enlightenment like humans. They glide through
+      the big caverns and huge rivers, catch fish, and live in giant caves carved into the stone.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Rocky, mountainous, high and arid with massive stone structures</li>
+      <li><strong>Features:</strong> Columns, gorges, rivers, mountain ranges</li>
+      <li><strong>Inhabitants:</strong> Glidlings — intelligent flying creatures</li>
+      <li><strong>Atmosphere:</strong> Windy, cavernous, labyrinthine</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Sequoia', href: '/akupara/sequoia', type: 'location' },
+    { label: 'Sila & Charybdis', href: '/akupara/sila-charybdis', type: 'location' },
+  ]} />
+</PageLayout>

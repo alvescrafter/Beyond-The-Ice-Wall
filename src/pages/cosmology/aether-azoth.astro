@@ -1,0 +1,86 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+
+const pageData = {
+  title: 'Aether & Azoth',
+  subtitle: 'Matter & Anti-Matter of Reality',
+  quote: 'Where there is Aether, there is normality. Where there is none, madness reigns.',
+  globe: 'cosmology',
+  depthLevel: 4,
+  depthLabel: 'Overview',
+};
+---
+
+<PageLayout
+  title="Aether & Azoth"
+  globe="cosmology"
+  breadcrumbs={[{ label: 'Cosmology', href: '/cosmology' }, { label: 'Aether & Azoth' }]}
+  depthLevel={4}
+  depthLabel="Overview"
+>
+  <HeroSection
+    title="Aether & Azoth"
+    subtitle="Matter & Anti-Matter of Reality"
+    quote="Where there is Aether, there is normality. Where there is none, madness reigns."
+    globe="cosmology"
+  />
+
+  <div class="prose-btiw">
+    <h2>Aether — The Glue of Reality</h2>
+    <p>
+      Aether is the invisible substance that fills the space beyond the planets of Gaia. It is essentially 
+      the glue that holds metaphysical realities together. Aether keeps everything suspended — it maintains 
+      the laws of nature, the fabric of reality, and the stabilization of the physical world.
+    </p>
+    <p>
+      <strong>Aether is more dense at higher elevations</strong>, which means Earth — sitting at the top 
+      of the snowman — has the most Aether. This is why our reality is the most "normal": magic is subdued, 
+      strange phenomena are rare, and the laws of physics generally hold. The occasional unexplained 
+      sighting (Bigfoot, ghosts, etc.) occurs because even on Earth, Aether doesn't perfectly contain 
+      everything.
+    </p>
+    <p>
+      As you descend through Atlas and into Akupara, Aether thins. With less Aether:
+    </p>
+    <ul>
+      <li>The laws of nature and the fabric of reality mean less</li>
+      <li>Magic, strange effects, and weird plants and animals become more common</li>
+      <li>Psychic communications, palm readings, future-telling, and soothsaying become more realistic</li>
+      <li>Projections, ghosts, and ethereal beings can exist more freely</li>
+      <li>Gravity, light, and reality stabilization are directly affected</li>
+    </ul>
+
+    <h2>Azoth — The Anti-Aether</h2>
+    <p>
+      Azoth is the exact opposite of Aether — the <strong>anti-aether</strong>. While Aether stabilizes 
+      and constrains, Azoth flows through all matter as a power source, an energy, a life force. It is 
+      in very high concentration at the very center of Earth, specifically in <strong>Agartha</strong>.
+    </p>
+    <p>
+      Azoth gives people energy, life force, and power. Aether limits that magic and infinity. The two 
+      substances are locked in a <strong>cosmic battle</strong> for power and domination — think of it 
+      as matter and antimatter. They are always dueling, and their interplay determines how much magic 
+      is visible versus hidden in any given region of Gaia.
+    </p>
+
+    <h2>The Aether Gradient</h2>
+    <p>
+      The Aether density gradient is the key to understanding why each globe feels so different:
+    </p>
+    <ul>
+      <li><strong>Earth (High Aether)</strong> — Reality is stable. Physics works. Magic is hidden. Strange things happen but not enough to cause alarm.</li>
+      <li><strong>Atlas (Moderate Aether)</strong> — Reality begins to fray. Strange creatures exist. Some magic is visible. Cultures are more eccentric.</li>
+      <li><strong>Akupara (Minimal Aether)</strong> — Reality is a suggestion. Magic flows freely. Gods and deities walk openly. Nothing makes conventional sense.</li>
+      <li><strong>The Wastes (No Aether)</strong> — No rules. No reality. Eldritch horrors. Infinite extremes. The domain of the incomprehensible.</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Gaia', href: '/cosmology/gaia', type: 'location' },
+    { label: 'The Wastes', href: '/cosmology/the-wastes', type: 'location' },
+    { label: 'Atlas', href: '/atlas', type: 'location' },
+    { label: 'Akupara', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>

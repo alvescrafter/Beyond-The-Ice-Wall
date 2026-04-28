@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Palibius — The Psychonaut's Oasis"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Palibius' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Palibius"
+    subtitle="The Psychonaut's Oasis"
+    quote="Where everything is a trip — angels, demons, and gods walk freely, and the land itself is warped."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Palibius, known as the <strong>Psychonaut's Oasis</strong>, is a continent where everything is like a
+      gigantic psychedelic trip. The word "psychonaut" refers to the altered state of consciousness that humans
+      attempt to reach through deep meditation or substances — and Palibius is exactly that, but real.
+    </p>
+
+    <h2>The Land Itself</h2>
+    <p>
+      Everything is colorful. Large plants emit glowing textures. There are swirls in the sky. The land itself
+      is almost a drug. Colorful creatures with billions of wings and eyeballs float through the skies. Magic
+      is very prevalent here — spells exist in the open. Entities of the ethereal realm walk freely. <strong>Angels,
+      demons, and gods literally just walk around</strong>. The land is warped and glitchy, the sky is colorful
+      and non-real. Flying creatures can walk right through solid objects. Nothing makes sense, yet at the same
+      time, everything makes sense.
+    </p>
+
+    <h2>Proximity to the Scorched Wastes</h2>
+    <p>
+      On the left side of Palibius lies the <strong>Scorched Wastes</strong> — one of the outer wastes that
+      borders Akupara. This proximity to the wastes may explain why reality is so thin here.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Atmosphere:</strong> Psychedelic, colorful, reality-bending</li>
+      <li><strong>Inhabitants:</strong> Angels, demons, deities, ethereal entities walking openly</li>
+      <li><strong>Magic:</strong> Free-flowing, spells exist in the open</li>
+      <li><strong>Physical Laws:</strong> Warped and glitchy — creatures walk through solid objects</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Weldrum', href: '/akupara/weldrum', type: 'location' },
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>

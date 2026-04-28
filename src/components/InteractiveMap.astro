@@ -1,0 +1,304 @@
+---
+// InteractiveMap.astro — Leaflet.js interactive map with HD map overlay and clickable markers
+---
+
+<div id="btiw-map" class="w-full rounded-lg overflow-hidden border border-navy-700/50" style="height: 70vh; min-height: 500px;"></div>
+
+<!-- Leaflet CSS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<style>
+  /* Custom map styles */
+  #btiw-map :global(.leaflet-container) {
+    background: #0a0e1a;
+  }
+  
+  #btiw-map :global(.leaflet-popup-content-wrapper) {
+    background: #1a2240;
+    color: #f5f0e8;
+    border: 1px solid #253058;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  }
+  
+  #btiw-map :global(.leaflet-popup-tip) {
+    background: #1a2240;
+  }
+  
+  #btiw-map :global(.leaflet-popup-content) {
+    margin: 12px 16px;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  #btiw-map :global(.leaflet-popup-content h3) {
+    font-family: 'Cinzel', serif;
+    color: #f5f0e8;
+    margin: 0 0 6px 0;
+    font-size: 16px;
+  }
+  
+  #btiw-map :global(.leaflet-popup-content p) {
+    color: #d4c4a0;
+    margin: 0 0 8px 0;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  
+  #btiw-map :global(.leaflet-popup-content a) {
+    color: #60a5fa;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  #btiw-map :global(.leaflet-popup-content a:hover) {
+    color: #93c5fd;
+    text-decoration: underline;
+  }
+  
+  #btiw-map :global(.leaflet-control-zoom a) {
+    background: #1a2240 !important;
+    color: #f5f0e8 !important;
+    border-color: #253058 !important;
+  }
+  
+  #btiw-map :global(.leaflet-control-zoom a:hover) {
+    background: #253058 !important;
+  }
+  
+  #btiw-map :global(.leaflet-control-attribution) {
+    background: rgba(10, 14, 26, 0.8) !important;
+    color: #bfa87a !important;
+    font-size: 10px !important;
+  }
+  
+  #btiw-map :global(.leaflet-control-attribution a) {
+    color: #60a5fa !important;
+  }
+
+  /* Custom marker styles */
+  .map-marker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-size: 14px;
+    line-height: 1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+  
+  .map-marker:hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+  }
+  
+  .marker-earth { background: #3b82f6; }
+  .marker-atlas { background: #8b5cf6; }
+  .marker-akupara { background: #f97316; }
+  .marker-wastes { background: #ef4444; }
+  .marker-cosmology { background: #a78bfa; }
+  .marker-gate { background: #60a5fa; border: 2px solid #93c5fd; }
+</style>
+
+<script>
+  import L from 'leaflet';
+  
+  // Wait for DOM
+  document.addEventListener('DOMContentLoaded', () => {
+    const mapContainer = document.getElementById('btiw-map');
+    if (!mapContainer) return;
+    
+    // Create the map with no default baselayer
+    const map = L.map('btiw-map', {
+      center: [0, 0],
+      zoom: 2,
+      minZoom: 1,
+      maxZoom: 8,
+      zoomSnap: 0.5,
+      zoomDelta: 0.5,
+      wheelPxPerZoomLevel: 120,
+      maxBounds: [[-100, -200], [100, 200]],
+      maxBoundsViscosity: 0.8,
+      attributionControl: true,
+    });
+    
+    // Load the HD map image as an image overlay
+    // The map image bounds - adjust these to match the actual map dimensions
+    const imageBounds: L.LatLngBoundsExpression = [[-90, -180], [90, 180]];
+    
+    // Try to load the map image
+    const mapImage = new Image();
+    mapImage.onload = () => {
+      // Calculate proper bounds based on image aspect ratio
+      const aspectRatio = mapImage.naturalWidth / mapImage.naturalHeight;
+      const height = 180;
+      const width = height * aspectRatio;
+      const bounds: L.LatLngBoundsExpression = [[-height/2, -width/2], [height/2, width/2]];
+      
+      L.imageOverlay('/images/btiw-map.webp', bounds, {
+        opacity: 1,
+        interactive: false,
+      }).addTo(map);
+      
+      map.fitBounds(bounds);
+    };
+    mapImage.onerror = () => {
+      // If image fails to load, show a placeholder message
+      const bounds: L.LatLngBoundsExpression = [[-90, -180], [90, 180]];
+      L.imageOverlay('/images/btiw-map.webp', bounds, {
+        opacity: 1,
+      }).addTo(map);
+    };
+    mapImage.src = '/images/btiw-map.webp';
+    
+    // Define marker locations with coordinates on the map
+    // These are approximate positions on the BTIW map
+    interface MarkerData {
+      name: string;
+      lat: number;
+      lng: number;
+      type: 'earth' | 'atlas' | 'akupara' | 'wastes' | 'cosmology' | 'gate';
+      description: string;
+      href: string;
+      emoji: string;
+    }
+    
+    const markers: MarkerData[] = [
+      // Earth / Ice Wall Gates
+      { name: "Sentinel's Gate", lat: -55, lng: -20, type: 'gate', description: 'First gate through the Ice Wall — home of the Cinti and Sentinel Penguins', href: '/earth/sentinels-gate', emoji: '🐧' },
+      { name: "Tiger's Gate", lat: -50, lng: 10, type: 'gate', description: 'Second gate — home of the Tiger del Glaciar and Serpentes tribe', href: '/earth/tigers-gate', emoji: '🐅' },
+      { name: "Serpent's Gate", lat: -48, lng: 40, type: 'gate', description: 'Third gate — waters of giant sea serpents', href: '/earth/serpents-gate', emoji: '🐍' },
+      { name: "Leviathan's Gate", lat: -52, lng: 70, type: 'gate', description: 'Fourth gate — home of mosasaurs and leviathans', href: '/earth/leviathans-gate', emoji: '🐋' },
+      
+      // Atlas Continents
+      { name: 'Thoth', lat: -20, lng: -60, type: 'atlas', description: 'The Nomad Continent — moves in a 1500-year rotation', href: '/atlas/thoth', emoji: '🏜️' },
+      { name: 'Men-Nevice', lat: -15, lng: -40, type: 'atlas', description: 'Isles of Deception — where plants are animals and animals are plants', href: '/atlas/men-nevice', emoji: '🌿' },
+      { name: 'The Avalons', lat: -10, lng: -20, type: 'atlas', description: 'Nexus of Fantasies — founded by Camelot', href: '/atlas/avalons', emoji: '🏰' },
+      { name: 'Arthornia', lat: -5, lng: -50, type: 'atlas', description: 'Land of Arthur — Merlin and Neanderthal natives', href: '/atlas/arthornia', emoji: '⚔️' },
+      { name: 'Dazbogga', lat: -25, lng: -30, type: 'atlas', description: 'Crystal Islands — glowing crystalline rock and ancient ruins', href: '/atlas/dazbogga', emoji: '💎' },
+      { name: 'Islands of the Blessed', lat: -18, lng: -10, type: 'atlas', description: 'Where plants grow in days', href: '/atlas/islands-of-the-blessed', emoji: '🌴' },
+      { name: 'Kerva-Kabola', lat: -30, lng: -55, type: 'atlas', description: 'Land of the Lizards — giant reptiles and the Nashivoyo', href: '/atlas/kerva-kabola', emoji: '🦎' },
+      { name: 'Patacia', lat: -35, lng: -35, type: 'atlas', description: 'Land of Dinosaurs — armored sauropods and Ottoman explorers', href: '/atlas/patacia', emoji: '🦕' },
+      { name: 'Zura', lat: -22, lng: -45, type: 'atlas', description: "God's Deception — reality distortion", href: '/atlas/zura', emoji: '🌀' },
+      { name: 'Germania', lat: -12, lng: -35, type: 'atlas', description: 'Land of Pairs — everything doubled, Zoad beings', href: '/atlas/germania', emoji: '👥' },
+      { name: 'Dishipasu', lat: -28, lng: -15, type: 'atlas', description: 'Prison Islands — hazards and Mosenosins', href: '/atlas/dishipasu', emoji: '⛓️' },
+      { name: 'Xenonia', lat: -32, lng: -25, type: 'atlas', description: 'Land of the Blemier — headless warriors', href: '/atlas/xenonia', emoji: '👹' },
+      { name: 'Aten', lat: -8, lng: -55, type: 'atlas', description: 'Grand Orchestra — singing birds, gnomes, orcs, goblins', href: '/atlas/aten', emoji: '🎵' },
+      
+      // Akupara Continents
+      { name: 'Abrais', lat: 15, lng: -50, type: 'akupara', description: 'Glowing Isles — Shamir, Red King, Monopods', href: '/akupara/abrais', emoji: '✨' },
+      { name: 'Xia', lat: 20, lng: -30, type: 'akupara', description: 'Palace of Jade Dragons — Jade Emperor, Suminites', href: '/akupara/xia', emoji: '🐉' },
+      { name: 'Visania', lat: 25, lng: -15, type: 'akupara', description: 'Kingdom of Prester John — Nubians, harpies', href: '/akupara/visania', emoji: '👑' },
+      { name: 'Palibius', lat: 10, lng: -40, type: 'akupara', description: "Psychonaut's Oasis — psychedelic trip land", href: '/akupara/palibius', emoji: '🍄' },
+      { name: 'Weldrum', lat: 30, lng: -55, type: 'akupara', description: 'Land of Trolls — gnomes grew into giants', href: '/akupara/weldrum', emoji: '🧌' },
+      { name: 'Shangri-La', lat: 5, lng: -25, type: 'akupara', description: 'Garden of Vogel Folk — sapient dinosaurs', href: '/akupara/shangri-la', emoji: '🦖' },
+      { name: 'Garnia', lat: 35, lng: -35, type: 'akupara', description: 'Lost World — human-animal hybrids', href: '/akupara/garnia', emoji: '🦁' },
+      { name: 'Amanra', lat: 40, lng: -20, type: 'akupara', description: 'Stronghold of Nephilim — biblical giants', href: '/akupara/amanra', emoji: '⚔️' },
+      { name: 'Eden', lat: 8, lng: -60, type: 'akupara', description: 'The Garden — biblical Garden of Eden', href: '/akupara/eden', emoji: '🍎' },
+      { name: 'Greater Lamuria', lat: 12, lng: -10, type: 'akupara', description: 'Fertile Graveyard — Lemuria, Yakub/Patmos', href: '/akupara/greater-lamuria', emoji: '💀' },
+      { name: 'Sequoia', lat: 45, lng: -45, type: 'akupara', description: 'Forest of Giants — thousands-of-feet-tall trees', href: '/akupara/sequoia', emoji: '🌲' },
+      { name: 'Horus', lat: 18, lng: -5, type: 'akupara', description: 'Great Pillar — central lake, island chains', href: '/akupara/horus', emoji: '🏛️' },
+      { name: 'Sila & Charybdis', lat: 22, lng: 5, type: 'akupara', description: 'Home of Harpies — Greek myth', href: '/akupara/sila-charybdis', emoji: '🦅' },
+      { name: 'Draconic Isles', lat: 50, lng: -30, type: 'akupara', description: 'Lair of Dragons — fireworms, wyverns, living fire', href: '/akupara/draconic-isles', emoji: '🔥' },
+      { name: 'Sky Caverns', lat: 55, lng: -15, type: 'akupara', description: 'Labyrinth of Glidlings — intelligent flying creatures', href: '/akupara/sky-caverns', emoji: '🦇' },
+      { name: 'Oracula', lat: 28, lng: 10, type: 'akupara', description: 'Land of Prophets — déjà vu, Nostradamus', href: '/akupara/oracula', emoji: '🔮' },
+      { name: 'Montaigne Ring', lat: -5, lng: -35, type: 'akupara', description: 'Barrier between Atlas and Akupara', href: '/akupara/montaigne-ring', emoji: '⛰️' },
+      { name: 'Shambala', lat: -2, lng: -40, type: 'akupara', description: 'Gates to Agartha — massive caverns', href: '/akupara/shambala', emoji: '🕳️' },
+      
+      // Outer Wastes
+      { name: 'Frozen Wastes', lat: 60, lng: -80, type: 'wastes', description: 'Spotlight Sea, eldritch creatures', href: '/outer-wastes/frozen-wastes', emoji: '🧊' },
+      { name: 'Scorched Wastes', lat: 65, lng: -60, type: 'wastes', description: 'City of Iram, infinite desert', href: '/outer-wastes/scorched-wastes', emoji: '🏜️' },
+      { name: 'Sunken Wastes', lat: 70, lng: -40, type: 'wastes', description: 'Lovecraftian marshes, half-fish humanoids', href: '/outer-wastes/sunken-wastes', emoji: '🌊' },
+      { name: 'Irradiated Wastes', lat: 75, lng: -20, type: 'wastes', description: 'Nuclear radiation, mutated abominations', href: '/outer-wastes/irradiated-wastes', emoji: '☢️' },
+      { name: 'Titanic Forest', lat: 80, lng: 0, type: 'wastes', description: 'Mountain-sized petrified tree stumps', href: '/outer-wastes/titanic-forest', emoji: '🌳' },
+      { name: 'Asgard & Valhalla', lat: 85, lng: 20, type: 'wastes', description: 'Norse realms — Hyperborea, Valhalla', href: '/outer-wastes/asgard-valhalla', emoji: '⚡' },
+      { name: 'Volcanic Wastes', lat: 70, lng: 40, type: 'wastes', description: 'Rivers of lava, draconic creatures', href: '/outer-wastes/volcanic-wastes', emoji: '🌋' },
+    ];
+    
+    // Color mapping for marker types
+    const typeColors: Record<string, string> = {
+      earth: '#3b82f6',
+      atlas: '#8b5cf6',
+      akupara: '#f97316',
+      wastes: '#ef4444',
+      cosmology: '#a78bfa',
+      gate: '#60a5fa',
+    };
+    
+    // Create markers
+    markers.forEach((marker) => {
+      const markerColor = typeColors[marker.type] || '#8b5cf6';
+      
+      const icon = L.divIcon({
+        className: '',
+        html: `<div class="map-marker marker-${marker.type}" title="${marker.name}">${marker.emoji}</div>`,
+        iconSize: [28, 28],
+        iconAnchor: [14, 14],
+        popupAnchor: [0, -16],
+      });
+      
+      const popupContent = `
+        <div>
+          <h3>${marker.name}</h3>
+          <p>${marker.description}</p>
+          <a href="${marker.href}">Explore →</a>
+        </div>
+      `;
+      
+      L.marker([marker.lat, marker.lng], { icon })
+        .addTo(map)
+        .bindPopup(popupContent, {
+          maxWidth: 250,
+          className: '',
+        });
+    });
+    
+    // Add a legend control
+    const legend = L.control({ position: 'bottomright' });
+    legend.onAdd = () => {
+      const div = L.DomUtil.create('div', 'map-legend');
+      div.style.background = 'rgba(10, 14, 26, 0.9)';
+      div.style.padding = '10px 14px';
+      div.style.borderRadius = '8px';
+      div.style.border = '1px solid #253058';
+      div.style.color = '#f5f0e8';
+      div.style.fontFamily = "'Inter', sans-serif";
+      div.style.fontSize = '12px';
+      div.style.lineHeight = '1.8';
+      
+      const items = [
+        { label: 'Ice Wall Gates', color: '#60a5fa' },
+        { label: 'Atlas', color: '#8b5cf6' },
+        { label: 'Akupara', color: '#f97316' },
+        { label: 'Outer Wastes', color: '#ef4444' },
+      ];
+      
+      div.innerHTML = `<strong style="font-family: 'Cinzel', serif; font-size: 13px;">Legend</strong><br/>` +
+        items.map(item => 
+          `<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${item.color};margin-right:6px;vertical-align:middle;"></span>${item.label}<br/>`
+        ).join('');
+      
+      return div;
+    };
+    legend.addTo(map);
+    
+    // Add a title control
+    const title = L.control({ position: 'topleft' });
+    title.onAdd = () => {
+      const div = L.DomUtil.create('div', 'map-title');
+      div.style.background = 'rgba(10, 14, 26, 0.9)';
+      div.style.padding = '8px 14px';
+      div.style.borderRadius = '8px';
+      div.style.border = '1px solid #253058';
+      div.style.color = '#f5f0e8';
+      div.style.fontFamily = "'Cinzel', serif";
+      div.style.fontSize = '14px';
+      div.innerHTML = '🗺️ Beyond the Ice Wall — Interactive Map';
+      return div;
+    };
+    title.addTo(map);
+  });
+</script>

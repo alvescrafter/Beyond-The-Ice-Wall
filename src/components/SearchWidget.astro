@@ -1,0 +1,232 @@
+---
+// SearchWidget.astro — Pagefind-powered full-text search
+---
+
+<div id="search-container" class="relative">
+  <button 
+    id="search-toggle" 
+    class="flex items-center gap-2 px-3 py-2 rounded-lg bg-navy-800/50 border border-navy-700/50 text-parchment-300 hover:text-parchment-100 hover:border-navy-600/50 transition-colors text-sm w-full"
+    aria-label="Search the encyclopedia"
+  >
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+    </svg>
+    <span>Search the encyclopedia...</span>
+    <kbd class="ml-auto text-xs bg-navy-700/50 px-1.5 py-0.5 rounded text-parchment-400 border border-navy-600/50">Ctrl+K</kbd>
+  </button>
+</div>
+
+<!-- Search Modal -->
+<div id="search-modal" class="fixed inset-0 z-50 hidden">
+  <div class="absolute inset-0 bg-navy-950/80 backdrop-blur-sm" id="search-backdrop"></div>
+  <div class="relative max-w-2xl mx-auto mt-20 px-4">
+    <div class="bg-navy-900 border border-navy-700/50 rounded-xl shadow-2xl overflow-hidden">
+      <!-- Search Input -->
+      <div class="flex items-center gap-3 px-4 py-3 border-b border-navy-700/50">
+        <svg class="w-5 h-5 text-parchment-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <input 
+          id="search-input" 
+          type="text" 
+          placeholder="Search continents, creatures, peoples, mythology..." 
+          class="flex-1 bg-transparent text-parchment-100 placeholder-parchment-400 outline-none text-base"
+          autocomplete="off"
+        />
+        <kbd class="text-xs bg-navy-700/50 px-1.5 py-0.5 rounded text-parchment-400 border border-navy-600/50 cursor-pointer" id="search-close-kbd">ESC</kbd>
+      </div>
+      
+      <!-- Filters -->
+      <div class="flex gap-2 px-4 py-2 border-b border-navy-700/50 overflow-x-auto">
+        <button class="search-filter active text-xs px-2.5 py-1 rounded-full bg-ice-blue-500/20 text-ice-blue-400 border border-ice-blue-500/30 whitespace-nowrap" data-filter="all">All</button>
+        <button class="search-filter text-xs px-2.5 py-1 rounded-full bg-navy-800 text-parchment-400 border border-navy-700/50 whitespace-nowrap" data-filter="earth">🌍 Earth</button>
+        <button class="search-filter text-xs px-2.5 py-1 rounded-full bg-navy-800 text-parchment-400 border border-navy-700/50 whitespace-nowrap" data-filter="atlas">🗺️ Atlas</button>
+        <button class="search-filter text-xs px-2.5 py-1 rounded-full bg-navy-800 text-parchment-400 border border-navy-700/50 whitespace-nowrap" data-filter="akupara">🐢 Akupara</button>
+        <button class="search-filter text-xs px-2.5 py-1 rounded-full bg-navy-800 text-parchment-400 border border-navy-700/50 whitespace-nowrap" data-filter="wastes">💀 Wastes</button>
+        <button class="search-filter text-xs px-2.5 py-1 rounded-full bg-navy-800 text-parchment-400 border border-navy-700/50 whitespace-nowrap" data-filter="bestiary">🐉 Bestiary</button>
+        <button class="search-filter text-xs px-2.5 py-1 rounded-full bg-navy-800 text-parchment-400 border border-navy-700/50 whitespace-nowrap" data-filter="peoples">👥 Peoples</button>
+        <button class="search-filter text-xs px-2.5 py-1 rounded-full bg-navy-800 text-parchment-400 border border-navy-700/50 whitespace-nowrap" data-filter="mythology">📜 Mythology</button>
+      </div>
+      
+      <!-- Results -->
+      <div id="search-results" class="max-h-96 overflow-y-auto p-2">
+        <div class="text-center py-8 text-parchment-400 text-sm">
+          Type to search across the entire encyclopedia...
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .search-filter.active {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+    border-color: rgba(59, 130, 246, 0.3);
+  }
+  
+  .search-result-item {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    transition: background 0.15s;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  
+  .search-result-item:hover {
+    background: rgba(26, 34, 64, 0.8);
+  }
+  
+  .search-result-item mark {
+    background: rgba(59, 130, 246, 0.3);
+    color: #93c5fd;
+    border-radius: 2px;
+    padding: 0 2px;
+  }
+</style>
+
+<script>
+  // Pagefind search integration
+  let pagefindSearch: any = null;
+  let currentFilter = 'all';
+  
+  async function initPagefind() {
+    // @ts-ignore - Pagefind is loaded at runtime
+    if (typeof pagefind !== 'undefined') {
+      // @ts-ignore
+      pagefindSearch = await pagefind.init();
+    }
+  }
+  
+  async function performSearch(query: string) {
+    const resultsContainer = document.getElementById('search-results');
+    if (!resultsContainer) return;
+    
+    if (!query.trim()) {
+      resultsContainer.innerHTML = '<div class="text-center py-8 text-parchment-400 text-sm">Type to search across the entire encyclopedia...</div>';
+      return;
+    }
+    
+    if (!pagefindSearch) {
+      resultsContainer.innerHTML = '<div class="text-center py-8 text-parchment-400 text-sm">Search index loading... please try again in a moment.</div>';
+      return;
+    }
+    
+    try {
+      const search = await pagefindSearch(query);
+      const results = await Promise.all(search.results.slice(0, 10).map((r: any) => r.data()));
+      
+      if (results.length === 0) {
+        resultsContainer.innerHTML = `<div class="text-center py-8 text-parchment-400 text-sm">No results found for "${query}"</div>`;
+        return;
+      }
+      
+      resultsContainer.innerHTML = results.map((result: any) => {
+        // Determine the section from the URL
+        const url = result.url || '';
+        let section = 'General';
+        let sectionColor = 'text-parchment-400';
+        
+        if (url.includes('/earth/')) { section = 'Earth'; sectionColor = 'text-ice-blue-400'; }
+        else if (url.includes('/atlas/')) { section = 'Atlas'; sectionColor = 'text-aether-400'; }
+        else if (url.includes('/akupara/')) { section = 'Akupara'; sectionColor = 'text-ember-400'; }
+        else if (url.includes('/outer-wastes/')) { section = 'Wastes'; sectionColor = 'text-waste-400'; }
+        else if (url.includes('/bestiary/')) { section = 'Bestiary'; sectionColor = 'text-aether-400'; }
+        else if (url.includes('/peoples/')) { section = 'Peoples'; sectionColor = 'text-ember-400'; }
+        else if (url.includes('/mythology/')) { section = 'Mythology'; sectionColor = 'text-aether-300'; }
+        else if (url.includes('/cosmology/')) { section = 'Cosmology'; sectionColor = 'text-aether-300'; }
+        
+        // Apply filter
+        if (currentFilter !== 'all') {
+          const filterMap: Record<string, string> = {
+            earth: '/earth/',
+            atlas: '/atlas/',
+            akupara: '/akupara/',
+            wastes: '/outer-wastes/',
+            bestiary: '/bestiary/',
+            peoples: '/peoples/',
+            mythology: '/mythology/',
+          };
+          const filterPath = filterMap[currentFilter];
+          if (filterPath && !url.includes(filterPath)) return '';
+        }
+        
+        return `
+          <a href="${result.url}" class="search-result-item">
+            <div class="flex items-center gap-2 mb-1">
+              <span class="text-xs ${sectionColor} font-medium">${section}</span>
+            </div>
+            <div class="text-parchment-100 text-sm font-medium mb-1">${result.meta?.title || 'Untitled'}</div>
+            <div class="text-parchment-400 text-xs line-clamp-2">${result.excerpt || ''}</div>
+          </a>
+        `;
+      }).filter(Boolean).join('');
+      
+      if (!resultsContainer.innerHTML.trim()) {
+        resultsContainer.innerHTML = `<div class="text-center py-8 text-parchment-400 text-sm">No results found for "${query}" in this category</div>`;
+      }
+    } catch (e) {
+      resultsContainer.innerHTML = '<div class="text-center py-8 text-parchment-400 text-sm">Search error. Please try again.</div>';
+    }
+  }
+  
+  // Modal controls
+  const searchToggle = document.getElementById('search-toggle');
+  const searchModal = document.getElementById('search-modal');
+  const searchBackdrop = document.getElementById('search-backdrop');
+  const searchInput = document.getElementById('search-input');
+  const searchCloseKbd = document.getElementById('search-close-kbd');
+  
+  function openSearch() {
+    if (searchModal) {
+      searchModal.classList.remove('hidden');
+      searchInput?.focus();
+      initPagefind();
+    }
+  }
+  
+  function closeSearch() {
+    if (searchModal) {
+      searchModal.classList.add('hidden');
+      if (searchInput) searchInput.value = '';
+    }
+  }
+  
+  searchToggle?.addEventListener('click', openSearch);
+  searchBackdrop?.addEventListener('click', closeSearch);
+  searchCloseKbd?.addEventListener('click', closeSearch);
+  
+  // Keyboard shortcuts
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+      e.preventDefault();
+      openSearch();
+    }
+    if (e.key === 'Escape') {
+      closeSearch();
+    }
+  });
+  
+  // Search input with debounce
+  let debounceTimer: ReturnType<typeof setTimeout>;
+  searchInput?.addEventListener('input', (e) => {
+    const target = e.target as HTMLInputElement;
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => {
+      performSearch(target.value);
+    }, 300);
+  });
+  
+  // Filter buttons
+  document.querySelectorAll('.search-filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.search-filter').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentFilter = (btn as HTMLElement).dataset.filter || 'all';
+      if (searchInput?.value) {
+        performSearch(searchInput.value);
+      }
+    });
+  });
+</script>

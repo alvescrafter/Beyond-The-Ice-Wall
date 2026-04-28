@@ -1,0 +1,31 @@
+---
+export interface Props {
+  level: number; // 0-4: 4=most aether (Earth/normal), 0=least aether (Wastes/eldritch)
+  label?: string;
+}
+
+const { level = 4, label = 'Earth' } = Astro.props;
+
+const levelConfig: Record<number, { color: string; bgColor: string; description: string; width: string }> = {
+  4: { color: 'text-ice-blue-400', bgColor: 'bg-ice-blue-500', description: 'High Aether — Reality Stabilized', width: 'w-full' },
+  3: { color: 'text-aether-300', bgColor: 'bg-aether-400', description: 'Moderate Aether — Slight Distortion', width: 'w-3/4' },
+  2: { color: 'text-aether-400', bgColor: 'bg-aether-500', description: 'Low Aether — Magic Prevalent', width: 'w-1/2' },
+  1: { color: 'text-ember-400', bgColor: 'bg-ember-500', description: 'Minimal Aether — Esoteric & Strange', width: 'w-1/4' },
+  0: { color: 'text-waste-400', bgColor: 'bg-waste-500', description: 'No Aether — Eldritch & Unknowable', width: 'w-[10%]' },
+};
+
+const config = levelConfig[level] || levelConfig[4];
+---
+
+<div class="card p-4">
+  <div class="flex items-center justify-between mb-2">
+    <h3 class="font-display text-parchment-100 text-xs uppercase tracking-wider">Aether Density</h3>
+    <span class={`text-xs font-medium ${config.color}`}>{label}</span>
+  </div>
+  
+  <div class="h-2 rounded-full bg-navy-800 overflow-hidden">
+    <div class={`h-full rounded-full ${config.bgColor} ${config.width} transition-all duration-700`}></div>
+  </div>
+  
+  <p class="text-parchment-400 text-xs mt-2">{config.description}</p>
+</div>

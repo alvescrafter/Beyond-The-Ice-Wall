@@ -1,0 +1,67 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Blemier"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'The Blemier' }]}
+  depthLevel={2}
+  depthLabel="Atlas/Akupara"
+>
+  <HeroSection
+    title="The Blemier"
+    subtitle="The Headless Warriors"
+    quote="Born from centuries of decapitation — headless beings with faces on their torsos and bone plates for armor."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Blemier are among the most iconic creatures in the Beyond the Ice Wall lore. They are <strong>headless
+      sapient beings</strong> — their facial features (eyes, mouth, nose) are located on their torso where a
+      head would normally connect. They are physically imposing: very muscular, tall, and covered in bone plates
+      that protect their weak spots.
+    </p>
+
+    <h2>Origin</h2>
+    <p>
+      The Blemier were created by <strong>Spath</strong>, an enigmatic and powerful being who came to Xenonia
+      around 1200 BC and attempted to rule with an iron fist. His primary method of control was torture and
+      decapitation. Over decades and centuries of beheadings, the population evolved — <strong>they literally
+      adapted to not need heads</strong>. Their faces migrated to their torsos, and they developed bone plates
+      to protect their vulnerable areas.
+    </p>
+    <p>
+      Spath eventually realized he had created something he couldn't control and fled. The Blemier then defeated
+      the remaining "head people" and took control of Xenonia.
+    </p>
+
+    <h2>Real-World Connection</h2>
+    <p>
+      Blemier are based on early human history accounts of <strong>Blemmyes</strong> — desert people that were
+      cataloged by ancient explorers as having no heads, with their facial features on their chests. These
+      accounts appear in multiple historical sources from antiquity.
+    </p>
+
+    <h2>Variants</h2>
+    <ul>
+      <li><strong>Zura Blemier</strong> — Found in Zura (Atlas); sapient creatures that add to God's Deception</li>
+      <li><strong>Xenonia Blemier</strong> — The original population; the strongest and most developed variant</li>
+    </ul>
+
+    <h2>Modern Status</h2>
+    <p>
+      In modern day, the Blemier are <strong>peaceful</strong>. They share cultures with the head people and
+      share customs as well. The islands of Xenonia are now a calm, cultural paradise.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Xenonia', href: '/atlas/xenonia', type: 'location' },
+    { label: 'Zura', href: '/atlas/zura', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

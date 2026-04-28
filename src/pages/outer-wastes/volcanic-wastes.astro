@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Volcanic Wastes"
+  globe="wastes"
+  breadcrumbs={[{ label: 'Outer Wastes', href: '/outer-wastes' }, { label: 'Volcanic Wastes' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="The Volcanic Wastes"
+    subtitle="Rivers of Fire"
+    quote="An infinite expanse of volcanic ash and magma — where the Earth constantly shakes and nothing lives."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Volcanic Wastes are exactly what they sound like — an infinite expanse of volcanic ash and magma
+      flows. What appear to be bodies of water on the map are actually rivers of lava flowing up from the
+      surface. <strong>No vegetation can grow here. Nothing can live here.</strong> It is a smoky, smoggy,
+      and dead environment.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Volcanic ash, magma rivers, constant eruptions</li>
+      <li><strong>Atmosphere:</strong> Smoky, smoggy, dead — the Earth constantly shakes from active volcanoes</li>
+      <li><strong>Rumored Inhabitants:</strong> Giant draconic creatures and beasts adapted to living in lava</li>
+      <li><strong>Scale:</strong> Expands out beyond what can be seen — possibly infinite</li>
+    </ul>
+
+    <h2>The Dragons</h2>
+    <p>
+      It's rumored that giant draconic-style creatures live here — beasts that can swim in lava and have
+      adapted to the extreme heat. These may just be tales, but given everything else that exists beyond
+      the ice wall, they're probably real.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+    { label: 'The Scorched Wastes', href: '/outer-wastes/scorched-wastes', type: 'location' },
+    { label: 'The Frozen Wastes', href: '/outer-wastes/frozen-wastes', type: 'location' },
+  ]} />
+</PageLayout>

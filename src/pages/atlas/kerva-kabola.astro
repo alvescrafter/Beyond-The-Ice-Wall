@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Kerva & Kabola — Land of the Lizards"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Kerva & Kabola' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Kerva & Kabola"
+    subtitle="Land of the Lizards"
+    quote="Tropical islands teeming with giant lizards — where the Nashivoyo hunt alongside their scaly neighbors."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Kerva & Kabola, also known as the <strong>Land of the Lizards</strong>, is a vibrant and rich culture
+      with fertile lands, beautiful scenery, and — of course — lizards. Giant lizards. The islands are said
+      to be not too different from the tropical islands of the Caribbean on Earth, but with far more
+      reptilian inhabitants.
+    </p>
+
+    <h2>Peoples & Culture</h2>
+    <p>
+      The native <strong>Nashivoyo</strong> people are said to have come from the island of Madagascar on Earth.
+      They are known for hunting and coexisting with the lizards that populate these islands. The people
+      are also notable for their <strong>equality in politics and economy between men and women</strong> —
+      even though they're somewhat tribal, women can buy and own land, property, and farms.
+    </p>
+
+    <h2>Creatures of Kerva & Kabola</h2>
+    <ul>
+      <li><strong>Tattooed Lizard</strong> — A specific breed known for its distinctive patterned skin</li>
+      <li><strong>Shedskin Lizard</strong> — Named for its frequent molting, used by the Nashivoyo for various purposes</li>
+      <li><strong>Giant Flightless Dragons</strong> — Komodo-like creatures of enormous size</li>
+      <li><strong>Many other lizard species</strong> — Vibrant in personality, patterns, and mating rituals</li>
+    </ul>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      The islands feature lush tropical environments with vibrant ecosystems. The lizards are farmed, hunted,
+      and used in various ways by the Nashivoyo people, who have developed a deep cultural relationship with
+      their reptilian neighbors over thousands of years.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Islands of the Blessed', href: '/atlas/islands-of-the-blessed', type: 'location' },
+    { label: 'Patacia', href: '/atlas/patacia', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

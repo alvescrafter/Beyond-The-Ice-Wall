@@ -1,0 +1,48 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Iwas"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Iwas' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Iwas"
+    subtitle="The Mirror Continent"
+    quote="A land where everything is reflected — where reality doubles back on itself."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Iwas is one of the more mysterious continents of Akupara. It is described as a <strong>mirror continent</strong>
+      — a place where reality seems to double back on itself. Reflections don't always match their source,
+      and the landscape seems to shift and change when you're not looking directly at it.
+    </p>
+
+    <h2>The Mirror Effect</h2>
+    <p>
+      The most notable feature of Iwas is its <strong>mirror effect</strong> — the landscape, creatures, and
+      even visitors seem to have reflections that don't quite match. Some explorers have reported seeing their
+      reflections move independently, or watching their reflection walk away while they stand still.
+    </p>
+
+    <h2>Significance</h2>
+    <p>
+      Iwas may be connected to the concept of <strong>Zoad beings</strong> from Germania in Atlas — entities
+      that exist as pairs. The mirror effect of Iwas could be an extreme manifestation of the same Aether
+      phenomenon that creates pairs in Germania.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Germania', href: '/atlas/germania', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'The Zoad', href: '/bestiary/zoad', type: 'creature' },
+  ]} />
+</PageLayout>

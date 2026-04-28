@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Yakub & Patmos"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'Yakub & Patmos' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Yakub & Patmos"
+    subtitle="The Experimenter & His Island"
+    quote="A being who conducted experiments on an island — creating races and species through forbidden methods."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Yakub is a controversial figure in the Beyond the Ice Wall lore. He is described as a being who
+      conducted <strong>experiments on the island of Patmos</strong> in Greater Lamuria — creating races
+      and species through methods that are considered forbidden. His experiments are said to have produced
+      some of the humanoid races found in Akupara.
+    </p>
+
+    <h2>The Island of Patmos</h2>
+    <p>
+      Patmos is an island in Greater Lamuria where Yakub conducted his experiments. It is also the island
+      where <strong>John wrote the Book of Revelation</strong> in biblical tradition. The connection between
+      Yakub's experiments and the apocalyptic visions of Revelation may not be coincidental — the experiments
+      may have produced beings so terrible that they inspired John's visions of the end times.
+    </p>
+
+    <h2>Real-World Connection</h2>
+    <p>
+      Yakub is a figure from Nation of Islam theology — described as a scientist who created the white race
+      through selective breeding. In the Beyond the Ice Wall lore, Yakub's experiments are broader and more
+      fantastical, creating multiple races and species rather than just one.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Greater Lamuria', href: '/akupara/greater-lamuria', type: 'location' },
+    { label: 'Biblical Connections', href: '/mythology/biblical-connections', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

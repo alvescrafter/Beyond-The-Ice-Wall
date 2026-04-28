@@ -1,0 +1,101 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+---
+
+<PageLayout
+  title="Peoples & Civilizations"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Peoples' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Peoples & Civilizations"
+    subtitle="From the Cinti to the Nephilim"
+    quote="Every land has its people. Every people has its story. And some stories defy everything you thought you knew."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      The peoples of Gaia range from ordinary human colonists descended from Earth civilizations to 
+      entirely non-human sentient races. On Atlas, you'll find Blemier with no heads, Zoad beings that 
+      resemble hippo-elephants, and goblin civilizations. On Akupara, the diversity explodes — sapient 
+      dinosaurs, monopods, harpies, and literal Nephilim from biblical lore.
+    </p>
+  </div>
+
+  <h2 class="section-title">Sentient Non-Human Races</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+    {[
+      { name: 'Blemier / Blemmyes', desc: 'Sapient headless beings. Facial features on torso. Created by Spath in Xenonia. Now peaceful.', icon: '👤' },
+      { name: 'Vogelvolk', desc: 'Sapient dinosaurs from Shangri-La. Five species. Trade-based civilization. Descended from Pachycephalosaurus.', icon: '🦕' },
+      { name: 'Zoad Beings', desc: 'Peaceful hippo-elephant sentinels of Germania. Nearly wiped out by Spanish colonists. Known for kindness.', icon: '🐘' },
+      { name: 'Duendes', desc: 'Goblins, gnomes, and orcs of Aten. Short statured but with mystical properties and ancient languages.', icon: '🧙' },
+      { name: 'Suminites / Sumian', desc: 'Ancient sentient mammal-lizard race. Most advanced civilization ever. Only 6 surviving members.', icon: '🦎' },
+      { name: 'Monopods', desc: 'One-legged humanoids. Small bodies, large single foot. Possibly created by Spath. Found in Abrais and Ü.', icon: '🦶' },
+      { name: 'Harpies', desc: 'Half-bird half-human creatures of Sila & Caribdis. Live in mountain caves. Greek mythology.', icon: '🦅' },
+      { name: 'Glidlings', desc: 'Intelligent flying creatures of the Sky Caverns. Near-human consciousness. Societal but not fully enlightened.', icon: '🦇' },
+      { name: 'Nephilim', desc: 'Biblical children of angels and earthly women. Giant, ethereal power. Colonies in Amanra.', icon: '⚡' },
+    ].map(race => (
+      <div class="card border border-aether-400/20">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl">{race.icon}</span>
+          <div>
+            <h3 class="font-display text-parchment-100">{race.name}</h3>
+            <p class="text-parchment-400 text-sm mt-1">{race.desc}</p>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <h2 class="section-title">Human Tribes & Civilizations</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+    {[
+      { name: 'Cinti People', desc: 'Sentinel Gate natives. Hardy people who don\'t feel cold. Walk around naked in freezing temperatures.', icon: '🏔️' },
+      { name: 'Spanish / British Colonists', desc: 'Tiger\'s Gate settlers. Obsidian weapons. Gladiatorial combat with tigers. Anti-pirate.', icon: '⚔️' },
+      { name: 'French / Scandinavian Descendants', desc: 'Leviathan\'s Gate inhabitants. Navigate the deadliest waters on Gaia.', icon: '⛵' },
+      { name: 'Serpentes', desc: 'Serpent Gate tribe. Wear serpent skins as trophies. Asian and European descent.', icon: '🐍' },
+      { name: 'Bay Noongeor / Norgri / Foshayti', desc: 'Thoth\'s three main peoples. Yagan-descended, Norse-descended. Nomadic cultures.', icon: '🏜️' },
+      { name: 'Camelot Descendants', desc: 'The Avalons. Medieval fantasy culture. Knights, dragons, and feudal European traditions.', icon: '🏰' },
+      { name: 'Nashivoyo', desc: 'Kerva & Kabola. From Madagascar. Lizard-hunting, gender-equal societies.', icon: '🦎' },
+      { name: 'Ottoman Descendants', desc: 'Patacia. Found a prehistoric land of dinosaurs. Settled among armored sauropods.', icon: '🕌' },
+      { name: 'Red Israelites', desc: 'Abrais. Monopolized the Shamir material. Ruled by the Red King.', icon: '🔴' },
+      { name: 'Croatan / Lost Colony', desc: 'Manurva. The vanished Roanoke colonists. Somehow made it to Akupara.', icon: '🏕️' },
+      { name: 'Hyperboreans & Subnosians', desc: 'Asgard. Descendants of Norse peoples. Intermingled. Sparse population in a vast land.', icon: '❄️' },
+    ].map(tribe => (
+      <div class="card border border-ice-blue-500/20">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl">{tribe.icon}</span>
+          <div>
+            <h3 class="font-display text-parchment-100">{tribe.name}</h3>
+            <p class="text-parchment-400 text-sm mt-1">{tribe.desc}</p>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <h2 class="section-title">Notable Entities & Beings</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+    {[
+      { name: 'Spath', desc: 'Enigmatic entity that arrived in Xenonia ~1200 BCE. Created the Blemier through centuries of decapitation. Fled in disgrace.', icon: '⚔️' },
+      { name: 'The Jade Emperor', desc: 'One of six surviving Suminites. Rules Xia with a giant palace and towers. Extremely powerful.', icon: '🐉' },
+      { name: 'Prester John', desc: 'Legendary Christian ruler from medieval chronicles. Visania is named after his kingdom of mythical beasts.', icon: '👑' },
+      { name: 'Yakub', desc: 'Genius scientist on Patmos. Dabbles in biochemistry and creation of hybrids. NOI lore connection.', icon: '🧬' },
+      { name: 'Nostradamus', desc: 'Connected to Oracula. May have visited the land of prophets to gain his visions.', icon: '🔮' },
+    ].map(entity => (
+      <div class="card border border-parchment-400/20">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl">{entity.icon}</span>
+          <div>
+            <h3 class="font-display text-parchment-100">{entity.name}</h3>
+            <p class="text-parchment-400 text-sm mt-1">{entity.desc}</p>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+</PageLayout>

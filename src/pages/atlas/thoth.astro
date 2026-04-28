@@ -1,0 +1,70 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Thoth — The Nomad Continent"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Thoth' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Thoth"
+    subtitle="The Nomad Continent"
+    quote="A continent that moves — completing a full rotation around Atlas every 1,500 years."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Thoth is the first continent encountered beyond Sentinel's Gate and is nicknamed <strong>the Nomad Continent</strong>.
+      The lands of Thoth were settled by peoples from South America over 8,000 years ago, and more recently discovered
+      by explorers in the 1500s. By 1830, Thoth was inhabited by several different ethnicities from across known Earth.
+    </p>
+    <p>
+      The most remarkable feature of Thoth is that <strong>the continent itself moves</strong>. It physically rotates
+      in the water, completing a full rotation around Atlas approximately every 1,500 years. This means the climate
+      and geography shift gradually over centuries, and the native creatures have adapted to these changes.
+    </p>
+
+    <h2>Peoples & Settlements</h2>
+    <p>
+      Thoth was first inhabited by the <strong>Yagan-descended Bay Nour peoples</strong>, who came through Sentinel's Gate
+      millennia ago. The native tribes include the <strong>Norgre</strong>, the <strong>Fasciati</strong>, and the
+      <strong>Bay Nunior</strong> — all descended from Norseman tribes from Europe. Over centuries, colonists from
+      Argentina, Germany, Spain, and other nations established settlements along the coastlines.
+    </p>
+
+    <h2>Geography & Climate</h2>
+    <p>
+      For the majority of the land, Thoth is a cool and temperate place with thick biomes of lush vegetation and
+      animals that scurry beneath the leaves. Hidden rivers, lakes, and ponds dot the landscape. Summers are warm
+      and winters are cold. Because the entire continent rotates around Atlas, the native creatures have evolved
+      to adapt their environments based on seasonal changes and continental drift.
+    </p>
+
+    <h2>Creatures of Thoth</h2>
+    <ul>
+      <li><strong>Beaosod</strong> — A large marsupial creature living in the Follower Islands off Thoth. Known for being fast, aggressive, stealthy, and nearly silent when hunting.</li>
+      <li><strong>Hargle</strong> — A large armored mammal resembling a shaggy bear, distinguished by large chitin armor plates protecting its upper half — like dinosaur armor.</li>
+      <li><strong>Northern Terror Birds</strong> — Similar to the creatures that roamed Earth millions of years ago, these massive predatory birds inhabit the upper reaches of Thoth.</li>
+    </ul>
+
+    <h2>Notable Features</h2>
+    <p>
+      Thoth is considered one of the more "normal" places in Atlas — the creatures and cultures are strange, but
+      not incomprehensible. It serves as a gateway to the weirder lands beyond, and its nomadic nature makes it
+      a constantly shifting landscape that never quite stays the same.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Sentinel's Gate", href: '/earth/sentinels-gate', type: 'location' },
+    { label: 'Men & Nevice', href: '/atlas/men-nevice', type: 'location' },
+    { label: 'The Avalons', href: '/atlas/avalons', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

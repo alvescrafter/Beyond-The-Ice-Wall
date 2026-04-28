@@ -1,0 +1,48 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Sunken Wastes"
+  globe="wastes"
+  breadcrumbs={[{ label: 'Outer Wastes', href: '/outer-wastes' }, { label: 'Sunken Wastes' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="The Sunken Wastes"
+    subtitle="Marshes of the Damned"
+    quote="Where half-fish, half-human hybrids squelch through murky waters — Lovecraft made real."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Sunken Wastes are a massive expanse of marshlands, mangrove systems, and swamps sitting on top of
+      and inside very dirty, murky waters. The land has sunk — hence the name. Everything here is murky and
+      unclear, diseases run rampant, and <strong>no one should ever go to the Sunken Wastes</strong>.
+    </p>
+
+    <h2>Creatures of the Sunken Wastes</h2>
+    <ul>
+      <li><strong>Half-Fish, Half-Human Hybrids</strong> — Creatures with gills and large eyes that squelch through the marshes</li>
+      <li><strong>Blobby Sub-Humans</strong> — Squelching, shapeless beings with blobby flesh that walk through the mangroves</li>
+      <li><strong>Mangrove Monsters</strong> — Plants that grow directly out of the water, some of them alive</li>
+    </ul>
+
+    <h2>Atmosphere</h2>
+    <p>
+      The entire vibe of the Sunken Wastes is very HP Lovecraftian. The plants grow right out of the water
+      because the land has sunk. Everything is diseased, murky, and unclear. The half-human creatures that
+      live here have adapted to the swamp in horrifying ways.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+    { label: 'The Frozen Wastes', href: '/outer-wastes/frozen-wastes', type: 'location' },
+    { label: 'The Scorched Wastes', href: '/outer-wastes/scorched-wastes', type: 'location' },
+  ]} />
+</PageLayout>

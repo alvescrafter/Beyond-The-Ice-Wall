@@ -1,0 +1,61 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Xia — Palace of the Jade Dragons"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Xia' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Xia"
+    subtitle="Palace of the Jade Dragons"
+    quote="Where the Jade Emperor — one of six surviving Suminites — rules from an ancient palace."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Xia (pronounced "Chia") is known as the <strong>Palace of the Jade Dragons</strong>. It is a massive,
+      expansive continent — bigger than Abrais and Ü combined. The southern regions feature temperate, calm
+      lakes, rivers, and rolling hills, while the northern regions hold deserts and dangerous highlands.
+    </p>
+
+    <h2>The Jade Emperor</h2>
+    <p>
+      Xia is ruled by the <strong>Jade Emperor</strong>, a very powerful being who is not human. He is one of
+      only six surviving members of a race called the <strong>Suminites</strong> — ancient sentient mammal-like
+      lizard creatures whose societies were far more advanced than any human civilization ever was. After the
+      Great Dying millions of years ago, they were scattered across Earth, Atlas, and Akupara.
+    </p>
+    <p>
+      The Suminites were driven by pleasure and carnal desire rather than religion or greater purpose. They
+      became so advanced that they gave into their own whims. The Jade Emperor came to Xia and created a giant
+      palace with huge towers and walls, ruling over the city to this day.
+    </p>
+
+    <h2>Peoples & Culture</h2>
+    <p>
+      Xia is home to the original Chinese people — in this lore system, the people of Xia are the ancestors
+      and descendants of the original Chinese people from Earth. The continent is steeped in mythos and legend,
+      widely known throughout Akupara for its fame and cultural richness.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>South:</strong> Temperate lakes, rivers, rolling hills — calm and beautiful</li>
+      <li><strong>North:</strong> Deserts and dangerous highlands</li>
+      <li><strong>Center:</strong> The Jade Emperor's massive palace and towers</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Abrais', href: '/akupara/abrais', type: 'location' },
+    { label: 'Visania', href: '/akupara/visania', type: 'location' },
+    { label: 'Horus', href: '/akupara/horus', type: 'location' },
+  ]} />
+</PageLayout>

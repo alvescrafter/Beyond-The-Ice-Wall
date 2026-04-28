@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Egyptian Connections"
+  globe="mythology"
+  breadcrumbs={[{ label: 'Mythology', href: '/mythology' }, { label: 'Egyptian Connections' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Egyptian Connections"
+    subtitle="Gods of the Ancient World"
+    quote="Anubis, Horus, Amanra — the Egyptian pantheon lives on in the lands of Akupara."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Much of Akupara and its names and lore revolves around <strong>Egyptian mythology</strong>. Several
+      continents and locations are directly named after Egyptian gods and concepts, suggesting a deep
+      connection between the ancient Egyptians and the world beyond the ice wall.
+    </p>
+
+    <h2>Egyptian Names in the Lore</h2>
+    <ul>
+      <li><strong>Horus</strong> — The Great Pillar of Akupara; named after the falcon-headed sky god</li>
+      <li><strong>Anubis</strong> — The Super Colony; named after the god who guides souls to the underworld</li>
+      <li><strong>Amanra</strong> — Stronghold of the Nephilim; derived from Amun-Ra, the sun god</li>
+      <li><strong>Nut</strong> — Heaven's Gate; named after the goddess of the sky and heavens</li>
+      <li><strong>Shambala</strong> — Gates to Agartha; connected to the underworld concept</li>
+    </ul>
+
+    <h2>The Underworld Connection</h2>
+    <p>
+      Anubis in Egyptian mythology guides people to the underworld and controls who goes in and out. He has
+      dominion over death. In the Beyond the Ice Wall lore, the continent of Anubis serves a similar role —
+      it's a gateway between the known world and the deeper, more dangerous realms of Akupara and the
+      Montaigne Ring.
+    </p>
+
+    <h2>Significance</h2>
+    <p>
+      The prevalence of Egyptian names suggests that the ancient Egyptians may have had contact with or
+      knowledge of the lands beyond the ice wall. Their mythology may not have been myth at all — but
+      descriptions of real places.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Horus', href: '/akupara/horus', type: 'location' },
+    { label: 'Amanra', href: '/akupara/amanra', type: 'location' },
+    { label: 'Mythology', href: '/mythology', type: 'location' },
+  ]} />
+</PageLayout>

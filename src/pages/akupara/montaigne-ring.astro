@@ -1,0 +1,54 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Montaigne Ring"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Montaigne Ring' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Montaigne Ring"
+    subtitle="Barrier Between Atlas and Akupara"
+    quote="A ring of mountains and canyons bigger than Australia — the ice wall of Atlas."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Montaigne Ring is the barrier between Atlas and Akupara — similar to how the Antarctic Ice Wall
+      separates Earth from Atlas. To get to Akupara from Atlas, you must cross through this very treacherous
+      ring full of mountains and canyons. The Montaigne Ring itself is <strong>bigger than Australia</strong>,
+      making it a massive geographic feature in its own right.
+    </p>
+
+    <h2>Key Locations Within the Ring</h2>
+    <ul>
+      <li><strong>Niflheim</strong> — The land of six gates; a dark, freezing hellscape with giants and ice creatures</li>
+      <li><strong>Alfus</strong> — The Endless Rivers; gargantuan rivers spanning hundreds of miles in width</li>
+      <li><strong>Shangri-La</strong> — Garden of the Vogel Folk; sapient dinosaurs living in peace</li>
+      <li><strong>Chinvat Isles</strong> — Cities of Giants; floating islands with prehistoric creatures</li>
+      <li><strong>Canals of Aken</strong> — Waterways connecting the ring's interior</li>
+      <li><strong>Shambala</strong> — The Gates to Agartha; massive caverns leading to Hollow Earth</li>
+      <li><strong>Anubis</strong> — The Super Colony; a safe haven near the ring</li>
+    </ul>
+
+    <h2>Significance</h2>
+    <p>
+      The Montaigne Ring serves as both a physical and metaphysical barrier. Crossing it means transitioning
+      from the moderate Aether levels of Atlas to the near-zero Aether of Akupara — where magic flows freely
+      and reality breaks down. Few explorers make it through, and fewer still return.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Shangri-La', href: '/akupara/shangri-la', type: 'location' },
+    { label: 'Shambala', href: '/akupara/shambala', type: 'location' },
+    { label: 'Atlas Overview', href: '/atlas', type: 'location' },
+  ]} />
+</PageLayout>

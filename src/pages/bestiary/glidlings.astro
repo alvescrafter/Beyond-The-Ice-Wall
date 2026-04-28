@@ -1,0 +1,49 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Glidlings"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Glidlings' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Glidlings"
+    subtitle="Intelligent Flyers of the Sky Caverns"
+    quote="Creatures of pure grace — gliding through labyrinthine caverns with intelligence rivaling humans."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Glidlings are <strong>intelligent flying creatures</strong> that inhabit the Sky Caverns of Akupara.
+      They are graceful, agile, and possess intelligence that rivals humans. They navigate the labyrinthine
+      cavern system with ease, using echolocation and an innate sense of the caverns' layout.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <ul>
+      <li><strong>Wings:</strong> Large, leathery wings adapted for gliding in enclosed spaces</li>
+      <li><strong>Eyes:</strong> Large, adapted for low-light conditions</li>
+      <li><strong>Body:</strong> Sleek and aerodynamic</li>
+      <li><strong>Intelligence:</strong> High; capable of problem-solving and social organization</li>
+    </ul>
+
+    <h2>Society</h2>
+    <p>
+      Glidlings live in organized communities within the Sky Caverns. They have developed a complex social
+      structure based on aerial ability and navigational skill. The best gliders and navigators hold the
+      highest status in their society.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Sky Caverns', href: '/akupara/sky-caverns', type: 'location' },
+    { label: 'The Vogel Folk', href: '/bestiary/vogel-folk', type: 'creature' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

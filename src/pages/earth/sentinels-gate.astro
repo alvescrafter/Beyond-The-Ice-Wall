@@ -1,0 +1,87 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+
+<PageLayout
+  title="Sentinel's Gate"
+  globe="earth"
+  breadcrumbs={[{ label: 'Earth', href: '/earth' }, { label: "Sentinel's Gate" }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="Sentinel's Gate"
+    subtitle="The Southern Passage"
+    quote="Where the first humans crossed the ice wall — and found 2.5-meter penguins waiting."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Sentinel's Gate is located at the <strong>southern part of the ice wall</strong>. It is the 
+      first and oldest known passage from Earth to Atlas. The terrain here is pretty flat, dotted 
+      with small ponds and marshlands. Not much plant life exists because the land is primarily 
+      covered in lakes, rivers, and ponds.
+    </p>
+
+    <h2>The Sentinel Penguins</h2>
+    <p>
+      The gate takes its name from the <strong>Sentinel Penguins</strong> — a species of penguin 
+      much wiser and more evolved than the penguins we know. They stand at <strong>2.5 meters tall</strong> 
+      and are <em>extremely aggressive</em>. They are literally known for how mean they are and how 
+      they'll go out of their way to attack people they see.
+    </p>
+    <p>
+      Sentinel Penguins usually spend days at a time standing completely still, idling in a very 
+      scary-looking position until they're ready to attack their prey. Their patience and aggression 
+      make them one of the most dangerous creatures near any of the four gates.
+    </p>
+
+    <h2>Peoples & Settlements</h2>
+    <p>
+      The very first people thought to have found the ice wall and this break were the 
+      <strong>Proto-Yagan sailors</strong>. These sailors got horrifically off course, ended up 
+      lost, and sailed directly through Sentinel's Gate. A small number stayed and set up camp, 
+      colonizing the immediate areas.
+    </p>
+    <p>
+      The <strong>Cinti people</strong> are the primary inhabitants who "run the joint." Each tribe 
+      is split up by chieftains who rule certain parts. The Cinti are known for being incredibly 
+      hardy — they don't even wear coats in the freezing temperatures. They walk around without 
+      cold-weather gear and don't get cold at all.
+    </p>
+    <p>
+      There are also smaller islands dotted around Sentinel's Gate that were founded by people from 
+      Argentina, Germany, and Spain. The people who live there now are descended from those original 
+      colonists.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Flat, marshy, dotted with small ponds and lakes</li>
+      <li><strong>Climate:</strong> Frigid and cold year-round</li>
+      <li><strong>Flora:</strong> Very little plant life due to the swampy terrain</li>
+      <li><strong>Fauna:</strong> Sentinel Penguins dominate; some fish and water birds</li>
+    </ul>
+
+    <h2>Mysteries & Unknown</h2>
+    <p>
+      Despite being the oldest known passage, much of the deeper marshlands remain unexplored. 
+      The Sentinel Penguins' intelligence and social structure are not fully understood — their 
+      ability to stand motionless for days suggests a level of patience and awareness that goes 
+      beyond normal animal behavior.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Tiger's Gate", href: '/earth/tigers-gate', type: 'location' },
+    { label: "Serpent's Gate", href: '/earth/serpents-gate', type: 'location' },
+    { label: "Leviathan's Gate", href: '/earth/leviathans-gate', type: 'location' },
+    { label: 'Thoth', href: '/atlas/thoth', type: 'location' },
+    { label: 'Sentinel Penguins', href: '/bestiary/sentinel-penguins', type: 'creature' },
+    { label: 'Cinti People', href: '/peoples/cinti-people', type: 'people' },
+  ]} />
+</PageLayout>

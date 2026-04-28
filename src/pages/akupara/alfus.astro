@@ -1,0 +1,49 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Alfus — The Endless Rivers"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Montaigne Ring', href: '/akupara/montaigne-ring' }, { label: 'Alfus' }]}
+  depthLevel={2}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Alfus"
+    subtitle="The Endless Rivers"
+    quote="Rivers so wide they span hundreds of miles — a water world within the Montaigne Ring."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Alfus is a region within the Montaigne Ring defined by its <strong>gargantuan rivers</strong> — waterways
+      so massive they span hundreds of miles in width. Named after the Greek river god Alpheus, Alfus is a
+      water world where the boundaries between river, lake, and ocean blur into one another.
+    </p>
+
+    <h2>The Rivers</h2>
+    <p>
+      The rivers of Alfus are unlike anything on Earth. They are <strong>hundreds of miles wide</strong> in
+      some places, with currents so powerful they can sweep away entire forests. The water is crystal clear
+      and teeming with life — fish the size of houses, aquatic mammals with gills, and underwater forests
+      that stretch for miles.
+    </p>
+
+    <h2>Connection to Yakaruna</h2>
+    <p>
+      Alfus connects to the <strong>Yakaruna Sea Forest</strong> — another Akuparan region where trees grow
+      underwater and mammals have developed gills. The two regions share a similar aquatic ecology, suggesting
+      they were once connected or share a common origin.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Montaigne Ring', href: '/akupara/montaigne-ring', type: 'location' },
+    { label: 'Yakaruna Sea Forest', href: '/akupara/yakaruna-sea-forest', type: 'location' },
+    { label: 'Greek Connections', href: '/mythology/greek-connections', type: 'location' },
+  ]} />
+</PageLayout>

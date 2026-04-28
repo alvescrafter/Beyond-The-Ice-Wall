@@ -1,0 +1,73 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+
+<PageLayout
+  title="Leviathan's Gate"
+  globe="earth"
+  breadcrumbs={[{ label: 'Earth', href: '/earth' }, { label: "Leviathan's Gate" }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="Leviathan's Gate"
+    subtitle="The Eastern Passage"
+    quote="The most famous — and the most deadly — exit through the ice wall."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Leviathan's Gate is on the <strong>eastern side of the ice wall</strong>. It is probably the 
+      most famous exit through the wall, known far and wide from sailor to sailor for the depths 
+      of its water and the things that hide beneath. The water is extremely choppy and aggressive, 
+      and giant leviathans, mosasaurs, and strange whales swim in the surrounding areas.
+    </p>
+
+    <h2>The Leviathans</h2>
+    <p>
+      The waters of Leviathan's Gate are home to <strong>giant leviathans and mosasaurs</strong> — 
+      massive sea creatures that dwarf ships. Weird-looking whales swim around this area, and you 
+      can hear their calls if you get close enough. These creatures make Leviathan's Gate the 
+      <strong>deadliest passage</strong> through the ice wall — a watery grave for many a sailor.
+    </p>
+
+    <h2>Peoples & Culture</h2>
+    <p>
+      Those who live in the Leviathan's Gate area are typically of <strong>French or Scandinavian 
+      descent</strong>, though there are other varying ethnicities. These are hardy seafaring people 
+      who have learned to navigate the most dangerous waters on Gaia.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      The land here is jagged and coarse — the mountains appear to be <strong>teeth clenching down</strong> 
+      on any passersby. The combination of treacherous waters, hostile landscape, and massive sea 
+      predators makes this the most dangerous of the four gates.
+    </p>
+    <ul>
+      <li><strong>Terrain:</strong> Jagged mountains, deep dangerous waters, coarse landscape</li>
+      <li><strong>Climate:</strong> Cold, wet, with extremely choppy seas</li>
+      <li><strong>Notable Features:</strong> Mountain formations resembling teeth, deep ocean channels</li>
+      <li><strong>Fauna:</strong> Leviathans, mosasaurs, strange whale species</li>
+    </ul>
+
+    <h2>Mysteries & Unknown</h2>
+    <p>
+      Strange things lurk in the waters below Leviathan's Gate. The full depth of the ocean channels 
+      here has never been measured. Some sailors report seeing lights deep beneath the surface — 
+      whether these are bioluminescent creatures or something far stranger remains unknown.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Sentinel's Gate", href: '/earth/sentinels-gate', type: 'location' },
+    { label: "Tiger's Gate", href: '/earth/tigers-gate', type: 'location' },
+    { label: "Serpent's Gate", href: '/earth/serpents-gate', type: 'location' },
+    { label: 'Patacia', href: '/atlas/patacia', type: 'location' },
+    { label: 'Leviathans & Mosasaurs', href: '/bestiary/leviathans-mosasaurs', type: 'creature' },
+  ]} />
+</PageLayout>

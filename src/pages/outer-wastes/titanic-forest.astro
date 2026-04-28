@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Titanic Forest"
+  globe="wastes"
+  breadcrumbs={[{ label: 'Outer Wastes', href: '/outer-wastes' }, { label: 'Titanic Forest' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="The Titanic Forest"
+    subtitle="Graveyard of Ancient Giants"
+    quote="Mountain-sized tree stumps — the petrified remains of trees that were hundreds of miles wide."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Titanic Forest is not a forest of living trees — it's a graveyard. Each of the dots on the map
+      represents a <strong>petrified, mountain-sized tree stump</strong>. These are the lost, mummified
+      remains of what used to be trees — trees that were hundreds of miles wide and tall. Now they're just
+      mountain-sized stumps.
+    </p>
+
+    <h2>The Real-World Theory</h2>
+    <p>
+      This plays into the real-world theory that mountains and plateaus are what used to be gigantic trees.
+      Things like Devil's Tower and Mesa Verde — some people believe those look like tree stumps. In the
+      Beyond the Ice Wall lore, this theory is real. The Titanic Forest is estimated to be <strong>the oldest
+      and most ancient thing in the entire Gaia planetary body</strong>, and that life kind of started here
+      before it was abandoned and forgotten.
+    </p>
+
+    <h2>Scale</h2>
+    <p>
+      These tree stumps are bigger than mountains. They are estimated to be <strong>tens of thousands of feet
+      tall each</strong> — and that's just the bottom of the stump after the tree has already fallen over and
+      decayed. Think of the Avatar trees, but 500 times bigger. All that remains are these ancient tombs of
+      what used to be.
+    </p>
+
+    <h2>Current State</h2>
+    <p>
+      The land is devoid of any life now. No creatures, no people live there. But back in the day, it was a
+      thriving and teeming community of impossibly large flora and fauna.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+    { label: 'The Frozen Wastes', href: '/outer-wastes/frozen-wastes', type: 'location' },
+    { label: 'Asgard & Valhalla', href: '/outer-wastes/asgard-valhalla', type: 'location' },
+  ]} />
+</PageLayout>

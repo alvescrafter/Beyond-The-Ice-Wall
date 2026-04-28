@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Biblical Connections"
+  globe="mythology"
+  breadcrumbs={[{ label: 'Mythology', href: '/mythology' }, { label: 'Biblical Connections' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Biblical Connections"
+    subtitle="Scripture Made Geography"
+    quote="Eden, the Nephilim, the Leviathan, Iram — the Bible describes real places beyond the ice wall."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Beyond the Ice Wall lore draws heavily from <strong>biblical texts</strong>, treating many biblical
+      stories not as metaphor but as descriptions of real places that exist beyond the known world.
+    </p>
+
+    <h2>Biblical Places in the Lore</h2>
+    <ul>
+      <li><strong>Eden</strong> — The Garden of Eden exists as a continent in Akupara, a vestige of the original paradise</li>
+      <li><strong>Patmos</strong> — The island where Yakub conducted his experiments; also the island where John wrote Revelation</li>
+      <li><strong>Iram</strong> — The city punished by God, sent to burn forever in the Scorched Wastes</li>
+      <li><strong>Agartha</strong> — Accessible through Shambala; the hollow Earth where Azoth concentrates</li>
+    </ul>
+
+    <h2>Biblical Beings</h2>
+    <ul>
+      <li><strong>The Nephilim</strong> — Children of angels and earthly women; now roam Amanra in Akupara</li>
+      <li><strong>The Leviathan</strong> — May inhabit the Spotlight Sea in the Frozen Wastes</li>
+      <li><strong>Angels & Demons</strong> — Walk freely in Palibius, the Psychonaut's Oasis</li>
+    </ul>
+
+    <h2>Significance</h2>
+    <p>
+      The biblical connections suggest that many "mythological" events and places from scripture were real —
+      but occurred in or were relocated to the lands beyond the ice wall. The Garden of Eden wasn't destroyed;
+      it was moved. The Nephilim didn't vanish; they migrated. The city of Iram wasn't just punished; it was
+      physically transported to the Scorched Wastes.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Eden', href: '/akupara/eden', type: 'location' },
+    { label: 'The Nephilim', href: '/peoples/nephilim', type: 'people' },
+    { label: 'The Scorched Wastes', href: '/outer-wastes/scorched-wastes', type: 'location' },
+    { label: 'Mythology', href: '/mythology', type: 'location' },
+  ]} />
+</PageLayout>

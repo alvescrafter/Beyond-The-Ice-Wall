@@ -1,0 +1,61 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Aten — The Grand Orchestra"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Aten' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Aten"
+    subtitle="The Grand Orchestra"
+    quote="Where birds sing so beautifully they bring people to tears — and gnomes, orcs, and goblins roam free."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Aten, also known as the <strong>Grand Orchestra</strong>, is known for how rich and vibrant it is.
+      It is said to be the most wealthy land in recorded history from a natural standpoint, and the people
+      and beings that live there have taken advantage of that. It's absurdly beautiful — it smells amazing,
+      there are birds and flowers and giant trees, and the land is known for how harmonizing the birds sing
+      together.
+    </p>
+
+    <h2>The Music of Aten</h2>
+    <p>
+      Some of the songs the birds chirp are so beautiful that <strong>they bring people to tears</strong>.
+      The entire continent is said to be musical — you can hear it when you're there. The birds are chirping,
+      the wind is blowing, and some people even say when the wind blows, it blows music. It's a fairy tale
+      land where magic and wonder exist openly.
+    </p>
+
+    <h2>Peoples of Aten</h2>
+    <p>
+      The native peoples of Aten are unlike any other place in Atlas — they're all <strong>goblins, gnomes,
+      and orcs</strong>. Short people of stature, but full of enigmatic powers and magic. They have mystical
+      properties and speak ancient languages. They're human in nature, but as far away from humanity as you
+      can get. The reason they're short and stumpy is because Aten doesn't have enough natural resources to
+      make them grow fully — so their bodies developed the ability to not grow.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Outer Lands:</strong> Safe, tropical, filled with birds and beautiful harmonies</li>
+      <li><strong>Inner Lands:</strong> Dotted with deserts and dangerous areas</li>
+      <li><strong>Creatures:</strong> Giant rats, giant lizards, giant ostrich-like birds, and of course — the singing birds</li>
+      <li><strong>Atmosphere:</strong> Tunnels, mushrooms, leprechaun-like beings, and fairy tale magic</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Xenonia', href: '/atlas/xenonia', type: 'location' },
+    { label: 'Dishipasu', href: '/atlas/dishipasu', type: 'location' },
+    { label: 'Thoth', href: '/atlas/thoth', type: 'location' },
+  ]} />
+</PageLayout>

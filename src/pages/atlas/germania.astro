@@ -1,0 +1,63 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Germania — Land of Pairs"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Germania' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Germania"
+    subtitle="Land of Pairs"
+    quote="Everything comes in pairs — and the Zoad walk among us."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Germania is physically the second biggest continent in Atlas, and with its size comes a share of
+      eccentricities that are beyond weird. The defining characteristic of Germania: <strong>everything
+      comes in pairs</strong>. If there's a mountain, there's two identical mountains. If there's a creature,
+      there's two identical creatures. If there's a plant, there's two of the same plant. Everything is doubled.
+    </p>
+
+    <h2>The Zoad</h2>
+    <p>
+      Germania is home to one of the only sentient non-human beings in the entire Atlas world — the
+      <strong>Zoad</strong>. These beings are known for their peaceful nature and their ability to reconcile
+      with their enemies. They look somewhat like hippo-elephant creatures with short legs and long trunks
+      off the front of their face. They also have long tongues.
+    </p>
+    <p>
+      The Zoad are extremely kind and social creatures. Despite not being human, they can interact with humans
+      pretty well. They try to do daily tasks like living life, but they're kind of clunky with their long
+      tusks and tendrils, so they oftentimes have to help each other out — because they love each other as a
+      race and always support one another.
+    </p>
+
+    <h2>History</h2>
+    <p>
+      When Germania was first explored by Spaniards who colonized it, the Zoad were almost wiped out through
+      hunting to near extinction. Today, Germania is home to many different ethnicities from Earth, and the
+      Zoad have slowly recovered their numbers.
+    </p>
+
+    <h2>Creatures & Features</h2>
+    <ul>
+      <li><strong>Strange Horned Fish</strong> — Swim in the waters around Germania</li>
+      <li><strong>Gigantic Sentient Elephant-like Beings</strong> — Walk the land alongside the Zoad</li>
+      <li><strong>Everything in Pairs</strong> — Every natural feature, creature, and plant has an identical twin</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Zura', href: '/atlas/zura', type: 'location' },
+    { label: 'Dishipasu', href: '/atlas/dishipasu', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

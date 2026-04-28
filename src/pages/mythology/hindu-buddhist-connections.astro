@@ -1,0 +1,52 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Hindu & Buddhist Connections"
+  globe="mythology"
+  breadcrumbs={[{ label: 'Mythology', href: '/mythology' }, { label: 'Hindu & Buddhist' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Hindu & Buddhist Connections"
+    subtitle="Eastern Wisdom, Western Lands"
+    quote="Akupara — the world-bearing turtle. Shangri-La — the mystical Buddhist kingdom. Shambala — the gateway."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Hindu and Buddhist mythology provide some of the most fundamental connections to the Beyond the Ice Wall
+      lore. The very name <strong>Akupara</strong> comes from Hindu mythology — it translates to "the turtle
+      that holds the world" or "the world-bearing turtle." In Hindu depictions, Akupara is a giant turtle
+      holding the world on its back, just as the planet Akupara holds up Atlas and Earth.
+    </p>
+
+    <h2>Hindu & Buddhist Places</h2>
+    <ul>
+      <li><strong>Akupara</strong> — Named after the Hindu world-bearing turtle</li>
+      <li><strong>Shangri-La</strong> — From the Tibetan mystical city of the same name</li>
+      <li><strong>Shambala</strong> — A Buddhist kingdom said to be a perfect place</li>
+      <li><strong>Xia</strong> — Connected to Chinese mythology and the Jade Emperor</li>
+    </ul>
+
+    <h2>Significance</h2>
+    <p>
+      The Eastern connections suggest that Hindu, Buddhist, and Chinese traditions may have preserved accurate
+      knowledge of the world beyond the ice wall. The concept of a world-bearing turtle, mystical kingdoms
+      in the mountains, and perfect cities of enlightenment — all of these map directly to real places in
+      Akupara and the Montaigne Ring.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Shangri-La', href: '/akupara/shangri-la', type: 'location' },
+    { label: 'Shambala', href: '/akupara/shambala', type: 'location' },
+    { label: 'Xia', href: '/akupara/xia', type: 'location' },
+    { label: 'Mythology', href: '/mythology', type: 'location' },
+  ]} />
+</PageLayout>

@@ -1,0 +1,59 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Zoad"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'The Zoad' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="The Zoad"
+    subtitle="Peaceful Giants of Germania"
+    quote="Hippo-elephant creatures with long trunks — so kind they always help each other with daily tasks."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Zoad are one of the only sentient non-human beings in the entire Atlas world. They are known for
+      their <strong>peaceful nature</strong> and their ability to reconcile with their enemies. They look
+      somewhat like hippo-elephant creatures with short legs, long trunks off the front of their face, and
+      long tongues.
+    </p>
+
+    <h2>Social Behavior</h2>
+    <p>
+      The Zoad are extremely kind and social creatures. Despite not being human, they can interact with humans
+      pretty well. They try to do daily tasks like living life, but they're kind of clunky with their long tusks
+      and tendrils. So they oftentimes have to <strong>help each other out</strong> — because they love each
+      other as a race and always support one another. It's a deeply wholesome aspect of their culture.
+    </p>
+
+    <h2>History</h2>
+    <p>
+      When Germania was first explored by Spaniards who colonized it, the Zoad were <strong>almost wiped out
+      through hunting to near extinction</strong>. They were hunted for their tusks and trunks, which were
+      considered valuable. Today, they have slowly recovered their numbers, but the memory of near-extinction
+      still affects their relationship with humans.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <ul>
+      <li><strong>Body:</strong> Large, hippo-elephant-like with short legs</li>
+      <li><strong>Head:</strong> Long trunk off the front of the face, long tongue</li>
+      <li><strong>Tusks:</strong> Long tusks that make daily tasks difficult</li>
+      <li><strong>Nature:</strong> Peaceful, kind, social, reconciliatory</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Germania', href: '/atlas/germania', type: 'location' },
+    { label: 'The Blemier', href: '/bestiary/blemier', type: 'creature' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

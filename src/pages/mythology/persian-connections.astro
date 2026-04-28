@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Persian Connections"
+  globe="mythology"
+  breadcrumbs={[{ label: 'Mythology', href: '/mythology' }, { label: 'Persian Connections' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Persian Connections"
+    subtitle="Zoroastrian Echoes"
+    quote="Chinvat, Angra Mainyu, the Saoshyant — Persian mythology maps onto the Montaigne Ring and beyond."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Persian and Zoroastrian mythology provides some of the most specific connections to the Beyond the Ice Wall
+      lore. The <strong>Chinvat Isles</strong> in the Montaigne Ring are named directly after the Chinvat Bridge
+      — the bridge of judgment in Zoroastrian cosmology that souls must cross after death.
+    </p>
+
+    <h2>Persian Places in the Lore</h2>
+    <ul>
+      <li><strong>Chinvat Isles</strong> — Floating islands named after the Zoroastrian bridge of judgment</li>
+      <li><strong>Canals of Aken</strong> — Named after the Egyptian ferryman, but with Persian waterway significance</li>
+      <li><strong>Greater Lamuria</strong> — Connected to Persian legends of lost continents</li>
+    </ul>
+
+    <h2>The Chinvat Bridge</h2>
+    <p>
+      In Zoroastrianism, the Chinvat Bridge is the <strong>bridge of judgment</strong> that all souls must cross
+      after death. For the righteous, the bridge is wide and easy to cross, leading to paradise. For the wicked,
+      the bridge narrows to a razor's edge, and they fall into the underworld. The Chinvat Isles in the
+      Montaigne Ring serve a similar function — they are a test or passage for those seeking to cross between
+      regions of the ring.
+    </p>
+
+    <h2>Significance</h2>
+    <p>
+      The Persian connections suggest that Zoroastrian priests may have had knowledge of the lands beyond the
+      ice wall, and incorporated what they knew into their cosmological framework. The precision of the
+      mapping — from the Chinvat Bridge to the structure of the Montaigne Ring — is remarkable.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Chinvat Isles', href: '/akupara/chinvat-isles', type: 'location' },
+    { label: 'Montaigne Ring', href: '/akupara/montaigne-ring', type: 'location' },
+    { label: 'Mythology', href: '/mythology', type: 'location' },
+  ]} />
+</PageLayout>

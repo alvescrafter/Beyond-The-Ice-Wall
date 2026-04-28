@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Dazbogga — The Crystal Islands"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Dazbogga' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Dazbogga"
+    subtitle="The Crystal Islands"
+    quote="Crystalline islands that glow against the sun — ruins of ancient civilizations litter the shores."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Dazbogga is a massive island chain sitting off by itself in the ocean. The islands themselves are made
+      of strange <strong>crystalline rock</strong> that glows extremely bright against the sun that orbits
+      Atlas. This causes many different colors to reflect and refract on the ground and toward passersby,
+      creating a dazzling, almost hallucinatory display of light.
+    </p>
+
+    <h2>The Ancient Ruins</h2>
+    <p>
+      Scattered across the crystal islands are <strong>ruins of great and ancient civilizations</strong>,
+      yet no one knows where they came from or who built them. The ruins predate any known settlement in
+      Atlas, and their architecture doesn't match any culture — human or otherwise. The crystals themselves
+      seem to pulse with an inner light, suggesting they may be more than mere geological formations.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Crystalline rock formations, reflective surfaces, prismatic light displays</li>
+      <li><strong>Climate:</strong> Temperate, with constant refracted light from the crystals</li>
+      <li><strong>Notable Features:</strong> Ancient ruins of unknown origin, glowing crystal formations</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'The Avalons', href: '/atlas/avalons', type: 'location' },
+    { label: 'Islands of the Blessed', href: '/atlas/islands-of-the-blessed', type: 'location' },
+    { label: 'Kerva & Kabola', href: '/atlas/kerva-kabola', type: 'location' },
+  ]} />
+</PageLayout>

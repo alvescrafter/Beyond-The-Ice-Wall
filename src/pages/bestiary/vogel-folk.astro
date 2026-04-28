@@ -1,0 +1,64 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Vogel Folk"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Vogel Folk' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Vogel Folk"
+    subtitle="Sapient Dinosaurs of Shangri-La"
+    quote="Dinosaurs that developed societies, cultures, and trading networks — over 6 million years of evolution."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Vogel Folk are a species of <strong>sapient dinosaurs</strong> from the Pachyrhinosaurus/Pachycephalosaurus
+      lineage that first attained the spark of sapience over <strong>6 million years ago</strong>. They have
+      above-human-level intelligence and have developed societies, cultures, trading networks, and live in
+      peace and harmony in Shangri-La.
+    </p>
+
+    <h2>The Five Species</h2>
+    <p>
+      Over a million years, the Vogel Folk diverged into five distinct species, each specialized for their
+      environment and role in the greater Vogel trade network:
+    </p>
+    <ul>
+      <li><strong>Valley Dwellers</strong> — Lived in fertile lakeside valleys; the cultural and trading hub</li>
+      <li><strong>Coastal Fishers</strong> — Settled along coasts and lakes; specialized in fishing</li>
+      <li><strong>Forest Managers</strong> — Remained inland; managed the forests and woodland resources</li>
+      <li><strong>Cave Dwellers</strong> — Lived in extensive cave systems; collected stones, harvested fungi, hunted troglodytes</li>
+      <li><strong>Mountain Hunters</strong> — Followed herds of grazing animals through desolate mountains</li>
+    </ul>
+
+    <h2>Civilization Development</h2>
+    <p>
+      Unlike humans, who harnessed food production before building civilization, the Vogel Folk made sure the
+      world could sustain them before cultivating everything. Without farmable crops in the valleys, they
+      maintained themselves as generalized nomadic hunter-gatherers — but the abundance of food was so great
+      that they rarely found themselves in conflict. Their trading network was so prosperous that some tribes
+      could live in semi-permanent settlements.
+    </p>
+
+    <h2>Comparison to Humans</h2>
+    <p>
+      Despite their intelligence and vast time to develop, the Vogel Folk never surpassed humans in technological
+      advancement. Instead, their societies developed far more gradually and in a fundamentally different direction —
+      one based on specialization, trade, and harmony with their environment rather than conquest and extraction.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Shangri-La', href: '/akupara/shangri-la', type: 'location' },
+    { label: 'The Blemier', href: '/bestiary/blemier', type: 'creature' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

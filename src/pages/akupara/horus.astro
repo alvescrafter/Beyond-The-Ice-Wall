@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Horus — The Great Pillar"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Horus' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Horus"
+    subtitle="The Great Pillar of Akupara"
+    quote="An ancient land with a humongous lake at its center — where strange humanoids walk and none dare explore."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Horus is known as the <strong>Great Pillar of Akupara</strong> — one of the most ancient lands in all of
+      Akupara, thought to be one of the first continents formed alongside the floating island of Iwas. It is a
+      massive continent with a <strong>humongous lake in the middle</strong>, surrounded by tons of small island
+      chains.
+    </p>
+
+    <h2>Surrounding Island Chains</h2>
+    <ul>
+      <li><strong>Cup of Poseidon</strong> — A chain of islands with Greek mythological connections</li>
+      <li><strong>Pantopica</strong> — Islands surrounding the great central lake</li>
+      <li><strong>Beiguel</strong> — A smaller chain off the coast of Horus</li>
+      <li><strong>Garden Isles</strong> — Lush, fertile islands teeming with plant life</li>
+      <li><strong>Enunaki Islands</strong> — Mysterious islands with unknown inhabitants</li>
+    </ul>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      The borders of Horus are very tropical and lush — almost like the Caribbean. Strange humanoids walk
+      around the ancient lands, and people don't really want to explore because of how ancient, old, and
+      prophetic it is. The central lake is so massive it could contain entire Earth nations within it.
+    </p>
+
+    <h2>Atmosphere</h2>
+    <p>
+      Horus carries an air of deep antiquity. The land feels watched, as if the ancient beings that once
+      ruled here still linger in some form. Very few explorers have dared to venture deep into Horus,
+      and those who have speak of strange visions and an overwhelming sense of being observed.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Amanra', href: '/akupara/amanra', type: 'location' },
+    { label: 'Shangri-La', href: '/akupara/shangri-la', type: 'location' },
+  ]} />
+</PageLayout>

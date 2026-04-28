@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="New Tarid"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'New Tarid' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="New Tarid"
+    subtitle="The Impossible Nation"
+    quote="A country that shouldn't exist — between Spain and France on no map, yet here it stands."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      New Tarid is based on the legend of the <strong>Man from Taured</strong> — a man who arrived at Tokyo's
+      Haneda Airport in the 1960s with a passport from a country called "Taured" that doesn't exist. He had
+      stamps, documentation, and even a driver's license from Taured. He was detained, and the next morning
+      he had vanished from a guarded room.
+    </p>
+
+    <h2>The Legend</h2>
+    <p>
+      In the Beyond the Ice Wall lore, <strong>Taured is real</strong> — it exists in Akupara. The man from
+      Taured somehow slipped between dimensions, arriving in our world with documentation from a country that
+      exists beyond the ice wall. New Tarid is the Akuparan version of this impossible nation.
+    </p>
+
+    <h2>What New Tarid Is Like</h2>
+    <p>
+      New Tarid is described as a <strong>modern, developed nation</strong> with its own culture, currency,
+      and government. It is located between what would correspond to Spain and France in Akupara's geography.
+      The people of New Tarid are aware of Earth but consider it a parallel dimension — just as Earth considers
+      Taured to be fictional.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Real-World Legends', href: '/mythology/real-world-legends', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Manurva', href: '/akupara/manurva', type: 'location' },
+  ]} />
+</PageLayout>

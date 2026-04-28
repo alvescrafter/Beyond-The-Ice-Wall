@@ -1,0 +1,48 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Canals of Aken"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Montaigne Ring', href: '/akupara/montaigne-ring' }, { label: 'Canals of Aken' }]}
+  depthLevel={2}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Canals of Aken"
+    subtitle="Waterways of the Ring"
+    quote="A network of canals connecting the interior of the Montaigne Ring — where ancient engineers carved paths through stone."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Canals of Aken are a <strong>network of artificial waterways</strong> carved through the mountains
+      of the Montaigne Ring. Named after the Egyptian ferryman god who carried souls across the underworld
+      river, these canals serve as the primary transportation routes through the ring's treacherous terrain.
+    </p>
+
+    <h2>Engineering</h2>
+    <p>
+      The canals are clearly <strong>engineered</strong> — not natural formations. They are perfectly straight
+      in places, with smooth stone walls and regular locks for controlling water levels. Whoever built them
+      had access to technology far beyond what any known civilization possesses.
+    </p>
+
+    <h2>Purpose</h2>
+    <p>
+      The canals connect the various regions of the Montaigne Ring, allowing travel between Niflheim, Alfus,
+      Shangri-La, Shambala, and the other regions. Without them, crossing the ring would be nearly impossible
+      due to the mountainous terrain and dangerous creatures.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Montaigne Ring', href: '/akupara/montaigne-ring', type: 'location' },
+    { label: 'Niflheim', href: '/akupara/niflheim', type: 'location' },
+    { label: 'Egyptian Connections', href: '/mythology/egyptian-connections', type: 'location' },
+  ]} />
+</PageLayout>

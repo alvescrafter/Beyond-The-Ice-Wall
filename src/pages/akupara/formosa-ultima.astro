@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Formosa Ultima"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Formosa Ultima' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Formosa Ultima"
+    subtitle="The Final Beautiful Land"
+    quote="The last paradise before the edge — where beauty becomes dangerous and the land fights back."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Formosa Ultima — meaning "the final beautiful land" — is one of the last continents before reaching
+      the outer edge of Akupara. It is a land of <strong>stunning beauty that hides deadly dangers</strong>.
+      The landscape is paradise-like, with lush forests, crystal-clear waters, and perfect weather — but
+      the beauty is deceptive.
+    </p>
+
+    <h2>The Deceptive Beauty</h2>
+    <p>
+      Everything in Formosa Ultima is designed to lure visitors in. The fruit is the most delicious you've
+      ever tasted — but it may be poisonous. The water is crystal clear — but it may contain parasites.
+      The weather is perfect — until it suddenly turns violent. The land itself seems to <strong>fight back</strong>
+      against those who try to settle or exploit it.
+    </p>
+
+    <h2>Significance</h2>
+    <p>
+      Formosa Ultima serves as a <strong>warning</strong> to explorers — the deeper you go into Akupara,
+      the more reality itself becomes hostile. What appears beautiful may be deadly, and what appears safe
+      may be the most dangerous thing of all.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Zura', href: '/atlas/zura', type: 'location' },
+    { label: 'Palibius', href: '/akupara/palibius', type: 'location' },
+  ]} />
+</PageLayout>

@@ -1,0 +1,56 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Harpies"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Harpies' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Harpies"
+    subtitle="Winged Tormentors"
+    quote="Bird-bodied, human-headed creatures that swoop from the cliffs of Sila & Charybdis."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Harpies are creatures straight from <strong>Greek mythology</strong> — beings with the body of a bird
+      and the head of a human. They inhabit the continent of <strong>Sila & Charybdis</strong> in Akupara,
+      where they nest in the towering cliffs and swoop down on any who dare approach.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <ul>
+      <li><strong>Body:</strong> Large bird-like form with powerful wings</li>
+      <li><strong>Head:</strong> Human head with sharp, predatory features</li>
+      <li><strong>Claws:</strong> Razor-sharp talons capable of lifting small prey</li>
+      <li><strong>Voice:</strong> Can mimic human speech; known to lure travelers with cries for help</li>
+    </ul>
+
+    <h2>Behavior</h2>
+    <p>
+      Harpies are <strong>aggressive and territorial</strong>. They attack in groups, using their numbers to
+      overwhelm larger prey. Their ability to mimic human speech makes them particularly dangerous — they
+      can lure travelers into traps by imitating the cries of lost companions.
+    </p>
+
+    <h2>Greek Mythology Connection</h2>
+    <p>
+      In Greek myth, harpies were sent by Zeus to torment Phineus, stealing his food and befouling what
+      remained. The Aeneid describes them as "winged female monsters" with "stinking breath." The harpies
+      of Sila & Charybdis match this description almost exactly.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Sila & Charybdis', href: '/akupara/sila-charybdis', type: 'location' },
+    { label: 'Greek Connections', href: '/mythology/greek-connections', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

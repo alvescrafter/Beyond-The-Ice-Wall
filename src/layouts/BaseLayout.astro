@@ -1,0 +1,98 @@
+---
+import '../styles/global.css';
+
+export interface Props {
+  title: string;
+  description?: string;
+  globe?: 'earth' | 'atlas' | 'akupara' | 'wastes' | 'cosmology';
+}
+
+const { title, description = 'An immersive encyclopedia of the Beyond the Ice Wall collaborative worldbuilding project.', globe = 'cosmology' } = Astro.props;
+
+const globeColors: Record<string, string> = {
+  earth: 'ice-blue',
+  atlas: 'aether',
+  akupara: 'aether',
+  wastes: 'ember',
+  cosmology: 'ice-blue',
+};
+
+const accentColor = globeColors[globe] || 'ice-blue';
+---
+
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <title>{title} — Beyond the Ice Wall</title>
+  </head>
+  <body class="grain-overlay min-h-screen flex flex-col">
+    <slot name="navbar" />
+    
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="border-t border-navy-700/50 bg-navy-900/50 mt-16">
+      <div class="page-container py-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <h3 class="font-display text-parchment-100 text-lg mb-3">Beyond the Ice Wall</h3>
+            <p class="text-parchment-300 text-sm leading-relaxed">
+              A comprehensive encyclopedia cataloguing every element of the BTIW collaborative worldbuilding project.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-display text-parchment-100 text-lg mb-3">Explore</h3>
+            <ul class="space-y-2 text-sm">
+              <li><a href="/cosmology" class="text-parchment-300 hover:text-ice-blue-400 transition-colors">Cosmology</a></li>
+              <li><a href="/atlas" class="text-parchment-300 hover:text-ice-blue-400 transition-colors">Atlas</a></li>
+              <li><a href="/akupara" class="text-parchment-300 hover:text-ice-blue-400 transition-colors">Akupara</a></li>
+              <li><a href="/outer-wastes" class="text-parchment-300 hover:text-ice-blue-400 transition-colors">The Outer Wastes</a></li>
+              <li><a href="/bestiary" class="text-parchment-300 hover:text-ice-blue-400 transition-colors">Bestiary</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-display text-parchment-100 text-lg mb-3">Community</h3>
+            <ul class="space-y-2 text-sm">
+              <li><a href="/about" class="text-parchment-300 hover:text-ice-blue-400 transition-colors">About the Project</a></li>
+              <li><a href="/maps" class="text-parchment-300 hover:text-ice-blue-400 transition-colors">Maps & Media</a></li>
+              <li><a href="/timeline" class="text-parchment-300 hover:text-ice-blue-400 transition-colors">Timeline</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-navy-700/50 mt-8 pt-6 text-center text-parchment-400 text-xs">
+          <p>Beyond the Ice Wall Encyclopedia — A fan-made lore compendium</p>
+          <p class="mt-1">Based on the collaborative worldbuilding project by Ohawhewhe</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Dark mode toggle with localStorage persistence
+      const toggle = document.getElementById('dark-mode-toggle');
+      const html = document.documentElement;
+      
+      // Check stored preference
+      const stored = localStorage.getItem('btiw-theme');
+      if (stored === 'light') {
+        html.classList.remove('dark');
+      }
+      
+      toggle?.addEventListener('click', () => {
+        html.classList.toggle('dark');
+        localStorage.setItem('btiw-theme', html.classList.contains('dark') ? 'dark' : 'light');
+      });
+    </script>
+
+    <!-- Pagefind Search -->
+    <script src="/pagefind/pagefind.js" async></script>
+  </body>
+</html>

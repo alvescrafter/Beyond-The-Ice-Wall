@@ -1,0 +1,55 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Islands of the Blessed"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Islands of the Blessed' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Islands of the Blessed"
+    subtitle="Where Plants Grow in Days"
+    quote="An archipelago so lush that plants grow back overnight — and one island so thick with brush it cannot be inhabited."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Islands of the Blessed are a collection of land masses not connected by geography, culture, or
+      people — they're simply grouped together because they're all in the same region. What unites them
+      is their extraordinary fertility and the incredible speed at which life grows here.
+    </p>
+
+    <h2>The Miracle of Growth</h2>
+    <p>
+      The environment in some of these islands is so lush and good for growing vegetation that <strong>you
+      can fully grow plants in just a mere few days</strong>. Because of this, the archipelagos are teeming
+      with large trees, vegetables, and fruits of every kind.
+    </p>
+
+    <h2>Notable Islands</h2>
+    <ul>
+      <li><strong>Genroe</strong> — An island so thick with brush that it cannot be inhabited. People have attempted to burn the vegetation and settle, but <em>it all grows back in a day</em>.</li>
+      <li><strong>Maland Dantes</strong> — Covered in sea grass and bamboo forests, teeming with life.</li>
+      <li><strong>Bamboo Chalestes</strong> — Dense bamboo forests with unique ecosystems.</li>
+      <li><strong>Flower Islands</strong> — Several islands covered fully in gigantic flowers and Venus flytraps.</li>
+    </ul>
+
+    <h2>Atmosphere</h2>
+    <p>
+      The Islands of the Blessed are known far and wide for their <strong>scents and fragrances</strong>.
+      The combination of countless flowering plants, fruit trees, and exotic vegetation creates an
+      overwhelming olfactory experience that sailors can smell before they even see the islands.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Dazbogga', href: '/atlas/dazbogga', type: 'location' },
+    { label: 'Kerva & Kabola', href: '/atlas/kerva-kabola', type: 'location' },
+  ]} />
+</PageLayout>

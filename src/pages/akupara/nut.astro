@@ -1,0 +1,49 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Nut — Heaven's Gate"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Nut' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Nut"
+    subtitle="Heaven's Gate"
+    quote="Where the sky meets the land — a place of impossible beauty and cosmic significance."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Nut is a region in Akupara named after the <strong>Egyptian goddess of the sky</strong>. In Egyptian
+      mythology, Nut is the goddess who arches her body over the earth, creating the sky. The region of Nut
+      in Akupara reflects this — it is a place where the sky seems to touch the land, creating an otherworldly
+      landscape of impossible beauty.
+    </p>
+
+    <h2>The Landscape</h2>
+    <p>
+      Nut is characterized by <strong>impossibly tall spires and plateaus</strong> that reach up into the clouds.
+      The sky here is different — more vivid, more present, as if the heavens themselves are pressing down on
+      the land. The air is thin and charged with energy, and the stars are visible even during the day.
+    </p>
+
+    <h2>Significance</h2>
+    <p>
+      Nut serves as a <strong>transition point</strong> between the lower regions of Akupara and the higher
+      realms of the Montaigne Ring. It is said that from the highest peaks of Nut, one can see the curvature
+      of Akupara itself — a sight that few have witnessed and fewer have survived.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Egyptian Connections', href: '/mythology/egyptian-connections', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Horus', href: '/akupara/horus', type: 'location' },
+  ]} />
+</PageLayout>

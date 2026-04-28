@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Amanra — Stronghold of the Nephilim"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Amanra' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Amanra"
+    subtitle="Stronghold of the Nephilim"
+    quote="Where the children of angels and earthly women roam — teeming with life and ancient power."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Amanra takes its name from the Egyptian god — a fusion of the sun, death, and life. True to its name,
+      this continent is <strong>teeming with life</strong>. The sun is bright, the plants are huge, and it
+      serves as the foreground of the <strong>Nephilim</strong> — the children that angels had with earthly
+      women from biblical lore.
+    </p>
+
+    <h2>The Nephilim</h2>
+    <p>
+      The Nephilim are said to be large, giant creatures with ethereal power. They roam the lands of Amanra
+      in colonies, which would explain where they went from Earth — they came here. These are not beings you
+      want to cross. They are powerful, ancient, and possess abilities far beyond human comprehension.
+    </p>
+
+    <h2>Surrounding Islands</h2>
+    <p>
+      Around Amanra, there are thousands of islands and archipelagos:
+    </p>
+    <ul>
+      <li><strong>Teslanesia</strong> — Known for electric currents that run through the ground and beans</li>
+      <li><strong>Heterotopia</strong> — The "lands of defiance" where everything is weird and different — winged lions, talking fish, reality-defying phenomena</li>
+      <li><strong>Komaos Coast</strong> — A place that puts you to sleep; its vibrations and ecosystem relax you into a lower state of sentience</li>
+    </ul>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      Amanra is surrounded by thousands of islands and chains. The continent itself is massive, bright, and
+      overflowing with life — both natural and supernatural.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Horus', href: '/akupara/horus', type: 'location' },
+    { label: 'Eden', href: '/akupara/eden', type: 'location' },
+  ]} />
+</PageLayout>

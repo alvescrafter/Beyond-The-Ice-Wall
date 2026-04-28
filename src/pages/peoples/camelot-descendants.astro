@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Camelot Descendants"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'Camelot Descendants' }]}
+  depthLevel={2}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="The Camelot Descendants"
+    subtitle="Knights Beyond the Ice Wall"
+    quote="King Arthur's knights didn't die — they sailed beyond the ice wall and founded the Avalons."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Camelot Descendants are the people who inhabit <strong>the Avalons</strong> and <strong>Arthornia</strong>
+      in Atlas. According to the lore, they are the direct descendants of <strong>King Arthur's knights</strong>,
+      who sailed beyond the ice wall and established new kingdoms in the second globe.
+    </p>
+
+    <h2>The Avalons</h2>
+    <p>
+      The Avalons were founded by Camelot knights who sought a new beginning beyond the ice wall. They named
+      their new home after <strong>Avalon</strong> — the mythical island where King Arthur was taken to recover
+      from his wounds. In the Beyond the Ice Wall lore, Avalon isn't a mythical island — it's a real place
+      in Atlas.
+    </p>
+
+    <h2>Arthornia</h2>
+    <p>
+      Arthornia, the Land of Arthur, is named after the legendary king himself. The descendants of Camelot
+      who settled here brought with them the traditions of chivalry, honor, and the quest for the Holy Grail.
+      They also encountered <strong>Merlin</strong> — or a being very much like him — who had already been
+      in Atlas for centuries.
+    </p>
+
+    <h2>Merlin in Atlas</h2>
+    <p>
+      Merlin is said to still exist in Arthornia, having extended his life through Aether manipulation. He
+      serves as an advisor to the Camelot Descendants and is one of the few beings who understands the true
+      nature of the three globes and the Aether that connects them.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'The Avalons', href: '/atlas/avalons', type: 'location' },
+    { label: 'Arthornia', href: '/atlas/arthornia', type: 'location' },
+    { label: 'Real-World Legends', href: '/mythology/real-world-legends', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

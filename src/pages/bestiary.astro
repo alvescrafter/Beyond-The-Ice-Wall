@@ -1,0 +1,104 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+---
+
+<PageLayout
+  title="Bestiary"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Bestiary' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Bestiary"
+    subtitle="Creatures & Entities of Gaia"
+    quote="From 2.5-meter penguins to Cthulhu-like leviathans — the further you descend, the stranger the beasts become."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      The creatures of Gaia grow stranger the less Aether there is to stabilize reality. On Earth, 
+      we have our familiar animals. On Atlas, you'll find dinosaurs, headless sapient beings, and 
+      creatures that defy classification. On Akupara, the beasts are esoteric, magical, and sometimes 
+      divine. And in the Wastes? Eldritch horrors beyond comprehension.
+    </p>
+  </div>
+
+  <h2 class="section-title">Atlas Creatures</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+    {[
+      { name: 'Sentinel Penguins', desc: '2.5m tall, extremely aggressive. Stand still for days before attacking.', href: '/bestiary/sentinel-penguins', icon: '🐧' },
+      { name: 'Tiger del Glaciar', desc: 'Massive saber-tooth-like tigers. Stalk prey for days. Fought in gladiatorial combat.', href: '/bestiary/tiger-del-glaciar', icon: '🐅' },
+      { name: 'Leviathans & Mosasaurs', desc: 'Giant sea creatures patrolling Leviathan\'s Gate. The reason it\'s the deadliest passage.', href: '/bestiary/leviathans-mosasaurs', icon: '🐋' },
+      { name: 'Giant Sea Serpents', desc: 'Labyrinthine snakes that shimmer and shine. Mesmerizing and deadly.', href: '/bestiary/giant-sea-serpents', icon: '🐍' },
+      { name: 'Beaosod', desc: 'Large marsupial. Fast, aggressive, stealthy, nearly silent when hunting.', href: '/bestiary/beaosod', icon: '🦘' },
+      { name: 'Hargle', desc: 'Large armored mammal resembling a shaggy bear with kitin armor plates.', href: '/bestiary/hargle', icon: '🐻' },
+      { name: 'Northern Terror Birds', desc: 'Similar to prehistoric terror birds. Fast, predatory, and territorial.', href: '/bestiary/northern-terror-birds', icon: '🦅' },
+      { name: 'Zura Blemier', desc: 'Sapient headless beings with facial features on their torso. Created by Spath\'s decapitations.', href: '/bestiary/zura-blemier', icon: '👤' },
+      { name: 'Zoad Beings', desc: 'Peaceful sentient hippo-elephant creatures. Nearly wiped out by Spanish colonists.', href: '/bestiary/zoad-beings', icon: '🐘' },
+      { name: 'Horned Fish', desc: 'Strange horned fish swimming in the waters around Germania.', href: '/bestiary/horned-fish', icon: '🐟' },
+      { name: 'Giant Ostrich-Type Birds', desc: 'Massive flightless birds of Aten. Part of the Grand Orchestra.', href: '/bestiary/giant-ostrich-birds', icon: '🦤' },
+    ].map(creature => (
+      <a href={creature.href} class="card card-hover border border-ember-500/20 hover:border-ember-500/50 group block">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl">{creature.icon}</span>
+          <div>
+            <h3 class="font-display text-parchment-100 group-hover:text-ember-400 transition-colors">{creature.name}</h3>
+            <p class="text-parchment-400 text-sm mt-1">{creature.desc}</p>
+          </div>
+        </div>
+      </a>
+    ))}
+  </div>
+
+  <h2 class="section-title">Akupara Creatures</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+    {[
+      { name: 'Monopods', desc: 'Devolved mangled humanoids with one large leg. Possibly created by Spath.', icon: '🦶' },
+      { name: 'Harpies', desc: 'Half-bird half-human. Live in mountain caves. Greek mythology made real.', icon: '🦅' },
+      { name: 'Fireworms & Blood Worms', desc: 'Serpentine creatures of the Draconic Isles. Fire comes from the ground.', icon: '🪱' },
+      { name: 'Wyverns & Dragons', desc: 'Flying draconic beasts of the Draconic Isles. Volcanic lairs.', icon: '🐉' },
+      { name: 'Living Fire', desc: 'Fire that moves like a beast but acts like fire. The Draconic Isles.', icon: '🔥' },
+      { name: 'Vogelvolk', desc: 'Sapient dinosaurs descended from Pachycephalosaurus. Five species. Trade-based civilization.', icon: '🦕' },
+      { name: 'Glidlings', desc: 'Intelligent flying creatures. Near-human consciousness. Live in the Sky Caverns.', icon: '🦇' },
+      { name: 'Argavis / Rock', desc: 'Giant birds the size of airplanes. Argentavis. Dominate the Chinovation Isles.', icon: '🦅' },
+      { name: 'Giant Sloths & Mega-Lemurs', desc: '50-60 foot tall beasts of Sequoia. Saber-tooth tiger crosses.', icon: '🦥' },
+      { name: 'Human-Animal Hybrids', desc: 'Sentient creatures of Garnia. Can speak and connect with people. Narnia-like.', icon: '🦁' },
+      { name: 'Nephilim', desc: 'Biblical children of angels and earthly women. Giant creatures with ethereal power.', icon: '⚡' },
+    ].map(creature => (
+      <div class="card border border-aether-400/20">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl">{creature.icon}</span>
+          <div>
+            <h3 class="font-display text-parchment-100">{creature.name}</h3>
+            <p class="text-parchment-400 text-sm mt-1">{creature.desc}</p>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <h2 class="section-title">Outer Wastes Entities</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+    {[
+      { name: 'Cthulhu-Like Leviathans', desc: 'Massive entities in the Spotlight Sea. 30-50x the size of ships. Curious but terrifying.', icon: '🐙' },
+      { name: 'Lava-Swimming Draconic Beasts', desc: 'Creatures adapted to living in magma. Volcanic Wastes.', icon: '🌋' },
+      { name: 'Half-Fish Half-Humanoids', desc: 'Lovecraftian hybrids of the Sunken Wastes. Gills, large eyes, blobby flesh.', icon: '🫧' },
+      { name: 'Irradiated Abominations', desc: 'Gigantic multi-eyed, multi-limbed horrors of the Irradiated Wastes. Disgusting and repulsive.', icon: '☢️' },
+      { name: 'Stone Giants & Trolls', desc: 'Mountain-sized beings of Asgard and Valhalla. Norse mythology made real.', icon: '🧌' },
+      { name: 'Cavern-Dwelling Humanoids', desc: 'Devolved mangled creatures of Shambala\'s massive caverns.', icon: '🕳️' },
+    ].map(entity => (
+      <div class="card border border-waste-500/20">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl">{entity.icon}</span>
+          <div>
+            <h3 class="font-display text-parchment-100">{entity.name}</h3>
+            <p class="text-parchment-400 text-sm mt-1">{entity.desc}</p>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+</PageLayout>

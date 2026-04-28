@@ -1,0 +1,55 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Greek Connections"
+  globe="mythology"
+  breadcrumbs={[{ label: 'Mythology', href: '/mythology' }, { label: 'Greek Connections' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Greek Connections"
+    subtitle="Myths of the Ancient Hellenes"
+    quote="Sila, Charybdis, the Cup of Poseidon, Hyperborea — Greek legend mapped onto Akupara."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Greek mythology provides some of the most vivid connections to the Beyond the Ice Wall lore. The
+      Greeks described many mythical places and creatures that appear to exist in Akupara and the outer wastes.
+    </p>
+
+    <h2>Greek Places in the Lore</h2>
+    <ul>
+      <li><strong>Sila & Charybdis</strong> — The literal embodiment of the Odyssey's "rock and hard place" myth</li>
+      <li><strong>Cup of Poseidon</strong> — An island chain near Horus</li>
+      <li><strong>Hyperborea</strong> — The land beyond the north wind; bright, sunny, and blessed</li>
+      <li><strong>Alfus</strong> — Named after the Greek river and river god</li>
+    </ul>
+
+    <h2>Greek Creatures</h2>
+    <ul>
+      <li><strong>Harpies</strong> — Bird-bodied creatures with human heads; inhabit Sila & Charybdis</li>
+      <li><strong>Sirens</strong> — Mentioned as inhabiting the waters near Visania</li>
+      <li><strong>Chimera-like Hybrids</strong> — Lion-human hybrids and multi-limbed creatures</li>
+    </ul>
+
+    <h2>Hyperborea</h2>
+    <p>
+      The Greek belief in Hyperborea — a land of perpetual sunshine beyond the north wind — maps directly
+      to the Hyperborea that exists between Asgard and Valhalla. The Greeks may have had contact with or
+      received reports from this blessed land.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Sila & Charybdis', href: '/akupara/sila-charybdis', type: 'location' },
+    { label: 'Asgard & Valhalla', href: '/outer-wastes/asgard-valhalla', type: 'location' },
+    { label: 'Mythology', href: '/mythology', type: 'location' },
+  ]} />
+</PageLayout>

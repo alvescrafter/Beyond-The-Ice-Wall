@@ -1,0 +1,56 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Monopods"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Monopods' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Monopods"
+    subtitle="The One-Legged Wanderers"
+    quote="Devolved, mangled humanoids with one giant leg — hopping through the Glowing Isles of Abrais."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Monopods are <strong>devolved, mangled humanoids</strong> that inhabit the Glowing Isles of Abrais.
+      They have one giant leg that they hop around on, and a single massive foot that they use to shade
+      themselves from the sun. They are among the most bizarre creatures in all of Akupara.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <ul>
+      <li><strong>Legs:</strong> One giant leg; they hop to move around</li>
+      <li><strong>Foot:</strong> Enormous single foot used as a parasol against the sun</li>
+      <li><strong>Body:</strong> Small, humanoid torso with arms</li>
+      <li><strong>Intelligence:</strong> Low; they are devolved beings</li>
+    </ul>
+
+    <h2>Origin</h2>
+    <p>
+      The Monopods may have been created by <strong>Spath</strong> — the same being who created the Blemier
+      through centuries of torture and decapitation. If so, the Monopods represent another failed experiment
+      in playing God, resulting in devolved, mangled creatures rather than the headless warriors of Xenonia.
+    </p>
+
+    <h2>Real-World Connection</h2>
+    <p>
+      Monopods (also called Sciapods) appear in medieval bestiaries and the writings of Pliny the Elder.
+      They were described as one-legged people who used their giant foot to shade themselves from the sun.
+      This matches the Monopods of Abrais almost exactly.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Abrais', href: '/akupara/abrais', type: 'location' },
+    { label: 'The Blemier', href: '/bestiary/blemier', type: 'creature' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

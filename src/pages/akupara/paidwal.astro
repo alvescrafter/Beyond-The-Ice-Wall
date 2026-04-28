@@ -1,0 +1,49 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Paidwal — Strange Land"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Paidwal' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Paidwal"
+    subtitle="The Bridge Between Land and Sea"
+    quote="Where fish walk on land and mammals live in the water — a Creole word meaning 'strange land.'"
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Paidwal is called "the bridge between land and sea," but its name is actually a <strong>Creole word
+      from real life that means "strange land"</strong> — and that's exactly what it is. The beings that
+      would normally live in the sea live on land here, and the land creatures live in the sea.
+    </p>
+
+    <h2>The Great Reversal</h2>
+    <p>
+      In these islands, <strong>fish, whales, sharks, and krakens walk on land</strong>. But mammals, trees,
+      and everything else that should be terrestrial — they live in the water. Mammals have gills. Fish have
+      lungs. It is a strange land, just like the name suggests. The entire ecosystem has been reversed,
+      creating a bizarre mirror of normal life.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Land Dwellers:</strong> Fish, whales, sharks, krakens — all walking on land</li>
+      <li><strong>Water Dwellers:</strong> Mammals with gills, trees growing underwater</li>
+      <li><strong>Atmosphere:</strong> Surreal, reversed, fundamentally wrong in the best way</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Yakaruna Sea Forest', href: '/akupara/yakaruna-sea-forest', type: 'location' },
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+  ]} />
+</PageLayout>

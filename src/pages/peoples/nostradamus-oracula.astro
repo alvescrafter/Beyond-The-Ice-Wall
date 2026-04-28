@@ -1,0 +1,51 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Nostradamus & Oracula"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'Nostradamus & Oracula' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Nostradamus & Oracula"
+    subtitle="The Prophet's Connection"
+    quote="Where déjà vu is a way of life — and the future is written in the land itself."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The continent of <strong>Oracula</strong> in Akupara is the Land of Prophets — a place where déjà vu
+      is a way of life and the future seems to be written into the landscape itself. The connection to
+      <strong>Nostradamus</strong>, the famous French prophet, suggests that his prophetic abilities may
+      have come from contact with or knowledge of Oracula.
+    </p>
+
+    <h2>Oracula — Land of Prophets</h2>
+    <p>
+      In Oracula, <strong>déjà vu is constant</strong>. Visitors experience the sensation that they've been
+      here before, done this before, seen this before. The land itself seems to exist in a state of temporal
+      flux — past, present, and future overlapping in ways that defy normal perception.
+    </p>
+
+    <h2>Nostradamus Connection</h2>
+    <p>
+      Nostradamus (1503–1566) was a French astrologer and physician whose book <em>Les Prophéties</em>
+      contained predictions that many believe have come true. In the Beyond the Ice Wall lore, Nostradamus
+      may have had contact with Oracula — either through travel beyond the ice wall or through some form
+      of temporal connection. His prophecies may have been descriptions of what he saw in Oracula's
+      temporal landscape.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Oracula', href: '/akupara/oracula', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

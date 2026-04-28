@@ -1,0 +1,63 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Abrais — The Glowing Isles"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Abrais' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Abrais"
+    subtitle="The Glowing Isles"
+    quote="Everything here glows — the air, the plants, the very ground beneath your feet."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Abrais, also known as the <strong>Glowing Isles</strong>, is located across the Montaigne Ring from Aten in Atlas.
+      The lands of Abrais are constantly lit and illuminated from within — everything here glows, sparkles, and
+      has a magical effervescence. The air and plant life are temperate and moderate, sitting in a tropical
+      environment within the Camicious Ocean.
+    </p>
+
+    <h2>The Red King & Shamir</h2>
+    <p>
+      On the southeastern point of Abrais, a kingdom of peoples called the <strong>Red Israelites</strong> reside.
+      Their massive capital city is ruled by the <strong>Red King</strong>, and their wealth comes from a very
+      precious material known as <strong>Shamir</strong>.
+    </p>
+    <p>
+      Shamir is known to be able to cut through almost anything — it's a thick, red, glowing substance that's
+      highly sought after. The Red Israelites have essentially monopolized the production, sale, and gathering
+      of this material, similar to how nations on Earth control oil. It's akin to Valyrian steel from legend —
+      refined, powerful, and incredibly valuable.
+    </p>
+
+    <h2>The Monopods</h2>
+    <p>
+      In the northern plains and mountainous regions of Abrais, entities known as <strong>Monopods</strong> roam.
+      These are devolved, mangled humanoids with one large leg and one large foot. Their bodies are small and
+      malnourished, and their heads are also small. They hop around on their single foot and are generally
+      peaceful, though they will attack if threatened.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Southeast:</strong> The Red Israelite kingdom with massive capital city</li>
+      <li><strong>North:</strong> Plains and mountainous regions where Monopods roam</li>
+      <li><strong>Overall:</strong> Tropical, glowing, temperate environment</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Xia', href: '/akupara/xia', type: 'location' },
+    { label: 'Visania', href: '/akupara/visania', type: 'location' },
+  ]} />
+</PageLayout>

@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Red King"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Red King' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Red King"
+    subtitle="Ruler of Abrais"
+    quote="A mysterious monarch who rules the Glowing Isles — and may hold the secret of the Shamir."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Red King is the enigmatic ruler of <strong>Abrais</strong>, the Glowing Isles of Akupara. He is
+      one of the most powerful beings in Akupara, commanding an army of Monopods and controlling access
+      to the legendary <strong>Shamir</strong> — a worm that can cut through any stone.
+    </p>
+
+    <h2>The Shamir</h2>
+    <p>
+      The Shamir is a legendary creature from Jewish mythology — a worm or stone that could cut through any
+      material. In the Beyond the Ice Wall lore, the Shamir exists in Abrais and is controlled by the Red King.
+      According to legend, King Solomon used the Shamir to build the First Temple without iron tools, as iron
+      was forbidden in the temple's construction.
+    </p>
+
+    <h2>Power & Influence</h2>
+    <p>
+      The Red King's control of the Shamir makes him one of the most powerful beings in Akupara. With the
+      ability to cut through any material, he could theoretically build or destroy anything. His Glowing
+      Isles are said to be impenetrable because of this power.
+    </p>
+
+    <h2>Real-World Connection</h2>
+    <p>
+      The Red King may be connected to the <strong>Red King of alchemical tradition</strong> — a figure
+      representing the final stage of the alchemical process (rubedo). This connects to the broader theme
+      of Aether and Azoth that runs through the Beyond the Ice Wall cosmology.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Abrais', href: '/akupara/abrais', type: 'location' },
+    { label: 'Monopods', href: '/bestiary/monopods', type: 'creature' },
+    { label: 'Aether & Azoth', href: '/cosmology/aether-azoth', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

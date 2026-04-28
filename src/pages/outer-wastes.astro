@@ -1,0 +1,57 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import CardGrid from '../components/CardGrid.astro';
+---
+
+<PageLayout
+  title="The Outer Wastes"
+  globe="wastes"
+  breadcrumbs={[{ label: 'The Outer Wastes' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="The Outer Wastes"
+    subtitle="The Eggshell — Beyond All Known Existence"
+    quote="Where Aether ends and madness begins. Infinite planes of death in every flavor."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      Beyond the outermost ring of Akupara lie <strong>The Wastes</strong> — infinite flat planes that extend 
+      outward forever, eventually warping back on themselves to form an eggshell around the three globes of Gaia. 
+      The globes are the yolk; the Aether is the egg white; the Wastes are the shell.
+    </p>
+    <p>
+      Each Waste is an environment of pure extremity — frozen, volcanic, sunken, scorched, or irradiated. 
+      No Aether means no reality stabilization. The laws of nature do not apply. Creatures of impossible 
+      proportions and eldritch nature thrive where sanity cannot. Very few have been to the Wastes and 
+      returned to tell the tale.
+    </p>
+  </div>
+
+  <CardGrid
+    title="The Wastes"
+    columns={3}
+    items={[
+      { title: 'Frozen Wastes', subtitle: 'Infinite Ice', href: '/outer-wastes/frozen-wastes', description: 'Neverending flat ice plane. The Spotlight Sea — illuminated by a star. Cthulhu-like entities swim beneath.', globe: 'wastes', icon: '🧊' },
+      { title: 'Volcanic Wastes', subtitle: 'Rivers of Magma', href: '/outer-wastes/volcanic-wastes', description: 'Infinite ash and lava flows. Active volcanoes everywhere. Draconic creatures swim in magma.', globe: 'wastes', icon: '🌋' },
+      { title: 'Sunken Wastes', subtitle: 'Marsh of Horrors', href: '/outer-wastes/sunken-wastes', description: 'Marshlands and mangroves. Half-fish half-humanoids. Disease-ridden. Murky and Lovecraftian.', globe: 'wastes', icon: '🫧' },
+      { title: 'Scorched Wastes', subtitle: 'Two Suns, No Mercy', href: '/outer-wastes/scorched-wastes', description: 'Desert hellscape. City of Iram — the Quranic punished city. Water evaporates from your body.', globe: 'wastes', icon: '☀️' },
+      { title: 'Irradiated Wastes', subtitle: 'Nuclear Death', href: '/outer-wastes/irradiated-wastes', description: 'Nuclear radiation covers everything. Nobody returns. Mutated abominations. The deadliest place in all of Gaia.', globe: 'wastes', icon: '☢️' },
+      { title: 'Titanic Forest', subtitle: 'Graves of Ancient Trees', href: '/outer-wastes/titanic-forest', description: 'Mountains-sized petrified tree stumps. The oldest thing in Gaia. Devoid of all life. Terrifying in scale.', globe: 'wastes', icon: '🪵' },
+    ]}
+  />
+
+  <CardGrid
+    title="Asgard, Hyperborea & Valhalla"
+    columns={3}
+    items={[
+      { title: 'Asgard', subtitle: 'Realm of the Gods', href: '/outer-wastes/asgard', description: 'Norse god realm. Lush and expansive. Inhabited by Hyperborean and Subnosian descendants. Bigger than all of Earth\'s land combined.', globe: 'wastes', icon: '🏰' },
+      { title: 'Hyperborea', subtitle: 'Beyond the North Wind', href: '/outer-wastes/hyperborea', description: 'Four-five continents from a central city. High strangeness. Esoteric. Greek mythical land of the blessed.', globe: 'wastes', icon: '🌟' },
+      { title: 'Valhalla', subtitle: 'Warrior Heaven', href: '/outer-wastes/valhalla', description: 'Norse warrior heaven. Lush landscape. Great drinking hall. Vanguard of Hyperborea. Norse descendants.', globe: 'wastes', icon: '⚔️' },
+    ]}
+  />
+</PageLayout>

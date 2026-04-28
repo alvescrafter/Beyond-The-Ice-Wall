@@ -1,0 +1,60 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Spath"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'Spath' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Spath"
+    subtitle="The Creator of Monsters"
+    quote="An enigmatic being who tried to play God — and created the Blemier by accident."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Spath is an enigmatic and powerful being whose only known name is "Spath" (SFAT). He came to Xenonia
+      around 1200 BC during a time of chaos — native peoples and explorers were fighting blood, tooth, and
+      nail across the islands. Spath attempted to <strong>rule all of Xenonia with an iron fist</strong>,
+      bringing madness, torture, and decapitation to the islands.
+    </p>
+
+    <h2>The Creation of the Blemier</h2>
+    <p>
+      Spath was feared far and wide for his madness. His torture and decapitations of the tribesmen were
+      terrifying for everybody. But during all this beheading — over decades and centuries — Spath
+      inadvertently <strong>created the Blemier population</strong>. The constant decapitations caused the
+      people to evolve into headless beings with faces on their torsos, bone plates in their weak spots,
+      and incredible physical strength.
+    </p>
+
+    <h2>The Downfall</h2>
+    <p>
+      Eventually, Spath saw what he was doing and realized he had created something he probably couldn't stop.
+      He had created a land of monsters and odd things — twisted, horrifying beings that didn't even resemble
+      what they originally were. He essentially tried to play God and he failed. <strong>What was left was
+      the Blemier.</strong> Spath fled in disgrace.
+    </p>
+
+    <h2>Other Creations</h2>
+    <p>
+      Spath may have also had a hand in creating the <strong>Monopods</strong> of Abrais — the devolved,
+      mangled humanoids with one large leg that hop around on a single foot. If so, his legacy of twisted
+      creation extends beyond just the Blemier.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Xenonia', href: '/atlas/xenonia', type: 'location' },
+    { label: 'The Blemier', href: '/bestiary/blemier', type: 'creature' },
+    { label: 'Abrais', href: '/akupara/abrais', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

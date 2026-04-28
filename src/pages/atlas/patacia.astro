@@ -1,0 +1,64 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Patacia — Land of Dinosaurs"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Patacia' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Patacia"
+    subtitle="Land of Dinosaurs"
+    quote="Where Ottoman explorers found dinosaurs still walking the plains — the quintessential land beyond the ice wall."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Patacia (also called Patia) is a grand continental mass located beyond the opening of <strong>Leviathan's Gate</strong>.
+      It was settled by Ottoman explorers of the ancient ages — and those early explorers found something
+      impossible: <strong>dinosaurs still walking the plains</strong>.
+    </p>
+
+    <h2>Creatures of Patacia</h2>
+    <p>
+      Patacia is the quintessential "land beyond the ice wall" — lush forests, vast burning deserts, and
+      huge dinosaurs walking across the plains. The wildlife includes:
+    </p>
+    <ul>
+      <li><strong>Armored Sauropods</strong> — Massive dinosaurs with club tails walking the plains</li>
+      <li><strong>Pengalins</strong> — Ankylosaurus-type creatures with armored plates</li>
+      <li><strong>Giant Crocodiles</strong> — Enormous reptiles swimming in the swamps and streams</li>
+      <li><strong>Man-Sized Lemurs</strong> — Massive primates leaping through the trees</li>
+      <li><strong>Giant Horn Frogs</strong> — Huge amphibians ranging the plains and prairies</li>
+      <li><strong>Large Birds</strong> — Flying predators that blot out the sun</li>
+      <li><strong>Wild Hogs</strong> — Giant boars that burrow underground, creating massive sinkholes and valleys</li>
+    </ul>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      The land is covered in <strong>deserts, forests, bogs, and swamps</strong>. It's a prehistoric landscape
+      where dinosaurs and giant creatures roam freely. The people who live here are descended from all over
+      Earth — Asia, Europe, the Americas — making Patacia one of the most diverse continents in Atlas.
+    </p>
+
+    <h2>Notable Features</h2>
+    <p>
+      The wild hogs are a particular nuisance because they burrow underground to travel, causing massive
+      sinkholes and valleys to form — acting like giant worms tunneling through the earth. This constantly
+      reshapes the landscape, making Patacia an ever-changing terrain.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Leviathan's Gate", href: '/earth/leviathans-gate', type: 'location' },
+    { label: 'Kerva & Kabola', href: '/atlas/kerva-kabola', type: 'location' },
+    { label: 'Zura', href: '/atlas/zura', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

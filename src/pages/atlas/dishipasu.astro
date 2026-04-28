@@ -1,0 +1,56 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Dishipasu — The Prison Islands"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Dishipasu' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Dishipasu"
+    subtitle="The Prison Islands"
+    quote="A landscape that seems built to deter visitors — sharp rocks, poisonous creatures, and whirlpools."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Dishipasu is a troubled landscape full of hazards, fortifications, and an environment that really just
+      seems like it hates everything. It's as if the land itself is <strong>naturally built to deter those
+      from landing on it</strong>. Sharp rocky outcroppings, poisonous snakes and frogs, beaches you can't
+      land on, and whirlpools make this one of the most hostile territories in Atlas.
+    </p>
+
+    <h2>The Prison Islands</h2>
+    <p>
+      The islands of Dishipasu are so dangerous that they're often used as <strong>prison colony islands</strong>
+      from some of the other continents. Criminals and exiles are sent here as punishment — and many don't
+      survive the environment itself.
+    </p>
+
+    <h2>Peoples</h2>
+    <p>
+      The only people who dare live on these dangerous islands are the native <strong>Mosenosins</strong>.
+      These people formerly lived in Xenonia before the Blemier War forced them out. They fled here as a
+      last-ditch effort to survive. The Mosenosins are typically of Russian, Portuguese, or Spanish descent.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Sharp rocky outcroppings, hostile coastlines, whirlpools</li>
+      <li><strong>Hazards:</strong> Poisonous snakes and frogs, unnavigable beaches, treacherous waters</li>
+      <li><strong>Purpose:</strong> Used as prison colonies by other Atlas continents</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Xenonia', href: '/atlas/xenonia', type: 'location' },
+    { label: 'Germania', href: '/atlas/germania', type: 'location' },
+    { label: "Serpent's Gate", href: '/earth/serpents-gate', type: 'location' },
+  ]} />
+</PageLayout>

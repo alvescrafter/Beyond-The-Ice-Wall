@@ -1,0 +1,76 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Real-World Legends"
+  globe="mythology"
+  breadcrumbs={[{ label: 'Mythology', href: '/mythology' }, { label: 'Real-World Legends' }]}
+  depthLevel={0}
+  depthLabel="All Globes"
+>
+  <HeroSection
+    title="Real-World Legends"
+    subtitle="Myths That Became Reality"
+    quote="The Lost Colony of Roanoke, Lemuria, Prester John, the Man from Taured — all found beyond the ice wall."
+    globe="cosmology"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Many of history's greatest mysteries and legends find their answers in the world beyond the ice wall.
+      What were once considered myths, legends, or unexplained phenomena may have been real events — with
+      the truth lying beyond the Antarctic ice.
+    </p>
+
+    <h2>The Lost Colony of Roanoke</h2>
+    <p>
+      In 1590, an entire colony vanished from Roanoke Island, leaving only the word "CROATOAN" carved into
+      a tree. The colonists were never found. In the Beyond the Ice Wall lore, they somehow made it to
+      <strong>Manurva (Croatan)</strong> in Akupara.
+    </p>
+
+    <h2>Lemuria</h2>
+    <p>
+      A proposed continent that once connected Madagascar to India, used to explain why lemur bones exist
+      in both places. When continental drift was accepted, Lamuria was dismissed. But in the lore,
+      <strong>Greater Lamuria</strong> exists in Akupara — it drifted through the ice wall.
+    </p>
+
+    <h2>Prester John</h2>
+    <p>
+      A legendary Christian ruler of marvelous faraway lands described in medieval chronicles. His kingdom
+      of mythical beasts and half-human hybrids maps directly to <strong>Visania</strong> in Akupara.
+    </p>
+
+    <h2>The Man from Taured</h2>
+    <p>
+      In the 1960s, a man arrived at Tokyo airport claiming to be from "Taured" — a country between Spain
+      and France that doesn't exist. He had a passport, stamps, and documentation. He vanished overnight
+      from a guarded room. In the lore, <strong>New Taured</strong> exists in Akupara.
+    </p>
+
+    <h2>Camelot & King Arthur</h2>
+    <p>
+      The legendary kingdom of Camelot and its knights didn't just disappear — they sailed beyond the ice
+      wall and founded <strong>the Avalons</strong> and <strong>Arthornia</strong> in Atlas.
+    </p>
+
+    <h2>Doveland</h2>
+    <p>
+      A city in Wisconsin that thousands of people believe they've visited, but which never actually existed
+      on any map. In the lore, <strong>Doveland</strong> exists in Akupara — perhaps transported there by
+      Hyperborea.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Manurva', href: '/akupara/manurva', type: 'location' },
+    { label: 'Greater Lamuria', href: '/akupara/greater-lamuria', type: 'location' },
+    { label: 'Visania', href: '/akupara/visania', type: 'location' },
+    { label: 'The Avalons', href: '/atlas/avalons', type: 'location' },
+    { label: 'Mythology', href: '/mythology', type: 'location' },
+  ]} />
+</PageLayout>

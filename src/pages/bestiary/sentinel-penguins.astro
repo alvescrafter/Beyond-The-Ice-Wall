@@ -1,0 +1,49 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Sentinel Penguins"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Sentinel Penguins' }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="Sentinel Penguins"
+    subtitle="Guardians of the Ice Wall"
+    quote="Massive penguins that stand guard at the gates — the first line of defense against what lies beyond."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Sentinel Penguins are the <strong>first creatures encountered</strong> when approaching the Antarctic
+      Ice Wall. They are massive — far larger than any penguin on Earth — and they stand in formation along
+      the base of the wall like sentinels on guard duty. Their name is both descriptive and prophetic.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <ul>
+      <li><strong>Size:</strong> Significantly larger than Emperor penguins; some reports suggest 6+ feet tall</li>
+      <li><strong>Behavior:</strong> Stand in organized formations along the ice wall</li>
+      <li><strong>Diet:</strong> Fish from the surrounding waters</li>
+      <li><strong>Intelligence:</strong> Appear to have some form of organized social structure</li>
+    </ul>
+
+    <h2>Connection to the Cinti</h2>
+    <p>
+      The <strong>Cinti people</strong> who inhabit Sentinel's Gate have a deep relationship with these
+      penguins. The Cinti have learned to live alongside them, and the penguins serve as an early warning
+      system for dangers approaching from beyond the wall.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Sentinel's Gate", href: '/earth/sentinels-gate', type: 'location' },
+    { label: 'Earth', href: '/earth', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

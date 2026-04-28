@@ -1,0 +1,62 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Dragons & Fireworms"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Dragons & Fireworms' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Dragons & Fireworms"
+    subtitle="Lair of the Draconic Isles"
+    quote="Fireworms that swim through lava, wyverns that hunt from the sky, and living fire itself."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The <strong>Draconic Isles</strong> of Akupara are home to the most fearsome creatures in the known
+      world — dragons, fireworms, wyverns, and even living fire. These creatures have inspired dragon myths
+      across every human culture.
+    </p>
+
+    <h2>Fireworms (Blood Worms)</h2>
+    <p>
+      Fireworms, also called <strong>blood worms</strong>, are massive serpentine creatures that swim through
+      lava and molten rock. They are the most common draconic creature in the Draconic Isles. Their bodies
+      are adapted to extreme heat, and they can survive in temperatures that would melt steel.
+    </p>
+
+    <h2>Wyverns</h2>
+    <p>
+      Wyverns are <strong>two-legged dragons</strong> with leathery wings and barbed tails. They are smaller
+      than true dragons but far more numerous. They hunt in packs, using their venomous tail barbs to
+      incapacitate prey before moving in for the kill.
+    </p>
+
+    <h2>True Dragons</h2>
+    <p>
+      True dragons are the rarest and most powerful creatures in the Draconic Isles. They are massive —
+      capable of blocking out the sun with their wingspan — and possess intelligence that rivals humans.
+      They are solitary creatures that claim vast territories.
+    </p>
+
+    <h2>Living Fire</h2>
+    <p>
+      The most bizarre inhabitant of the Draconic Isles is <strong>living fire</strong> — sentient flames
+      that move with purpose and seem to possess some form of consciousness. They drift through the volcanic
+      landscape, consuming anything flammable in their path.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Draconic Isles', href: '/akupara/draconic-isles', type: 'location' },
+    { label: 'Volcanic Wastes', href: '/outer-wastes/volcanic-wastes', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

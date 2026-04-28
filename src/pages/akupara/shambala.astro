@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Shambala — Gates to Agartha"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Shambala' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Shambala"
+    subtitle="Gates to Agartha"
+    quote="Where massive caverns the size of US states lead down to Hollow Earth — and beings crawl from the darkness."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Shambala, much like Shangri-La, is a mystical idealized city from real-life mythos — a Buddhist kingdom
+      that was said to be a perfect place. Many real-life expeditions to find Shambala and the gates to
+      Agartha have occurred, even as recently as World War II and the early 2000s. People never found it
+      because it's here, in the Montaigne Ring.
+    </p>
+
+    <h2>The Gates to Agartha</h2>
+    <p>
+      Shambala is a land of massive caverns, hills, and valleys. In these gigantic ravines, there are cities
+      and beings that live there. Just like the name suggests, it is the <strong>gateway to Agartha and
+      Hollow Earth</strong>. The caverns on the map are massive cosmic-sized holes — as big as entire US states —
+      and these holes lead down into the hollowness of Akupara.
+    </p>
+
+    <h2>Creatures & Inhabitants</h2>
+    <ul>
+      <li><strong>Cave-Dwelling Humanoids</strong> — Beings that seem to have devolved into mangled cave dwellers</li>
+      <li><strong>Flying Beasts</strong> — Large bird-like creatures that fly from cavern to cavern</li>
+      <li><strong>City Dwellers</strong> — People who live in the cities within the caverns, reportedly peaceful</li>
+    </ul>
+
+    <h2>Significance</h2>
+    <p>
+      Shambala is essentially Swiss cheese in the Montaigne Ring — holes punched through it that lead down
+      to Hollow Earth and Agartha. This is how one enters the inner world, making it one of the most
+      significant locations in all of Gaia.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Montaigne Ring', href: '/akupara/montaigne-ring', type: 'location' },
+    { label: 'Shangri-La', href: '/akupara/shangri-la', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>

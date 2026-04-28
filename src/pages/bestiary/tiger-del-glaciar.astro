@@ -1,0 +1,49 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Tiger del Glaciar"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Tiger del Glaciar' }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="Tiger del Glaciar"
+    subtitle="The Glacial Tiger"
+    quote="A massive tiger with obsidian-like claws — the apex predator of the ice wall's second gate."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Tiger del Glaciar is a <strong>massive feline predator</strong> that inhabits Tiger's Gate, the
+      second of the four gates through the Antarctic Ice Wall. These creatures are the apex predators of
+      their territory, feared by all who approach.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <ul>
+      <li><strong>Size:</strong> Larger than any known terrestrial big cat</li>
+      <li><strong>Claws:</strong> Made of obsidian-like material; used for weapons by the Serpentes tribe</li>
+      <li><strong>Fur:</strong> White and ice-blue camouflage against the glacier</li>
+      <li><strong>Eyes:</strong> Piercing blue, adapted for the perpetual twilight of the ice wall</li>
+    </ul>
+
+    <h2>Obsidian Weapons</h2>
+    <p>
+      The <strong>Serpentes tribe</strong> that inhabits Tiger's Gate harvests the obsidian-like claws from
+      dead Tiger del Glaciar to craft weapons. These obsidian weapons are incredibly sharp and durable —
+      far superior to any steel. The Serpentes have built their entire warrior culture around these weapons.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Tiger's Gate", href: '/earth/tigers-gate', type: 'location' },
+    { label: "Serpent's Gate", href: '/earth/serpents-gate', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

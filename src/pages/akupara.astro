@@ -1,0 +1,77 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import CardGrid from '../components/CardGrid.astro';
+---
+
+<PageLayout
+  title="Akupara — The Third Globe"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Akupara"
+    subtitle="The Bottom Globe — The World-Bearing Turtle"
+    quote="Where magic flows freely, gods walk the land, and reality is merely a suggestion."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      Akupara is the bottom and largest globe of Gaia — <strong>6 to 7 times the size of Earth</strong>. 
+      Named after the world-bearing turtle of Hindu mythology, Akupara holds up Atlas and Earth above it. 
+      It was the <strong>first globe to form</strong>, over 4 billion years ago, making it the most ancient 
+      and primordial of the three.
+    </p>
+    <p>
+      With minimal Aether, magic is free-flowing. Gods, deities, and ethereal beings walk openly. 
+      The landscapes are grander, the creatures more esoteric, and the civilizations more enlightened — 
+      or more terrifying. An estimated <strong>6 billion people</strong> live here, though most of the 
+      66 named land masses remain unexplored.
+    </p>
+    <p>
+      Akupara is accessed through the <strong>Montaigne Ring</strong> — a treacherous barrier of mountains 
+      and canyons that makes Earth's Ice Wall look tame. It has <strong>two suns</strong> that orbit around it.
+    </p>
+  </div>
+
+  <CardGrid
+    title="Continents of Akupara"
+    columns={3}
+    items={[
+      { title: 'Abrais', subtitle: 'The Glowing Isles', href: '/akupara/abrais', description: 'Everything glows. Red Israelites. Shamir material. Monopods roam the north.', globe: 'akupara', icon: '✨' },
+      { title: 'Ü', subtitle: 'Monopod Island', href: '/akupara/u', description: 'Small tropical island inhabited entirely by monopods.', globe: 'akupara', icon: '🦶' },
+      { title: 'Xia', subtitle: 'Palace of the Jade Dragons', href: '/akupara/xia', description: 'The Jade Emperor — a surviving Suminite. Original Chinese people. Temperate south, desert north.', globe: 'akupara', icon: '🐉' },
+      { title: 'Visania', subtitle: 'Kingdom of Prester John', href: '/akupara/visania', description: 'Mythical creatures. Nubians. Harpies and sirens. Named after the legendary Christian king.', globe: 'akupara', icon: '👑' },
+      { title: 'New Cahokia', subtitle: 'Kingdom of the Mounds', href: '/akupara/new-cahokia', description: 'Cahokian descendants from North America. Pyramids. Winged creatures.', globe: 'akupara', icon: '🏛️' },
+      { title: 'Nut', subtitle: "Heaven's Gate", href: '/akupara/nut', description: 'Tiny island with a giant pyramid. Winged beasts. Egyptian mythology connection.', globe: 'akupara', icon: '🔺' },
+      { title: 'Iwas', subtitle: 'The Levitating Continent', href: '/akupara/iwas', description: 'The largest floating landmass in all of Gaia. Never touched by humans. Angels and griffins.', globe: 'akupara', icon: '🏝️' },
+      { title: 'Manurva', subtitle: 'Croatan', href: '/akupara/manurva', description: 'Lost Colony of Roanoke descendants. Native American tribes. The Croatan mystery solved.', globe: 'akupara', icon: '🏕️' },
+      { title: 'Weldrum', subtitle: 'Land of Trolls', href: '/akupara/weldrum', description: 'Goblins from Aten grew into giants here. Massive trees. Rich nutrients. Destiny Manifest.', globe: 'akupara', icon: '🧌' },
+      { title: 'Palibius', subtitle: "The Psychonaut's Oasis", href: '/akupara/palibius', description: 'A literal psychedelic trip. Entities walk freely. Magic in the open. Swirling skies.', globe: 'akupara', icon: '🌀' },
+      { title: 'Sila & Caribdis', subtitle: 'Home of the Harpies', href: '/akupara/sila-caribdis', description: 'Greek mythology made real. Half-bird half-human harpies. Mountain caves. High elevation.', globe: 'akupara', icon: '🦅' },
+      { title: 'Draconic Isles', subtitle: 'Dragon Lairs', href: '/akupara/draconic-isles', description: 'Fireworms, blood worms, wyverns, dragons. Volcanic. Living fire. No human should go here.', globe: 'akupara', icon: '🔥' },
+      { title: 'Garnia', subtitle: 'The Lost World', href: '/akupara/garnia', description: 'Narnia-like. Human-animal hybrids. Sentient speaking creatures. Ancient castle ruins.', globe: 'akupara', icon: '🦁' },
+      { title: 'Terra Nova', subtitle: 'Legacy of the Suminites', href: '/akupara/terra-nova', description: 'Suminite ruins. Cathedrals. One of the last strongholds of the ancient civilization.', globe: 'akupara', icon: '🏚️' },
+      { title: 'Eden', subtitle: 'Garden of Eden', href: '/akupara/eden', description: 'Biblical paradise. Lush rivers and mist. Where life began — or where it was sent.', globe: 'akupara', icon: '🍎' },
+      { title: 'Patmos', subtitle: 'Fortress of Yakub', href: '/akupara/patmos', description: 'Yakub the scientist. Biochemistry. Human-animal hybrids. NOI lore connection.', globe: 'akupara', icon: '🧬' },
+      { title: 'Sequoia', subtitle: 'Forest of Giants', href: '/akupara/sequoia', description: 'Avatar-like trees thousands of feet tall. Mega-fauna. Saber-tooth tiger crosses. No humans can survive here.', globe: 'akupara', icon: '🌲' },
+      { title: 'Oracula', subtitle: 'Land of the Prophets', href: '/akupara/oracula', description: 'Instant déjà vu. Nostradamus connection. Every conscious mind gains higher reasoning.', globe: 'akupara', icon: '🔮' },
+      { title: 'Shangri-La', subtitle: 'Garden of the Vogelvolk', href: '/akupara/montaigne-ring/shangri-la', description: 'Sapient dinosaurs. Five species. Trade-based civilization. Dinotopia made real.', globe: 'akupara', icon: '🦕' },
+      { title: 'Shambala', subtitle: 'Gates to Agartha', href: '/akupara/montaigne-ring/shambala', description: 'Gateway to Hollow Earth. Massive caverns. Buddhist kingdom. Swiss-cheese terrain.', globe: 'akupara', icon: '🕳️' },
+      { title: 'Yotenheimar', subtitle: 'Land of the Divine', href: '/akupara/yotenheimar', description: 'Norse mythology. Titans and high deities. Not meant for mortal travel.', globe: 'akupara', icon: '⚡' },
+    ]}
+  />
+
+  <CardGrid
+    title="The Montaigne Ring"
+    columns={3}
+    items={[
+      { title: 'Niflheim', subtitle: 'Land of the Six Gates', href: '/akupara/montaigne-ring/niflheim', description: 'Norse-inspired frozen hellscape. Ice creatures and giants. One of the only entrances to Akupara.', globe: 'akupara', icon: '❄️' },
+      { title: 'Alfus', subtitle: 'The Endless Rivers', href: '/akupara/montaigne-ring/alfus', description: 'Rivers bigger than Madagascar. Lovecraftian fish creatures. A dead end.', globe: 'akupara', icon: '🌊' },
+      { title: 'Chinovation Isles', subtitle: 'Cities of Giants', href: '/akupara/montaigne-ring/chinovation-isles', description: 'Floating archipelago. Miocene-era megafauna. The Rock — Argentavis the size of airplanes.', globe: 'akupara', icon: '🪨' },
+    ]}
+  />
+</PageLayout>

@@ -1,0 +1,54 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Sila & Charybdis — Home of the Harpies"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Sila & Charybdis' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Sila & Charybdis"
+    subtitle="Home of the Harpies"
+    quote="Between a rock and a hard place — where Greek legend becomes terrifying reality."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The names Sila and Charybdis come directly from <strong>Greek legend and mythology</strong>. In the
+      Odyssey, Sila is a half-lizard, half-woman creature that hides on one side of a body of water, while
+      Charybdis is a giant creature that creates whirlpools with its mouth — thousands of rows of teeth
+      spinning in a vortex. The tale symbolizes being between a rock and a hard place.
+    </p>
+    <p>
+      In the Beyond the Ice Wall lore, these sister continents are exactly that — <strong>the literal
+      embodiment of the myth</strong>.
+    </p>
+
+    <h2>The Harpies</h2>
+    <p>
+      The continent is very mountainous, high in elevation, and the things that live here are <strong>harpies</strong>.
+      These creatures have the bodies of birds — wings, multiple feet, feathers — but with the head and neck
+      of a human. They live up in the high mountains, in caves and caverns, flying back and forth to the
+      rivers below to catch their food.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Very mountainous, high elevation, airy peaks</li>
+      <li><strong>Inhabitants:</strong> Harpies — bird-bodied creatures with human heads</li>
+      <li><strong>Atmosphere:</strong> Windy, craggy, dangerous — the embodiment of the ancient myth</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Garnia', href: '/akupara/garnia', type: 'location' },
+    { label: 'Draconic Isles', href: '/akupara/draconic-isles', type: 'location' },
+  ]} />
+</PageLayout>

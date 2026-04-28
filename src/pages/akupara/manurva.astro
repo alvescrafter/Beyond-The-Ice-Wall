@@ -1,0 +1,53 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Manurva — The Lost Colony of Roanoke"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Manurva' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Manurva"
+    subtitle="The Lost Colony of Roanoke"
+    quote="Where the Croatan people ended up — carved into a tree on Earth, found alive in Akupara."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Manurva, also known as <strong>Croatan</strong>, is one of the most fascinating lands in Akupara because
+      of its direct connection to one of America's greatest mysteries — the <strong>Lost Colony of Roanoke</strong>.
+    </p>
+
+    <h2>The Roanoke Connection</h2>
+    <p>
+      In real life, an entire colony went missing after the people running it left for two years. When they
+      returned, all they found was the word <strong>"CROATOAN"</strong> carved into a tree on the outside of
+      the settlement. The colonists and their families were never seen again. The Croatan were an Indian band
+      of people, but the colonists were never found among them.
+    </p>
+    <p>
+      In the Beyond the Ice Wall lore, somehow those peoples got here to Manurva in Akupara. The remnants
+      and remains of the Croatan tribe live here to this day — the lost colonists of Roanoke, found at last
+      beyond the ice wall.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Inhabitants:</strong> Descendants of the Lost Colony of Roanoke and the Croatan people</li>
+      <li><strong>Location:</strong> In the Carousel Ocean, near New Cahokia</li>
+      <li><strong>Significance:</strong> Solves one of America's oldest mysteries</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'New Cahokia', href: '/akupara/new-cahokia', type: 'location' },
+    { label: 'Visania', href: '/akupara/visania', type: 'location' },
+  ]} />
+</PageLayout>

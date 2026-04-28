@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Atlas Creatures"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Atlas Creatures' }]}
+  depthLevel={2}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Creatures of Atlas"
+    subtitle="Wonders of the Second Globe"
+    quote="From the singing birds of Aten to the giant lizards of Kerva-Kabola — Atlas teems with life."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Atlas is home to a vast array of creatures, many of which are unique to specific continents. The
+      moderate Aether levels of Atlas allow for more stable ecosystems than Akupara, but the creatures
+      here are still far stranger than anything on Earth.
+    </p>
+
+    <h2>Notable Atlas Creatures</h2>
+    <ul>
+      <li><strong>Sentinel Penguins</strong> — Massive penguins that guard the ice wall gates</li>
+      <li><strong>Tiger del Glaciar</strong> — Glacial tigers with obsidian claws</li>
+      <li><strong>Giant Sea Serpents</strong> — Massive serpentine creatures in the waters around Atlas</li>
+      <li><strong>The Zoad</strong> — Peaceful hippo-elephant beings of Germania</li>
+      <li><strong>The Blemier</strong> — Headless warriors of Xenonia</li>
+      <li><strong>Giant Lizards</strong> — Massive reptiles of Kerva-Kabola, ridden by the Nashivoyo</li>
+      <li><strong>Armored Sauropods</strong> — Dinosaur-like creatures of Patacia</li>
+      <li><strong>Singing Birds of Aten</strong> — Birds whose songs create orchestral music</li>
+      <li><strong>Beaosod</strong> — Mysterious creatures of the Atlas wilds</li>
+      <li><strong>Hargle</strong> — Predatory creatures that hunt in the Atlas forests</li>
+      <li><strong>Northern Terror Birds</strong> — Massive flightless predatory birds</li>
+      <li><strong>Horned Fish</strong> — Bizarre aquatic creatures with horns</li>
+    </ul>
+
+    <h2>Plant-Animal Reversal</h2>
+    <p>
+      In Men-Nevice, the Isles of Deception, <strong>plants are animals and animals are plants</strong>.
+      This creates an ecosystem unlike anything else in Gaia, where the traditional roles of flora and
+      fauna are completely reversed.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Atlas Overview', href: '/atlas', type: 'location' },
+    { label: 'The Blemier', href: '/bestiary/blemier', type: 'creature' },
+    { label: 'The Zoad', href: '/bestiary/zoad', type: 'creature' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

@@ -1,0 +1,78 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import DepthIndicator from '../components/DepthIndicator.astro';
+
+export interface Props {
+  title: string;
+  description?: string;
+  globe?: 'earth' | 'atlas' | 'akupara' | 'wastes' | 'cosmology';
+  breadcrumbs?: Array<{ label: string; href?: string }>;
+  depthLevel?: number; // 0-4: Earth(4)=normal, Atlas(3), Akupara(1-2), Wastes(0)
+  depthLabel?: string;
+}
+
+const { 
+  title, 
+  description, 
+  globe = 'cosmology', 
+  breadcrumbs = [], 
+  depthLevel = 4,
+  depthLabel = 'Earth'
+} = Astro.props;
+---
+
+<BaseLayout title={title} description={description} globe={globe}>
+  <Navbar slot="navbar" />
+
+  <div class="page-container py-6">
+    <div class="flex flex-col lg:flex-row gap-6">
+      <!-- Sidebar -->
+      <aside class="hidden lg:block w-64 shrink-0">
+        <div class="sticky top-6 space-y-6">
+          <Breadcrumb items={breadcrumbs} />
+          <DepthIndicator level={depthLevel} label={depthLabel} />
+          
+          <!-- Glossary Sidebar -->
+          <div class="card">
+            <h3 class="font-display text-parchment-100 text-sm uppercase tracking-wider mb-3">Key Terms</h3>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <dt class="text-ice-blue-400 font-medium">Aether</dt>
+                <dd class="text-parchment-300">The substance that stabilizes reality; dense at high elevation</dd>
+              </li>
+              <li>
+                <dt class="text-ice-blue-400 font-medium">Azoth</dt>
+                <dd class="text-parchment-300">Anti-aether; flows through all matter; concentrated at Earth's core</dd>
+              </li>
+              <li>
+                <dt class="text-ice-blue-400 font-medium">Gaia</dt>
+                <dd class="text-parchment-300">The planetary snowman: Earth, Atlas, Akupara</dd>
+              </li>
+              <li>
+                <dt class="text-ice-blue-400 font-medium">Suminite</dt>
+                <dd class="text-parchment-300">Ancient sentient reptilian race; pre-human civilization</dd>
+              </li>
+              <li>
+                <dt class="text-ice-blue-400 font-medium">Blemier</dt>
+                <dd class="text-parchment-300">Sapient headless beings; facial features on torso</dd>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <div class="flex-1 min-w-0">
+        <!-- Mobile breadcrumb -->
+        <div class="lg:hidden mb-4">
+          <Breadcrumb items={breadcrumbs} />
+          <DepthIndicator level={depthLevel} label={depthLabel} />
+        </div>
+        
+        <slot />
+      </div>
+    </div>
+  </div>
+</BaseLayout>

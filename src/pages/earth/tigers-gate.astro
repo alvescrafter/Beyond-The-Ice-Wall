@@ -1,0 +1,70 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+
+<PageLayout
+  title="Tiger's Gate"
+  globe="earth"
+  breadcrumbs={[{ label: 'Earth', href: '/earth' }, { label: "Tiger's Gate" }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="Tiger's Gate"
+    subtitle="The Western Passage"
+    quote="Where men fight tigers with obsidian weapons in gladiatorial combat."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Tiger's Gate is the break in the ice wall on the <strong>western side</strong>. This entrance 
+      is known for its hilly and harsh environments, with hot springs, volcanoes, and running rivers 
+      running wild through the untamed land.
+    </p>
+
+    <h2>The Tiger del Glaciar</h2>
+    <p>
+      The gate is named after the <strong>Tiger del Glaciar</strong> — the "tiger of the glacier." 
+      These are physically massive animals, not too dissimilar from saber-tooth tigers. They possess 
+      extreme hunting capabilities, stalk their prey for days, and can jump and bound with terrifying 
+      agility.
+    </p>
+
+    <h2>Peoples & Culture</h2>
+    <p>
+      The native peoples of Tiger's Gate are very large and hearty — so strong naturally that they 
+      <strong>fight these tigers in gladiatorial combat</strong> in some of the colonies. They brandish 
+      <strong>obsidian weapons</strong> because obsidian is rich in the grounds here, and they wear 
+      the skins of the tigers they kill as trophies.
+    </p>
+    <p>
+      The majority of humans who have settled Tiger's Gate are of <strong>Spanish descent</strong>, 
+      save for a few British colonies. The people make their living through fishing and hunting, and 
+      they are specifically known for hating and detesting pirates — they always try to ward them away.
+    </p>
+    <p>
+      Tiger's Gate is not a very common gate to go through for explorers, partially because of how 
+      dangerous it is to reach and because the people are not welcoming of pirates and travelers.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Hilly, harsh, with hot springs and active volcanoes</li>
+      <li><strong>Climate:</strong> Volcanic warmth mixed with cold — extreme temperature variations</li>
+      <li><strong>Resources:</strong> Rich obsidian deposits used for weapons</li>
+      <li><strong>Fauna:</strong> Tiger del Glaciar, volcanic-adapted creatures</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Sentinel's Gate", href: '/earth/sentinels-gate', type: 'location' },
+    { label: "Serpent's Gate", href: '/earth/serpents-gate', type: 'location' },
+    { label: "Leviathan's Gate", href: '/earth/leviathans-gate', type: 'location' },
+    { label: 'Patacia', href: '/atlas/patacia', type: 'location' },
+    { label: 'Tiger del Glaciar', href: '/bestiary/tiger-del-glaciar', type: 'creature' },
+  ]} />
+</PageLayout>

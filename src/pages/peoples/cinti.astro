@@ -1,0 +1,49 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Cinti"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Cinti' }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="The Cinti"
+    subtitle="Guardians of Sentinel's Gate"
+    quote="The only known human tribe to permanently inhabit the ice wall — living alongside penguins at the edge of the world."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Cinti are a <strong>human tribe</strong> that lives at Sentinel's Gate, the first of the four gates
+      through the Antarctic Ice Wall. They are the only known human tribe to permanently inhabit the ice wall
+      itself. They have developed a unique relationship with the <strong>Sentinel Penguins</strong> that share
+      their territory.
+    </p>
+
+    <h2>Culture</h2>
+    <p>
+      The Cinti have adapted to the extreme cold and perpetual twilight of the ice wall. They build their
+      homes into the ice itself, creating elaborate cave systems that provide insulation and protection from
+      the wind. Their diet consists primarily of fish and penguin eggs (harvested sustainably).
+    </p>
+
+    <h2>Relationship with Penguins</h2>
+    <p>
+      Unlike any other human group, the Cinti have a <strong>symbiotic relationship with the Sentinel Penguins</strong>.
+      The penguins serve as an early warning system for dangers approaching from beyond the wall, and the
+      Cinti protect the penguin colonies from predators. This relationship has existed for generations.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Sentinel's Gate", href: '/earth/sentinels-gate', type: 'location' },
+    { label: 'Sentinel Penguins', href: '/bestiary/sentinel-penguins', type: 'creature' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

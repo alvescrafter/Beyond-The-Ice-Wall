@@ -1,0 +1,51 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Doveland"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Doveland' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Doveland"
+    subtitle="The City That Shouldn't Exist"
+    quote="Thousands remember visiting — but no map shows it. A city that exists between worlds."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Doveland is based on the real-world urban legend of <strong>a city in Wisconsin that thousands of people
+      claim to have visited, but which doesn't exist on any map</strong>. People have described driving through
+      Doveland, stopping at its gas stations, eating at its restaurants — but when they try to return, they
+      can never find it again.
+    </p>
+
+    <h2>In Akupara</h2>
+    <p>
+      In the Beyond the Ice Wall lore, <strong>Doveland is real</strong> — it exists in Akupara. The people
+      who "visited" Doveland may have slipped through dimensional boundaries, briefly entering Akupara before
+      being returned to Earth. Doveland may have been transported to Akupara by Hyperborea or some other
+      Aether phenomenon.
+    </p>
+
+    <h2>The Mystery</h2>
+    <p>
+      Doveland represents one of the strangest phenomena in the BTIW lore — a place that exists in two
+      dimensions simultaneously. It can be visited from Earth, but only accidentally and never intentionally.
+      Those who try to find it from Akupara report similar difficulties — it seems to appear and disappear
+      at will.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Real-World Legends', href: '/mythology/real-world-legends', type: 'location' },
+    { label: 'New Tarid', href: '/akupara/new-tarid', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>

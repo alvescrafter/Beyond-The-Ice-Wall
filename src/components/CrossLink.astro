@@ -1,0 +1,29 @@
+---
+export interface Props {
+  name: string;
+  href: string;
+  type?: 'creature' | 'people' | 'location' | 'mythology';
+}
+
+const { name, href, type = 'location' } = Astro.props;
+
+const typeStyles: Record<string, string> = {
+  creature: 'text-ember-400 border-ember-500/30 hover:bg-ember-500/10',
+  people: 'text-aether-300 border-aether-400/30 hover:bg-aether-400/10',
+  location: 'text-ice-blue-400 border-ice-blue-500/30 hover:bg-ice-blue-500/10',
+  mythology: 'text-parchment-300 border-parchment-400/30 hover:bg-parchment-400/10',
+};
+
+const style = typeStyles[type] || typeStyles.location;
+---
+
+<a
+  href={href}
+  class={`inline-flex items-center gap-1.5 px-3 py-1.5 text-sm rounded-md border transition-colors duration-200 ${style}`}
+>
+  {type === 'creature' && <span>🐾</span>}
+  {type === 'people' && <span>👥</span>}
+  {type === 'location' && <span>📍</span>}
+  {type === 'mythology' && <span>📜</span>}
+  <span>{name}</span>
+</a>

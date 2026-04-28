@@ -1,0 +1,60 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Zura — God's Deception"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Zura' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Zura"
+    subtitle="God's Deception"
+    quote="Where reality is a suggestion — you see one thing, but it's not actually occurring."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Zura is a huge land mass roughly the size of Europe, and it has gained a reputation with sailors and
+      travelers as <strong>another place you just cannot trust</strong>. The physical world can distort here,
+      and the reality you see might not actually be reality. Misty temperate woodlands, highland deserts,
+      swamps, mountain ranges, and archipelagos — all sorts of environments exist here, but none of them
+      can be trusted.
+    </p>
+
+    <h2>God's Deception</h2>
+    <p>
+      Zura is nicknamed <strong>God's Deception</strong> because of the factors that make it untrustworthy.
+      The reality of things here is simply not true. You could see one thing, but it's not actually occurring.
+      There are things without heads walking around. People in places that don't exist. Entire civilizations
+      that you can't trust. Gigantic and enigmatic mushrooms grow here that have different effects on the
+      environment — and on you if you eat them.
+    </p>
+
+    <h2>The Zura Blemier</h2>
+    <p>
+      Zura is home to the <strong>Zura Blemier</strong> — a sapient large creature that walks around on two
+      legs. This is the first example of a <strong>Blemier</strong>, which are creatures that don't have a head
+      — their facial features are on their torso instead. These are the only non-human sapient entities
+      in Atlas (besides the Zoad of Germania), and they add to the deception of this land.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Misty temperate woodlands, highland deserts, swamps, mountain ranges, archipelagos</li>
+      <li><strong>Climate:</strong> Variable and deceptive — what you see may not be real</li>
+      <li><strong>Notable Features:</strong> Reality distortion, enigmatic mushrooms, Blemier inhabitants</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Patacia', href: '/atlas/patacia', type: 'location' },
+    { label: 'Germania', href: '/atlas/germania', type: 'location' },
+    { label: 'Xenonia', href: '/atlas/xenonia', type: 'location' },
+  ]} />
+</PageLayout>

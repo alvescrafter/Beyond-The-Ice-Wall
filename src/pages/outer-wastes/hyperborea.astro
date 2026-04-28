@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Hyperborea"
+  globe="outer-wastes"
+  breadcrumbs={[{ label: 'Outer Wastes', href: '/outer-wastes' }, { label: 'Asgard & Valhalla', href: '/outer-wastes/asgard-valhalla' }, { label: 'Hyperborea' }]}
+  depthLevel={2}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="Hyperborea"
+    subtitle="The Blessed Land"
+    quote="A land of perpetual sunshine beyond the north wind — where the Hyperboreans live in eternal bliss."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Hyperborea is the <strong>blessed land between Asgard and Valhalla</strong> in the outer wastes. In Greek
+      mythology, Hyperborea was a land of perpetual sunshine beyond the north wind, inhabited by a race of
+      giants who lived in perfect happiness. In the Beyond the Ice Wall lore, Hyperborea is real — and it
+      exists in the northwest quadrant of the outer wastes.
+    </p>
+
+    <h2>The Hyperboreans</h2>
+    <p>
+      The Hyperboreans are a race of <strong>giant, blessed beings</strong> who live in eternal bliss. They
+      are described as tall, beautiful, and peaceful — living in a land where the sun always shines and the
+      weather is always perfect. They are protected by Valhalla's vanguard, who have sworn to defend Hyperborea
+      against any threat, including Ragnarok.
+    </p>
+
+    <h2>Connection to Earth</h2>
+    <p>
+      The Greeks believed that Hyperborea was a real place — a land beyond the north wind where Apollo spent
+      his winters. The fact that Greek mythology describes a land of perpetual sunshine in the far north
+      suggests that the Greeks may have had contact with or knowledge of this place beyond the ice wall.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Asgard & Valhalla', href: '/outer-wastes/asgard-valhalla', type: 'location' },
+    { label: 'Norse Connections', href: '/mythology/norse-connections', type: 'location' },
+    { label: 'Greek Connections', href: '/mythology/greek-connections', type: 'location' },
+  ]} />
+</PageLayout>

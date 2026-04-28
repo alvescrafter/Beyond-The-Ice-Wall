@@ -1,0 +1,56 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Leviathans & Mosasaurs"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Leviathans & Mosasaurs' }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="Leviathans & Mosasaurs"
+    subtitle="Terrors of the Deep"
+    quote="Creatures from the age of dinosaurs that never went extinct — lurking in the waters of Leviathan's Gate."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The waters of <strong>Leviathan's Gate</strong> are home to creatures that should have gone extinct
+      millions of years ago. <strong>Mosasaurs</strong> — massive marine reptiles from the Cretaceous period —
+      still swim in these waters, alongside even larger creatures known simply as <strong>Leviathans</strong>.
+    </p>
+
+    <h2>Mosasaurs</h2>
+    <p>
+      Mosasaurs are enormous marine lizards that can grow up to <strong>50 feet in length</strong>. They are
+      apex predators of the deep waters around Leviathan's Gate, with powerful jaws lined with conical teeth.
+      They hunt in packs and are known to breach the surface dramatically.
+    </p>
+
+    <h2>Leviathans</h2>
+    <p>
+      Even larger than the mosasaurs, the true <strong>Leviathans</strong> are creatures of biblical scale.
+      They may be the source of the biblical Leviathan described in the Book of Job — a creature so massive
+      that no human could hope to capture or kill it. Their exact size is unknown, as they rarely surface
+      fully, but their wakes can capsize ships.
+    </p>
+
+    <h2>Connection to Biblical Lore</h2>
+    <p>
+      The Leviathan is described in the Bible as a sea monster of unimaginable power. In the Beyond the Ice
+      Wall lore, this creature is real — and it lives at Leviathan's Gate. The biblical description may have
+      been based on sightings by ancient explorers who made it through the ice wall.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Leviathan's Gate", href: '/earth/leviathans-gate', type: 'location' },
+    { label: 'Biblical Connections', href: '/mythology/biblical-connections', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

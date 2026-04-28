@@ -1,0 +1,56 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Men & Nevice — The Isles of Deception"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Men & Nevice' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Men & Nevice"
+    subtitle="The Isles of Deception"
+    quote="Where plants look like animals and animals look like plants — trust nothing."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Men & Nevice is an island peninsula known far and wide as the <strong>Isles of Deception</strong>.
+      Every natural creature and plant that inhabits these islands has evolved extraordinary camouflage abilities.
+      The most enigmatic feature: <strong>plants look like animals, and animals look like plants</strong>.
+    </p>
+    <p>
+      All living beings on the Isles of Deception have adapted their bodies to warp and change their chemistry,
+      taking on completely different appearances. Because of this natural effect, very little is documented
+      about the islands — sailors warn that you should never go near them because <strong>you can't trust
+      anything on them</strong>.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      The islands are a maze of deceptive terrain. What appears to be a tree may be a creature lying in wait.
+      What looks like a harmless flower could be a predator's lure. The very ground beneath your feet might
+      shift and reveal itself as something alive. This makes Men & Nevice one of the most dangerous places
+      in Atlas — not because of overt hostility, but because of the fundamental untrustworthiness of
+      every sense and perception.
+    </p>
+
+    <h2>Notable Features</h2>
+    <ul>
+      <li><strong>Mimicry Flora</strong> — Plants that have evolved to resemble animals, insects, and even human forms</li>
+      <li><strong>Shapeshifting Fauna</strong> — Animals that can alter their coloration, shape, and even chemical composition to resemble plants or other creatures</li>
+      <li><strong>Deceptive Terrain</strong> — The landscape itself seems to shift and change, making mapping nearly impossible</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Thoth', href: '/atlas/thoth', type: 'location' },
+    { label: 'The Avalons', href: '/atlas/avalons', type: 'location' },
+    { label: 'Zura', href: '/atlas/zura', type: 'location' },
+  ]} />
+</PageLayout>

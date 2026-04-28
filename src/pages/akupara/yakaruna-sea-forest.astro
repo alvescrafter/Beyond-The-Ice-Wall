@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Yakaruna Sea Forest"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Yakaruna Sea Forest' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Yakaruna Sea Forest"
+    subtitle="Where Trees Grow Underwater"
+    quote="An island nation where trees sprout from the ocean floor and mammals walk beneath crystal-clear waters."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Yakaruna Sea Forest is one of the most intriguing places in all of Akupara — an island nation
+      surrounded by shallow water where <strong>trees, animals, and plants have adapted to grow underwater</strong>
+      from the ground. The plant growth here is incredibly thick. Trees sprout from the sand and grow through
+      the salt water. Mammals walk on the ocean floor and can somehow breathe oxygen.
+    </p>
+
+    <h2>The Underwater Ecosystem</h2>
+    <p>
+      The water here is <strong>crystal clear blue</strong>. The lands and islands above water are constantly
+      marshy and almost sinking, held together by the roots of the trees that grow beneath them in the water.
+      It's a surreal landscape where the boundary between land and sea has been erased.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Water:</strong> Crystal clear, shallow, with trees growing from the ocean floor</li>
+      <li><strong>Land:</strong> Marshy, sinking islands held together by underwater root systems</li>
+      <li><strong>Fauna:</strong> Mammals that walk on the ocean floor and breathe oxygen</li>
+      <li><strong>Flora:</strong> Thick underwater forests with salt-water adapted trees</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Greater Lamuria', href: '/akupara/greater-lamuria', type: 'location' },
+    { label: 'Sequoia', href: '/akupara/sequoia', type: 'location' },
+  ]} />
+</PageLayout>

@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Garnia — The Lost World"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Garnia' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Garnia"
+    subtitle="The Lost World"
+    quote="A prehistoric nightmare where human-animal hybrids run free and ancient castle ruins loom in the mist."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Garnia is one of the biggest continents in all of Akupara, and it's been made famous for its almost
+      storybook quality. It is a <strong>prehistoric nightmare</strong> with giant expanses where human and
+      animal hybrids run free. Gargantuan snakes and beasts of the field with wings soar through the skies.
+      The lands are lush with vegetation, and mist rolls over everything.
+    </p>
+
+    <h2>Creatures & Inhabitants</h2>
+    <ul>
+      <li><strong>Human-Animal Hybrids</strong> — Creatures that can be sentient and speak, connecting with people</li>
+      <li><strong>Gargantuan Snakes</strong> — Massive serpents that slither through the mist</li>
+      <li><strong>Winged Beasts</strong> — Creatures of the field with wings that blot out the sun</li>
+      <li><strong>Ancient Castle Ruins</strong> — Huge ancient structures from unknown civilizations</li>
+    </ul>
+
+    <h2>Atmosphere</h2>
+    <p>
+      Garnia is essentially what Narnia would be if it were real — a princessy, misty, magical place where
+      creatures can be sentient and speak. Human-animal hybrids are common. The entire continent feels like
+      stepping into a fairy tale that's been overgrown and forgotten for millennia.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Sila & Charybdis', href: '/akupara/sila-charybdis', type: 'location' },
+    { label: 'Draconic Isles', href: '/akupara/draconic-isles', type: 'location' },
+  ]} />
+</PageLayout>

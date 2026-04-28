@@ -1,0 +1,77 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import { timelineEvents } from '../data/timeline';
+
+const sortedEvents = [...timelineEvents].sort((a, b) => a.dateSort - b.dateSort);
+
+const globeColors = {
+  earth: 'border-ice-blue-500/50 bg-ice-blue-500/10',
+  atlas: 'border-aether-400/50 bg-aether-400/10',
+  akupara: 'border-ember-500/50 bg-ember-500/10',
+  wastes: 'border-waste-500/50 bg-waste-500/10',
+  cosmology: 'border-parchment-400/50 bg-parchment-400/10',
+};
+
+const dotColors = {
+  earth: 'bg-ice-blue-500',
+  atlas: 'bg-aether-400',
+  akupara: 'bg-ember-500',
+  wastes: 'bg-waste-500',
+  cosmology: 'bg-parchment-400',
+};
+---
+
+<PageLayout
+  title="Timeline"
+  globe="cosmology"
+  breadcrumbs={[{ label: 'Timeline' }]}
+  depthLevel={4}
+  depthLabel="Overview"
+>
+  <HeroSection
+    title="Timeline"
+    subtitle="From the Formation of Gaia to 1830 AD"
+    quote="Four billion years of history, compressed into a single thread."
+    globe="cosmology"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      The history of Gaia spans billions of years — from the primordial formation of Akupara to the 
+      current setting of 1830 AD. Below is a chronological timeline of the most significant events.
+    </p>
+  </div>
+
+  <div class="relative">
+    <!-- Timeline line -->
+    <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-navy-700/50"></div>
+
+    {sortedEvents.map((event, index) => {
+      const isLeft = index % 2 === 0;
+      const colorClass = globeColors[event.globe] || globeColors.cosmology;
+      const dotClass = dotColors[event.globe] || dotColors.cosmology;
+      const positionClass = isLeft ? 'md:pr-[52%] md:text-right' : 'md:pl-[52%]';
+      const marginClass = isLeft ? 'md:mr-8' : 'md:ml-8';
+      
+      return (
+        <div class={`relative mb-8 md:mb-12 ${positionClass}`}>
+          <!-- Dot on the line -->
+          <div class={`absolute left-4 md:left-1/2 w-3 h-3 rounded-full ${dotClass} -translate-x-1/2 -translate-y-1/2 top-6 z-10 ring-4 ring-navy-950`}></div>
+          
+          <!-- Content card -->
+          <div class={`ml-10 md:ml-0 ${marginClass} max-w-lg`}>
+            <div class={`card border ${colorClass} p-5`}>
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-xs font-medium text-parchment-400 uppercase tracking-wider">{event.era}</span>
+              </div>
+              <h3 class="font-display text-parchment-100 text-lg mb-1">{event.title}</h3>
+              <p class="text-ice-blue-400 text-sm font-medium mb-2">{event.date}</p>
+              <p class="text-parchment-300 text-sm leading-relaxed">{event.description}</p>
+            </div>
+          </div>
+        </div>
+      );
+    })}
+  </div>
+</PageLayout>

@@ -1,0 +1,79 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Wastes Creatures"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Wastes Creatures' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="Creatures of the Wastes"
+    subtitle="Abominations Beyond Comprehension"
+    quote="Where logic doesn't exist and meaning has no meaning — creatures that defy all natural law."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The outer wastes are home to the most <strong>bizarre and terrifying creatures</strong> in all of Gaia.
+      In the northwest quadrant especially, logic doesn't exist and meaning has no meaning. The creatures here
+      defy all natural law — 300-foot-long walruses, people with no eyes or mouths, and gargantuan mushroom
+      forests that seem to breathe.
+    </p>
+
+    <h2>Frozen Wastes Creatures</h2>
+    <ul>
+      <li><strong>Cthulhu Leviathans</strong> — Eldritch sea creatures in the Spotlight Sea</li>
+      <li><strong>Walruses of Impossible Size</strong> — 300-foot-long walruses that roam the ice</li>
+      <li><strong>Eyeless Beings</strong> — Creatures with no eyes or mouths that somehow survive</li>
+      <li><strong>Frost Wyrms</strong> — Massive serpentine creatures that tunnel through glaciers</li>
+    </ul>
+
+    <h2>Scorched Wastes Creatures</h2>
+    <ul>
+      <li><strong>Fire Elementals</strong> — Beings of pure flame that roam the infinite desert</li>
+      <li><strong>Sand Wyrms</strong> — Massive creatures that swim through the sand</li>
+      <li><strong>Iram's Damned</strong> — The cursed inhabitants of the City of Iram</li>
+    </ul>
+
+    <h2>Volcanic Wastes Creatures</h2>
+    <ul>
+      <li><strong>Lava Draconic Beasts</strong> — Dragon-like creatures that swim through molten rock</li>
+      <li><strong>Living Fire</strong> — Sentient flames that drift through the volcanic landscape</li>
+      <li><strong>Magma Serpents</strong> — Giant serpentine creatures adapted to extreme heat</li>
+    </ul>
+
+    <h2>Sunken Wastes Creatures</h2>
+    <ul>
+      <li><strong>Half-Fish Humanoids</strong> — Lovecraftian beings that are half human, half fish</li>
+      <li><strong>Marsh Lurkers</strong> — Creatures that hide in the perpetual fog</li>
+      <li><strong>Deep Ones</strong> — Ancient beings from the depths of the marshes</li>
+    </ul>
+
+    <h2>Irradiated Wastes Creatures</h2>
+    <ul>
+      <li><strong>Mutated Abominations</strong> — Creatures twisted beyond recognition by radiation</li>
+      <li><strong>Glowing Beasts</strong> — Animals that emit radiation as bioluminescence</li>
+      <li><strong>Chernobyl Predators</strong> — Apex predators adapted to radioactive environments</li>
+    </ul>
+
+    <h2>Titanic Forest Creatures</h2>
+    <ul>
+      <li><strong>Stone Giants</strong> — Mountain-sized beings that appear as petrified tree stumps</li>
+      <li><strong>Trolls</strong> — Massive creatures that live among the petrified forests</li>
+      <li><strong>Mushroom Behemoths</strong> — Gargantuan fungi that seem to breathe and move</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Frozen Wastes', href: '/outer-wastes/frozen-wastes', type: 'location' },
+    { label: 'Scorched Wastes', href: '/outer-wastes/scorched-wastes', type: 'location' },
+    { label: 'Volcanic Wastes', href: '/outer-wastes/volcanic-wastes', type: 'location' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

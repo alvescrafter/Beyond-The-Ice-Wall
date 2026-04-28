@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Nephilim"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Nephilim' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Nephilim"
+    subtitle="Children of Angels"
+    quote="The offspring of angels and earthly women — giant creatures with ethereal power that roam Amanra."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Nephilim come directly from <strong>biblical lore</strong> — they are the children that angels
+      had with earthly women. These are said to be large, giant creatures with ethereal power, and they
+      roam the lands of <strong>Amanra</strong> in colonies. Their existence in Akupara would explain
+      where they went from real life — they came here.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <p>
+      The Nephilim are described as <strong>large, giant creatures</strong> — far taller and more powerful
+      than ordinary humans. They possess ethereal abilities that go beyond normal physical capabilities,
+      likely due to their angelic heritage. Their presence alone seems to affect the environment around them.
+    </p>
+
+    <h2>Habitat</h2>
+    <p>
+      The Nephilim primarily inhabit <strong>Amanra</strong>, the continent known as the Stronghold of the
+      Nephilim. They live in colonies throughout the land, which is teeming with life and ancient power.
+      The sun is always bright there, the plants are huge, and the Nephilim seem to thrive in this
+      environment of abundance.
+    </p>
+
+    <h2>Real-World Connection</h2>
+    <p>
+      In the Bible, the Nephilim are mentioned in Genesis and Numbers as the offspring of the "sons of God"
+      and the "daughters of men." They were described as mighty men of old, men of renown. Their disappearance
+      from Earth is unexplained in biblical texts — the Beyond the Ice Wall lore provides an answer: they
+      went to Akupara.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Amanra', href: '/akupara/amanra', type: 'location' },
+    { label: 'Eden', href: '/akupara/eden', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

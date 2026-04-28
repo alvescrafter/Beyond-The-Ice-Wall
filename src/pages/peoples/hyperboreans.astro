@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Hyperboreans"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Hyperboreans' }]}
+  depthLevel={2}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="The Hyperboreans"
+    subtitle="The Blessed People"
+    quote="A race of giants living in perpetual sunshine — protected by Valhalla's vanguard against Ragnarok."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Hyperboreans are a race of <strong>blessed, giant beings</strong> who inhabit the land of Hyperborea
+      in the outer wastes. They are described in Greek mythology as a people who live beyond the north wind,
+      in a land of perpetual sunshine and perfect happiness. In the Beyond the Ice Wall lore, they are real.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <ul>
+      <li><strong>Height:</strong> Significantly taller than humans — described as giants</li>
+      <li><strong>Appearance:</strong> Beautiful, radiant, and healthy — never aging or falling ill</li>
+      <li><strong>Lifespan:</strong> Extremely long; some may be effectively immortal</li>
+      <li><strong>Nature:</strong> Peaceful, content, and wise</li>
+    </ul>
+
+    <h2>Relationship with Valhalla</h2>
+    <p>
+      The Hyperboreans are protected by <strong>Valhalla's vanguard</strong> — the warriors of Valhalla who
+      have sworn to defend Hyperborea against any threat, including Ragnarok. This arrangement mirrors the
+      Norse mythological relationship between the gods and the blessed dead.
+    </p>
+
+    <h2>Connection to Earth</h2>
+    <p>
+      The Greeks believed that Hyperborea was a real place — a land beyond the north wind where Apollo spent
+      his winters. The fact that both Greek and Norse mythology describe a blessed land beyond the known world
+      suggests that both cultures had contact with or knowledge of the Hyperboreans.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Hyperborea', href: '/outer-wastes/hyperborea', type: 'location' },
+    { label: 'Asgard & Valhalla', href: '/outer-wastes/asgard-valhalla', type: 'location' },
+    { label: 'Greek Connections', href: '/mythology/greek-connections', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

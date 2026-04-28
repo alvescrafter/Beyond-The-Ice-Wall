@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Akupara Creatures"
+  globe="bestiary"
+  breadcrumbs={[{ label: 'Bestiary', href: '/bestiary' }, { label: 'Akupara Creatures' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Creatures of Akupara"
+    subtitle="Miracles of the Third Globe"
+    quote="From sapient dinosaurs to living fire — the creatures of Akupara defy all earthly logic."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Akupara's near-zero Aether levels create an environment where <strong>anything can exist</strong>.
+      The creatures here are the most diverse and bizarre in all of Gaia, ranging from sapient dinosaurs
+      to living fire to beings that exist in multiple dimensions simultaneously.
+    </p>
+
+    <h2>Notable Akupara Creatures</h2>
+    <ul>
+      <li><strong>The Vogel Folk</strong> — Sapient dinosaurs of Shangri-La with 6 million years of evolution</li>
+      <li><strong>Monopods</strong> — One-legged humanoids of Abrais</li>
+      <li><strong>Harpies</strong> — Bird-bodied, human-headed creatures of Sila & Charybdis</li>
+      <li><strong>Dragons & Fireworms</strong> — Draconic creatures of the Draconic Isles</li>
+      <li><strong>Living Fire</strong> — Sentient flames that drift through volcanic regions</li>
+      <li><strong>Glidlings</strong> — Intelligent flying creatures of the Sky Caverns</li>
+      <li><strong>Giant Rats</strong> — Massive rodents that roam certain Akuparan continents</li>
+      <li><strong>Giant Ostriches</strong> — Enormous flightless birds used as mounts</li>
+      <li><strong>Argavis/Rock</strong> — Rock-like creatures that camouflage as stone</li>
+      <li><strong>Shamir</strong> — A legendary worm that can cut through any stone</li>
+    </ul>
+
+    <h2>The Shamir</h2>
+    <p>
+      The <strong>Shamir</strong> is a legendary creature from Jewish mythology — a worm or stone that
+      could cut through any material. In the Beyond the Ice Wall lore, the Shamir exists in Abrais, the
+      Glowing Isles. It was used by King Solomon to build the First Temple without iron tools, as iron
+      was forbidden in the temple's construction.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'The Vogel Folk', href: '/bestiary/vogel-folk', type: 'creature' },
+    { label: 'Dragons & Fireworms', href: '/bestiary/dragons-fireworms', type: 'creature' },
+    { label: 'Bestiary', href: '/bestiary', type: 'location' },
+  ]} />
+</PageLayout>

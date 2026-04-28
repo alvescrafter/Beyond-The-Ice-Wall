@@ -1,0 +1,52 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Draconic Isles"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Draconic Isles' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Draconic Isles"
+    subtitle="Lair of Dragons"
+    quote="A hot, fiery, magma place full of dragon lairs — where living fire itself roams."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Draconic Isles are exactly what the name suggests — a hot, fiery, magma-filled island cluster
+      full of <strong>dragon lairs</strong>. Active volcanoes constantly erupt and smoke here. Fire naturally
+      comes from the ground. This is the closest thing to a traditional fantasy dragon realm that exists
+      in the Beyond the Ice Wall lore.
+    </p>
+
+    <h2>Creatures of the Draconic Isles</h2>
+    <ul>
+      <li><strong>Fireworms</strong> — Massive serpentine creatures that swim through magma</li>
+      <li><strong>Blood Worms</strong> — Red, vicious burrowing predators</li>
+      <li><strong>Serpents</strong> — Giant wingless serpents of fire</li>
+      <li><strong>Wyverns</strong> — Two-legged winged dragons</li>
+      <li><strong>Dragons</strong> — Full-sized, fire-breathing dragons as we know them</li>
+      <li><strong>Living Fire</strong> — Fire that moves around like a beast but acts like fire — not fully understood</li>
+    </ul>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      The isles are covered in volcanic ash and constantly active eruptions. The ground itself is hot to the
+      touch. Rivers of lava flow between the dragon lairs. No human should ever set foot here if they want
+      to make it out alive and not get eaten by a fireworm.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Sila & Charybdis', href: '/akupara/sila-charybdis', type: 'location' },
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+  ]} />
+</PageLayout>

@@ -1,0 +1,62 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Greater Lamuria — The Fertile Graveyard"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Greater Lamuria' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Greater Lamuria"
+    subtitle="The Fertile Graveyard"
+    quote="What if Lemuria was real — and it drifted through the ice wall to Akupara?"
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Greater Lamuria is known as the <strong>Fertile Graveyard</strong> — and its name ties directly into
+      real Earth history. In our world, Lamuria (or Lemuria) was a proposed continent that once connected
+      Madagascar to the southern tip of India, explaining why lemur bones exist in both places despite an
+      ocean separating them. When continental drift was accepted, the theory of Lamuria disappeared.
+    </p>
+    <p>
+      But in the Beyond the Ice Wall lore, <strong>Lamuria did exist</strong> — and it drifted through the
+      ice wall all the way to Akupara.
+    </p>
+
+    <h2>Peoples & Creatures</h2>
+    <p>
+      Greater Lamuria is full of biodiverse flora and fauna. Societies of mammals, reptiles, hominins, and
+      other sapient creatures all inhabit the hills. The remnants of some of the <strong>Suminites</strong>
+      live here as well — the ancient race of sentient mammal-like lizard creatures that once ruled the
+      most advanced civilization on Gaia.
+    </p>
+
+    <h2>Patmos — Fortress of Yakub</h2>
+    <p>
+      On the northwestern tip of Greater Lamuria lies the island nation of <strong>Patmos</strong>, also known
+      as the Fortress of Yakub. Yakub was a genius who dabbled in biochemistry and the creation of clones and
+      hybrids. He came to the islands of Lamuria and created human-animal hybrids and new creatures — similar
+      to what Spath did in Xenonia on Atlas.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Biodiverse hills, fertile valleys, ancient ruins</li>
+      <li><strong>Inhabitants:</strong> Mammals, reptiles, hominins, Suminite remnants</li>
+      <li><strong>Border:</strong> Shares a border with the Wastes on one side</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Xenonia', href: '/atlas/xenonia', type: 'location' },
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+  ]} />
+</PageLayout>

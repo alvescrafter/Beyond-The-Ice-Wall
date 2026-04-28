@@ -1,0 +1,68 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+
+<PageLayout
+  title="Serpent's Gate"
+  globe="earth"
+  breadcrumbs={[{ label: 'Earth', href: '/earth' }, { label: "Serpent's Gate" }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="Serpent's Gate"
+    subtitle="The Northern Passage"
+    quote="The easiest gate to traverse — if you can survive the serpents."
+    globe="earth"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Serpent's Gate is the entrance through the wall on the <strong>northern sector</strong>. 
+      It looks completely different from the other gates — the region is covered in weird dirt and 
+      rock outcroppings that appear to be stalagmites on the ground. These strange mounds are 
+      located on the grassy plains that make up the Serpent's Gate.
+    </p>
+
+    <h2>The Sea Serpents</h2>
+    <p>
+      Fitting with the theme of the other gates, Serpent's Gate is named for the <strong>large 
+      sea serpents</strong> that swim in the surrounding waters, as well as other giant snake-like 
+      entities. Large labyrinthine snakes swim in the water and contort their bodies in mesmerizing 
+      fashions, shimmering and shining — delighting many a sailor, and also causing the death of 
+      many of them too.
+    </p>
+
+    <h2>Peoples & Culture</h2>
+    <p>
+      Serpent's Gate is mainly home to descendants of <strong>Asian and European countries</strong>, 
+      with some South Americans as well. The native tribe here is known as the <strong>Serpentes</strong>. 
+      This group is hallmarked by their clothes — they wear the skins and scales of the serpents they 
+      kill in battle as trophies, similar to how old frontier hunters wore the hides of animals they killed.
+    </p>
+    <p>
+      Serpent's Gate is normally monikered as the <strong>easiest gate to get through</strong> to reach 
+      Atlas, making it the most popular passage for explorers and traders.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Grassy plains with stalagmite-like rock formations</li>
+      <li><strong>Climate:</strong> Temperate, more hospitable than other gates</li>
+      <li><strong>Notable Features:</strong> Stalagmite formations, calm waters (relative to other gates)</li>
+      <li><strong>Fauna:</strong> Giant sea serpents, large snake-like entities</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: "Sentinel's Gate", href: '/earth/sentinels-gate', type: 'location' },
+    { label: "Tiger's Gate", href: '/earth/tigers-gate', type: 'location' },
+    { label: "Leviathan's Gate", href: '/earth/leviathans-gate', type: 'location' },
+    { label: 'Xenonia', href: '/atlas/xenonia', type: 'location' },
+    { label: 'Aten', href: '/atlas/aten', type: 'location' },
+    { label: 'Giant Sea Serpents', href: '/bestiary/giant-sea-serpents', type: 'creature' },
+  ]} />
+</PageLayout>

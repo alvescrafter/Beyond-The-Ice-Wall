@@ -1,0 +1,42 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import CardGrid from '../components/CardGrid.astro';
+---
+
+<PageLayout
+  title="Earth — The Ice Wall & Gates"
+  globe="earth"
+  breadcrumbs={[{ label: 'Earth' }]}
+  depthLevel={4}
+  depthLabel="Earth"
+>
+  <HeroSection
+    title="Earth"
+    subtitle="The Top Globe — Our World"
+    quote="The highest elevation. The most Aether. The most normal reality — or so we're told."
+    globe="earth"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      Earth sits at the top of the Gaia snowman, meaning it has the highest concentration of Aether. 
+      This makes our reality the most "normal" — magic is subdued, strange phenomena are rare, and the 
+      laws of physics generally hold. But beneath Antarctica lies the <strong>Ice Wall</strong>, a massive 
+      barrier that conceals four breaks — four <strong>Gates</strong> — through which explorers can 
+      descend to the planet Atlas below.
+    </p>
+  </div>
+
+  <CardGrid
+    title="The Ice Wall & Gates"
+    columns={2}
+    items={[
+      { title: 'The Ice Wall', subtitle: 'The Barrier Between Worlds', href: '/earth/ice-wall', description: 'The massive wall of ice surrounding Antarctica that separates Earth from Atlas.', globe: 'earth', icon: '🧊' },
+      { title: "Sentinel's Gate", subtitle: 'The Southern Passage', href: '/earth/sentinels-gate', description: 'Flat marshlands, 2.5m tall Sentinel Penguins, and the Cinti people. First crossed by Proto-Yagan sailors 8,000 years ago.', globe: 'earth', icon: '🐧' },
+      { title: "Tiger's Gate", subtitle: 'The Western Passage', href: '/earth/tigers-gate', description: 'Hilly, volcanic terrain. Home to the Tiger del Glaciar and gladiatorial combat with obsidian weapons.', globe: 'earth', icon: '🐅' },
+      { title: "Serpent's Gate", subtitle: 'The Northern Passage', href: '/earth/serpents-gate', description: 'Grassy plains with stalagmite formations. Giant sea serpents. The easiest gate to traverse.', globe: 'earth', icon: '🐍' },
+      { title: "Leviathan's Gate", subtitle: 'The Eastern Passage', href: '/earth/leviathans-gate', description: 'Deep, dangerous waters. Mosasaurs and leviathans. Jagged mountains like clenching teeth. The deadliest gate.', globe: 'earth', icon: '🐋' },
+    ]}
+  />
+</PageLayout>

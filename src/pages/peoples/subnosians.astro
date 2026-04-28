@@ -1,0 +1,56 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Subnosians"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'Subnosians' }]}
+  depthLevel={2}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="Subnosians"
+    subtitle="The Underground People"
+    quote="Beings who live beneath the surface of the outer wastes — adapted to darkness and extreme conditions."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Subnosians are a mysterious race of <strong>underground beings</strong> who inhabit the caves and
+      tunnels beneath the outer wastes. They are adapted to life in complete darkness, with pale skin,
+      enlarged eyes, and heightened senses of hearing and touch.
+    </p>
+
+    <h2>Physical Characteristics</h2>
+    <ul>
+      <li><strong>Skin:</strong> Pale, almost translucent from lack of sun exposure</li>
+      <li><strong>Eyes:</strong> Enormous, adapted for low-light conditions</li>
+      <li><strong>Build:</strong> Shorter and stockier than surface humans</li>
+      <li><strong>Senses:</strong> Heightened hearing and touch; can navigate by echolocation</li>
+    </ul>
+
+    <h2>Culture</h2>
+    <p>
+      The Subnosians have developed a rich culture in their underground cities. They mine precious stones
+      and metals, cultivate fungi, and raise blind cave creatures for food. Their cities are carved into
+      the rock itself, with elaborate tunnel systems connecting different communities.
+    </p>
+
+    <h2>Connection to Norse Mythology</h2>
+    <p>
+      The Subnosians may be connected to the <strong>dwarves of Norse mythology</strong> — master craftsmen
+      who lived underground and forged magical weapons for the gods. Like the Norse dwarves, the Subnosians
+      are skilled miners and metalworkers.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Asgard & Valhalla', href: '/outer-wastes/asgard-valhalla', type: 'location' },
+    { label: 'Norse Connections', href: '/mythology/norse-connections', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

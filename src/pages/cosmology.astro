@@ -1,0 +1,41 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import CardGrid from '../components/CardGrid.astro';
+---
+
+<PageLayout
+  title="Cosmology"
+  globe="cosmology"
+  breadcrumbs={[{ label: 'Cosmology' }]}
+  depthLevel={4}
+  depthLabel="Overview"
+>
+  <HeroSection
+    title="Cosmology"
+    subtitle="The Architecture of Gaia"
+    quote="Three globes stacked like a snowman, wrapped in an eggshell of infinite wastes."
+    globe="cosmology"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      The structure of reality in the Beyond the Ice Wall universe is fundamentally different from what we've been told. 
+      Earth is not a sphere floating in space — it is the top of a three-tiered planetary snowman called <strong>Gaia</strong>. 
+      Below Earth sits <strong>Atlas</strong>, and below Atlas sits the massive <strong>Akupara</strong>. 
+      The substance <strong>Aether</strong> holds reality together, thinning as you descend — meaning the further down you go, 
+      the stranger things become.
+    </p>
+  </div>
+
+  <CardGrid
+    title="Core Concepts"
+    columns={2}
+    items={[
+      { title: 'Gaia — The Planetary Snowman', subtitle: 'The Three Globes', href: '/cosmology/gaia', description: 'Earth, Atlas, and Akupara stacked vertically. The Wastes form an eggshell around them all.', globe: 'cosmology', icon: '⬡' },
+      { title: 'Aether & Azoth', subtitle: 'Matter & Anti-Matter', href: '/cosmology/aether-azoth', description: 'Aether stabilizes reality; Azoth flows through all matter. Their cosmic battle shapes the nature of each globe.', globe: 'cosmology', icon: '✨' },
+      { title: 'The Wastes', subtitle: 'The Eggshell', href: '/cosmology/the-wastes', description: 'Infinite flat planes extending outward — frozen, volcanic, sunken, scorched, irradiated. The boundary of all known existence.', globe: 'wastes', icon: '💀' },
+      { title: 'Realms Beyond', subtitle: 'Other Snowmen?', href: '/cosmology/realms-beyond', description: 'There are said to be other planetary snowmen out in the void beyond our Wastes. Other Gaias, other realities.', globe: 'cosmology', icon: '🌌' },
+    ]}
+  />
+</PageLayout>

@@ -1,0 +1,66 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Suminites"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Suminites' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Suminites"
+    subtitle="The Ancient Ones"
+    quote="The most advanced civilization to ever exist — scattered across three globes after the Great Dying."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Suminites were an ancient race of <strong>sentient mammal-like lizard creatures</strong> whose
+      societies were far more advanced than any human civilization ever was. They existed millions of years
+      before humanity, building grand cathedrals, developing advanced technology, and creating a civilization
+      that spanned the known world.
+    </p>
+
+    <h2>The Great Dying</h2>
+    <p>
+      The Suminite civilization was nearly destroyed by an event known as the <strong>Great Dying</strong> —
+      a cataclysm that occurred millions of years ago. After this event, the surviving Suminites were scattered
+      across Earth, Atlas, and Akupara. They set up camp wherever they could, but their numbers were
+      drastically reduced.
+    </p>
+
+    <h2>Culture & Philosophy</h2>
+    <p>
+      Suminite societies were driven by <strong>pleasure and carnal desire</strong> rather than religion or
+      greater purpose. They didn't have a unifying faith or spiritual mission. They became so advanced that
+      they gave into their own whimsy and carnal desires. Their architecture reflects this — grand, opulent,
+      and designed for indulgence.
+    </p>
+
+    <h2>Surviving Members</h2>
+    <p>
+      Only <strong>six surviving Suminite rulers</strong> are known to exist. The most famous is the
+      <strong>Jade Emperor</strong>, who rules Xia in Akupara from his massive palace. Others are scattered
+      across the three globes, each holding onto fragments of their once-great civilization.
+    </p>
+
+    <h2>Known Locations</h2>
+    <ul>
+      <li><strong>Xia</strong> — The Jade Emperor's palace and domain</li>
+      <li><strong>Terra Nova</strong> — One of the last strongholds of Suminite culture</li>
+      <li><strong>Greater Lamuria</strong> — Remnants of Suminites live among the hills</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Xia', href: '/akupara/xia', type: 'location' },
+    { label: 'Terra Nova', href: '/akupara/terra-nova', type: 'location' },
+    { label: 'Greater Lamuria', href: '/akupara/greater-lamuria', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

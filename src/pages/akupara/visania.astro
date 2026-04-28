@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Visania — Kingdom of Prester John"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Visania' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Visania"
+    subtitle="Kingdom of Prester John"
+    quote="Where mythical beasts roam and harpies fly — the land that inspired medieval legends."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Visania is a long, skinny continent resembling the shape of Florida or Italy, with long thick rivers
+      that almost connect ocean to ocean. But the most interesting thing about Visania isn't its geography —
+      it's the name: the <strong>Kingdom of Prester John</strong>.
+    </p>
+
+    <h2>Prester John — Real World Connection</h2>
+    <p>
+      In medieval chronicles, Prester John was mentioned as a Christian ruler who dwelt in and ruled over
+      marvelous faraway lands — strange lands with mythical beasts, dragons, and half-human hybrids. Sirens
+      and harpies flew in the skies. This is exactly what Visania is: wild, untamed creatures with multiple
+      eyes and limbs, giant lion-human hybrids, harpies in the sky, and the Nubian people who live here.
+    </p>
+
+    <h2>Peoples & Creatures</h2>
+    <ul>
+      <li><strong>Nubians</strong> — The primary inhabitants of Visania with their own rich lore</li>
+      <li><strong>Harpies</strong> — Creatures with bird bodies and human heads/necks that fly in the skies</li>
+      <li><strong>Mythical Beasts</strong> — Giant lion-human hybrids, multi-eyed creatures, sirens</li>
+      <li><strong>Half-Human Hybrids</strong> — Beings that blur the line between human and creature</li>
+    </ul>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      Visania sits on the <strong>Carousel Ocean</strong>, where several land masses form a circle. The
+      continent itself is long and narrow with thick rivers cutting through it, nearly connecting the
+      oceans on either side.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Xia', href: '/akupara/xia', type: 'location' },
+    { label: 'Abrais', href: '/akupara/abrais', type: 'location' },
+    { label: 'Carousel Ocean Lands', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>

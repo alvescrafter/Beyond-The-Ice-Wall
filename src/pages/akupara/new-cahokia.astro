@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="New Cahokia — Kingdom of the Mounds"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'New Cahokia' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="New Cahokia"
+    subtitle="Kingdom of the Mounds"
+    quote="Where the Cahokian people built a new mega-city — after their original one was found in ruins on Earth."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      New Cahokia is known as the <strong>Kingdom of the Mounds</strong>, and it has a fascinating real-world
+      connection. The Cahokian tribe from North America settled in the Missouri area near St. Louis and were
+      known for having a gigantic city — a mega-city that had never really been seen before. When it was
+      discovered on Earth, it was found in mounds and ruins.
+    </p>
+
+    <h2>The Journey to Akupara</h2>
+    <p>
+      The Cahokians eventually sailed through the ice wall, through the Montaigne Ring, and ended up here
+      in New Cahokia to settle these fertile, rainforest-like lands. They brought their mound-building
+      traditions with them, and the new kingdom features massive earthen mounds that serve as platforms
+      for temples, palaces, and gathering places.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Fertile rainforest lands with massive earthen mounds</li>
+      <li><strong>Inhabitants:</strong> Descendants of the Cahokian people from Earth</li>
+      <li><strong>Architecture:</strong> Mound-based city planning, similar to their Earth traditions</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Visania', href: '/akupara/visania', type: 'location' },
+    { label: 'Xia', href: '/akupara/xia', type: 'location' },
+  ]} />
+</PageLayout>

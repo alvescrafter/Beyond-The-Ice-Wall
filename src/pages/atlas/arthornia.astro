@@ -1,0 +1,48 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Arthornia — Land of Arthur"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Arthornia' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Arthornia"
+    subtitle="Land of Arthur"
+    quote="Founded by Merlin and King Arthur — where Neanderthal natives dwell in deep valleys."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Arthornia is a land steeped in Arthurian legend. It is said that its foundation goes all the way back
+      to <strong>Merlin and King Arthur</strong> — that the people who followed them left Earth and came here
+      in disgrace, establishing a new kingdom beyond the ice wall.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      Arthornia is defined by its <strong>massive forests</strong> of giant proportions and deep, rocky valleys
+      that cut through the landscape like scars. The trees here grow to extraordinary heights, and the valleys
+      are so deep that sunlight barely reaches the bottom. A primeval atmosphere pervades everything.
+    </p>
+
+    <h2>Peoples</h2>
+    <p>
+      A race of <strong>Neanderthal-like natives</strong> lives in the deep valleys of Arthornia, dwelling in
+      small huts carved into the rock. These hardy people have adapted to the rugged terrain and the limited
+      sunlight of the valley floors. The full reaches of Arthornia remain unexplored — there simply aren't
+      enough people to map it all.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'The Avalons', href: '/atlas/avalons', type: 'location' },
+    { label: 'Dazbogga', href: '/atlas/dazbogga', type: 'location' },
+  ]} />
+</PageLayout>

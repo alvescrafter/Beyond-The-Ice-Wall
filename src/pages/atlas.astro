@@ -1,0 +1,53 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import CardGrid from '../components/CardGrid.astro';
+---
+
+<PageLayout
+  title="Atlas — The Second Globe"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Atlas"
+    subtitle="The Middle Globe — Twice the Size of Earth"
+    quote="Where reality begins to fray at the edges, and the strange becomes commonplace."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      Atlas is the second globe of Gaia, sitting directly below Earth and accessible through the four Ice Wall Gates. 
+      Roughly <strong>twice the size of Earth</strong>, Atlas has moderate Aether density — enough to keep reality 
+      somewhat stable, but not enough to prevent the existence of sapient headless beings, dinosaurs, goblin civilizations, 
+      and lands where reality itself warps. Atlas has <strong>59 named land masses</strong> and was fully explored by 1830 AD.
+    </p>
+    <p>
+      The planet has its own sun and rotation. To reach Akupara below, one must cross the treacherous 
+      <strong>Montaigne Ring</strong> — a barrier of mountains and canyons even more dangerous than Earth's Ice Wall.
+    </p>
+  </div>
+
+  <CardGrid
+    title="Continents of Atlas"
+    columns={3}
+    items={[
+      { title: 'Thoth', subtitle: 'The Nomad Continent', href: '/atlas/thoth', description: 'Rotates around Atlas every 1500 years. Home to Bay Noongeor, Norgri, and Foshayti peoples.', globe: 'atlas', icon: '🏜️' },
+      { title: 'Men & Nevice', subtitle: 'Isles of Deception', href: '/atlas/men-nevice', description: 'Plants look like animals, animals look like plants. Nothing is what it seems.', globe: 'atlas', icon: '🎭' },
+      { title: 'The Avalons', subtitle: 'Nexus of Fantasies', href: '/atlas/avalons', description: 'Founded by Camelot. Medieval fantasy land of dragons, knights, and misty valleys.', globe: 'atlas', icon: '⚔️' },
+      { title: 'Arthornia', subtitle: 'Merlin\'s Legacy', href: '/atlas/arthornia', description: 'Founded by Merlin and King Arthur\'s followers. Massive forests and Neanderthal-like natives.', globe: 'atlas', icon: '🌳' },
+      { title: 'Dazbogga', subtitle: 'Crystal Isles', href: '/atlas/dazbogga', description: 'Glowing crystalline rocks. Ruins of an ancient civilization. The Shamir material.', globe: 'atlas', icon: '💎' },
+      { title: 'Islands of the Blessed', subtitle: 'Lush Paradise', href: '/atlas/islands-of-the-blessed', description: 'Extreme plant growth. Impenetrable jungles. Bamboo forests and giant flowers.', globe: 'atlas', icon: '🌺' },
+      { title: 'Kerva & Kabola', subtitle: 'Land of the Lizards', href: '/atlas/kerva-kabola', description: 'Caribbean-like islands. Vibrant lizards. Nashivoyo people from Madagascar. Gender-equal societies.', globe: 'atlas', icon: '🦎' },
+      { title: 'Patacia', subtitle: 'Prehistoric World', href: '/atlas/patacia', description: 'Dinosaurs walk the plains. Ottoman explorers. Armored sauropods and giant crocodiles.', globe: 'atlas', icon: '🦕' },
+      { title: 'Zura', subtitle: "God's Deception", href: '/atlas/zura', description: 'Reality warps. Zura Blemier — sapient headless beings. Gigantic mushrooms. Misty and temperamental.', globe: 'atlas', icon: '🌀' },
+      { title: 'Germania', subtitle: 'The Land of Pairs', href: '/atlas/germania', description: 'Everything doubles. Zoad beings — peaceful hippo-elephant sentinels. Nearly wiped by Spanish colonists.', globe: 'atlas', icon: '👯' },
+      { title: 'Dishipasu', subtitle: 'The Prison Isles', href: '/atlas/dishipasu', description: 'Hazardous landscape. Whirlpools and poisonous creatures. Used as prison colony islands.', globe: 'atlas', icon: '⛓️' },
+      { title: 'Xenonia', subtitle: 'Blemier Homeland', href: '/atlas/xenonia', description: 'Origin of the Blemier. Spath\'s tyranny. The Blemier War. Now a peaceful cultural paradise.', globe: 'atlas', icon: '👤' },
+      { title: 'Aten', subtitle: 'The Grand Orchestra', href: '/atlas/aten', description: 'Goblins, gnomes, and orcs. Musical birds that bring people to tears. The wealthiest land in Atlas.', globe: 'atlas', icon: '🎵' },
+    ]}
+  />
+</PageLayout>

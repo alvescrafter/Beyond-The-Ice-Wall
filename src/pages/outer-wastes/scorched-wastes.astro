@@ -1,0 +1,54 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Scorched Wastes"
+  globe="wastes"
+  breadcrumbs={[{ label: 'Outer Wastes', href: '/outer-wastes' }, { label: 'Scorched Wastes' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="The Scorched Wastes"
+    subtitle="Infinite Desert of Fire"
+    quote="Where the two suns of Akupara blaze endlessly — and the city of Iram burns forever."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Scorched Wastes are an unimaginably expansive desert of sand and heat — perhaps the largest outer
+      waste of all. It's like the planet Tatooine or Arrakis from Dune. The two suns of Akupara shine directly
+      at all times here, and <strong>no life can sustain here for long</strong>.
+    </p>
+
+    <h2>The City of Iram</h2>
+    <p>
+      In the Quran, the city of Iram was a city that was punished by God — similar to Sodom and Gomorrah in
+      the Christian Bible. In the Beyond the Ice Wall lore, Iram's punishment was being sent to the Scorched
+      Wastes to burn forever. It is so hot here that <strong>if you walk outside, the water from your body
+      will evaporate through your skin</strong>, leaving you a shriveled prune of a human.
+    </p>
+    <p>
+      The city of Iram is described as a gigantic city with sandstone walls and pyramids — picked up from
+      its original location and deposited in the Scorched Wastes as eternal punishment.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Infinite sand and heat, rivers of lava and magma</li>
+      <li><strong>Temperature:</strong> So hot that water evaporates through human skin</li>
+      <li><strong>Inhabitants:</strong> The cursed city of Iram and its eternally burning population</li>
+      <li><strong>Proximity:</strong> Borders Palibius, the Psychonaut's Oasis</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+    { label: 'The Frozen Wastes', href: '/outer-wastes/frozen-wastes', type: 'location' },
+    { label: 'Palibius', href: '/akupara/palibius', type: 'location' },
+  ]} />
+</PageLayout>

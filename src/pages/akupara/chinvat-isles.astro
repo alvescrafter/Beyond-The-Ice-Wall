@@ -1,0 +1,57 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Chinvat Isles"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Montaigne Ring', href: '/akupara/montaigne-ring' }, { label: 'Chinvat Isles' }]}
+  depthLevel={2}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Chinvat Isles"
+    subtitle="Cities of Giants"
+    quote="Floating islands where giants build cities among the clouds — a bridge between worlds."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Chinvat Isles are a group of <strong>floating islands</strong> within the Montaigne Ring, home to
+      cities of giants. Named after the Chinvat Bridge in Zoroastrian mythology — the bridge that souls must
+      cross after death — these isles serve as a bridge between the different regions of the ring.
+    </p>
+
+    <h2>The Giants</h2>
+    <p>
+      The giants of the Chinvat Isles are not the mindless brutes of fairy tales. They are <strong>civilized,
+      intelligent beings</strong> who have built elaborate cities on their floating islands. Their architecture
+      is scaled to their size — doorways 30 feet tall, streets wide enough for their stride, and buildings
+      that would dwarf human skyscrapers.
+    </p>
+
+    <h2>Prehistoric Creatures</h2>
+    <p>
+      The Chinvat Isles are also home to <strong>prehistoric creatures</strong> — animals that went extinct
+      on Earth millions of years ago. These creatures roam the lower islands and the waters below, providing
+      the giants with food and materials.
+    </p>
+
+    <h2>Zoroastrian Connection</h2>
+    <p>
+      In Zoroastrianism, the Chinvat Bridge is the bridge of judgment that all souls must cross after death.
+      The righteous find the bridge wide and easy to cross, while the wicked find it narrow and difficult.
+      The Chinvat Isles in the Montaigne Ring may serve a similar function — a test or passage for those
+      seeking to cross between regions.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Montaigne Ring', href: '/akupara/montaigne-ring', type: 'location' },
+    { label: 'The Nephilim', href: '/peoples/nephilim', type: 'people' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>

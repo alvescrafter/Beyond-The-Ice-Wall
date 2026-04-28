@@ -1,0 +1,60 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Sequoia — Forest of Giants"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Sequoia' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Sequoia"
+    subtitle="Forest of Giants"
+    quote="Trees thousands of feet tall — where 60-foot beasts dominate and no human could survive."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Named after the real-life Sequoia National Park, the great expanse of Sequoia in Akupara is like that
+      — but on steroids. The entire expanse is <strong>primordial and ancient and dense</strong>. No sapient
+      life like humans or higher evolved creatures live here because they simply couldn't compete with the
+      natural beasts that roam the trees.
+    </p>
+
+    <h2>The Trees</h2>
+    <p>
+      The trees here are <strong>thousands of feet tall</strong>. They're massive, wide, and dense — like
+      the trees from Avatar, but even bigger. If you look at the map and zoom in, you can see just how thick
+      the dots of trees are. It's almost impassable. Everything is so big that a human couldn't even do anything
+      here. The forest is impenetrable to normal-sized beings.
+    </p>
+
+    <h2>Creatures</h2>
+    <ul>
+      <li><strong>Giant Tiger Hybrids</strong> — Crossbreeds between tigers and wolves, 50-60 feet tall</li>
+      <li><strong>Giant Sloths</strong> — Massive lumbering beasts</li>
+      <li><strong>Huge Lemurs & Monkeys</strong> — 50-60 feet tall primates</li>
+      <li><strong>Saber-Tooth Tigers</strong> — Prehistoric predators</li>
+      <li><strong>Massive Birds</strong> — With razor-sharp talons that fly through the canopy</li>
+      <li><strong>Human-Tiger Crossbreeds</strong> — Terrifying hybrid creatures</li>
+    </ul>
+
+    <h2>Atmosphere</h2>
+    <p>
+      Sequoia is like stepping into a prehistoric nightmare where everything is scaled up 100x. The beasts
+      dominate the entire expanse. If you sent a person here, everything is so big they couldn't even do
+      anything. It's survival of the absolutely massive.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Garnia', href: '/akupara/garnia', type: 'location' },
+    { label: 'Sky Caverns', href: '/akupara/sky-caverns', type: 'location' },
+  ]} />
+</PageLayout>

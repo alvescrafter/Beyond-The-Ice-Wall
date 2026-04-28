@@ -1,0 +1,71 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Asgard, Hyperborea & Valhalla"
+  globe="wastes"
+  breadcrumbs={[{ label: 'Outer Wastes', href: '/outer-wastes' }, { label: 'Asgard & Valhalla' }]}
+  depthLevel={0}
+  depthLabel="The Wastes"
+>
+  <HeroSection
+    title="Asgard, Hyperborea & Valhalla"
+    subtitle="The Norse Realms"
+    quote="Where gods walk, giants roam, and logic has no meaning — the northwest quadrant of madness."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Asgard</h2>
+    <p>
+      Asgard comes directly from Norse mythology — where the gods live. In the Beyond the Ice Wall lore,
+      the inhabitants are the descendants of <strong>Hyperboreans</strong> from Hyperborea. The lands are lush,
+      expansive, and fruitful. Asgard is literally bigger than all the land masses in Earth combined. Despite
+      its size, it's inhabited by sparse populations of Hyperboreans and another race called the
+      <strong>Subnosians</strong> — likely descended from Norse people who sailed through the Serpent's Gate
+      and the Montaigne Ring.
+    </p>
+
+    <h2>Hyperborea</h2>
+    <p>
+      Hyperborea acts as a border between Valhalla and Asgard. In real-life Greek mythos, Hyperborea was a
+      land that existed north of the north wind — bright, sunny, and blessed. Here, it's full of high strange
+      phenomena, esoteric people, religion, and culture. <strong>Highly evolved beings that don't have human
+      woes live here</strong>. Creatures of unknown proportions roam the land.
+    </p>
+
+    <h2>Valhalla</h2>
+    <p>
+      Valhalla is considered Hyperborea's <strong>vanguard</strong> — it has vowed to protect Hyperborea if
+      Ragnarok ever happens. It's teeming with life and culture, inhabited by descendants of Norse people.
+      A large hall sits in the middle where drinking, partying, and revelry happens constantly. Thick clouds
+      of mist float around everything. It seems like a place that would be heaven — perfect and idyllic.
+    </p>
+
+    <h2>The Northwest Quadrant</h2>
+    <p>
+      This entire northwest quadrant of the map is filled with Norse mythology. Strange beings exist in the
+      cracks and crags and water and fields. Magic is free to roam. Spirits and beings and strange hybrids
+      can exist. <strong>Logic doesn't exist here and meaning has no meaning.</strong>
+    </p>
+    <ul>
+      <li>Water serpents and Cthulhu-like creatures</li>
+      <li>Biblical-level beasts</li>
+      <li>Creatures of the mist</li>
+      <li>Demons and angels cohabitating</li>
+      <li>Trolls and giants</li>
+      <li>Gargantuan mushroom forests</li>
+      <li>Caverns with spikes the size of countries</li>
+      <li>300-foot-long walruses</li>
+      <li>People with no eyes or mouths</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Outer Wastes', href: '/outer-wastes', type: 'location' },
+    { label: 'The Titanic Forest', href: '/outer-wastes/titanic-forest', type: 'location' },
+    { label: 'The Frozen Wastes', href: '/outer-wastes/frozen-wastes', type: 'location' },
+  ]} />
+</PageLayout>

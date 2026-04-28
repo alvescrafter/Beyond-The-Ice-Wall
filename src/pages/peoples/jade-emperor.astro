@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Jade Emperor"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Jade Emperor' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="The Jade Emperor"
+    subtitle="Last of the Suminites"
+    quote="A being millions of years old, ruling from a palace of jade — the most powerful entity in Akupara."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Jade Emperor is one of the <strong>six surviving Suminite rulers</strong> — and by far the most
+      powerful. He rules the continent of <strong>Xia</strong> from his massive palace, a structure of
+      unimaginable scale and beauty. He is millions of years old, having survived the Great Dying that
+      nearly wiped out the Suminite civilization.
+    </p>
+
+    <h2>Power & Influence</h2>
+    <p>
+      The Jade Emperor's power extends far beyond Xia. His influence reaches across Akupara, and his
+      Suminite technology and knowledge make him the most formidable being in the known world. He is
+      described as <strong>above human-level intelligence</strong>, with abilities that border on the
+      supernatural.
+    </p>
+
+    <h2>The Palace of Jade Dragons</h2>
+    <p>
+      His palace in Xia is a wonder of the world — a massive structure of jade and gold that houses
+      his court, his armies, and his collection of Suminite artifacts. The palace is guarded by
+      <strong>jade dragons</strong> — constructs of ancient Suminite technology that serve as both
+      decoration and defense.
+    </p>
+
+    <h2>Real-World Connection</h2>
+    <p>
+      The Jade Emperor is a figure from Chinese mythology — the ruler of heaven and all realms below.
+      In the Beyond the Ice Wall lore, this mythological figure is real, and his domain is the continent
+      of Xia in Akupara.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Xia', href: '/akupara/xia', type: 'location' },
+    { label: 'The Suminites', href: '/peoples/suminites', type: 'people' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

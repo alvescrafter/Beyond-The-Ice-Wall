@@ -1,0 +1,62 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Oracula — Land of the Prophets"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Oracula' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Oracula"
+    subtitle="Land of the Prophets"
+    quote="Where every conscious mind enters instant déjà vu — and Nostradamus may have found his visions."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Oracula, the <strong>Land of the Prophets</strong>, is a continent of extreme biodiversity and
+      overwhelming psychic power. The main quirk of this place is the presence of <strong>high strangeness</strong>
+      — a psychological power that runs through every single living thing here.
+    </p>
+
+    <h2>The Psychic Effect</h2>
+    <p>
+      Every conscious mind — not just humans, but animals too — that sets foot on Oracula goes instantly into
+      <strong>déjà vu and dreaming</strong>. Visions of the past, visions of the future, and visions of the
+      present are constantly implemented into your brain once you arrive. Somehow, every single person,
+      no matter their level of consciousness, is gifted higher reasoning and higher capabilities.
+    </p>
+    <p>
+      A dumb animal becomes enlightened because they've "seen the light." The entire continent is like a
+      permanent, natural psychedelic trip — but one that grants genuine insight rather than mere hallucination.
+    </p>
+
+    <h2>Nostradamus Connection</h2>
+    <p>
+      The island is connected to the prophet <strong>Nostradamus</strong> from real-life mythos. In ancient
+      France, Nostradamus wrote prophecies and predictions in the form of cryptic poems. He disappeared for
+      several years — and some believe he came to Oracula during that time, finding this island and receiving
+      his visions and prophecies from its psychic atmosphere.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Atmosphere:</strong> Psychic, prophetic, reality-bending</li>
+      <li><strong>Effect:</strong> Instant déjà vu and prophetic visions for all conscious beings</li>
+      <li><strong>Biodiversity:</strong> Extreme — both flora and fauna</li>
+      <li><strong>Connection:</strong> Nostradamus and the tradition of prophecy</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Palibius', href: '/akupara/palibius', type: 'location' },
+    { label: 'Amanra', href: '/akupara/amanra', type: 'location' },
+  ]} />
+</PageLayout>

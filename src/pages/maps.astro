@@ -1,0 +1,103 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import InteractiveMap from '../components/InteractiveMap.astro';
+---
+
+<PageLayout
+  title="Maps & Media"
+  globe="cosmology"
+  breadcrumbs={[{ label: 'Maps & Media' }]}
+  depthLevel={4}
+  depthLabel="Overview"
+>
+  <HeroSection
+    title="Maps & Media"
+    subtitle="The Cartographer's Collection"
+    quote="Here be dragons. And worse things besides."
+    globe="cosmology"
+  />
+
+  <div class="prose-btiw mb-8">
+    <p>
+      The definitive map of Gaia is the cornerstone of the Beyond the Ice Wall project. Below you'll find 
+      the interactive map as well as regional maps and visual guides to help you navigate the three globes 
+      and the Wastes beyond.
+    </p>
+  </div>
+
+  <!-- Interactive Map -->
+  <div class="card frost-border p-6 mb-8">
+    <h2 class="font-display text-parchment-100 text-xl mb-4">Interactive World Map</h2>
+    <p class="text-parchment-300 text-sm mb-4">
+      Click and drag to pan. Scroll to zoom. Click on regions to navigate to their dedicated pages.
+    </p>
+    <InteractiveMap />
+  </div>
+
+  <!-- Map Categories -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+    <div class="card frost-border p-6">
+      <h3 class="font-display text-parchment-100 text-lg mb-3">🌍 Earth & Ice Wall</h3>
+      <ul class="space-y-2 text-sm text-parchment-300">
+        <li class="flex items-center gap-2"><span class="text-ice-blue-400">→</span> Ice Wall overview with gate locations</li>
+        <li class="flex items-center gap-2"><span class="text-ice-blue-400">→</span> <a href="/earth/sentinels-gate" class="text-ice-blue-400 hover:text-ice-blue-300">Sentinel's Gate</a> regional map</li>
+        <li class="flex items-center gap-2"><span class="text-ice-blue-400">→</span> <a href="/earth/tigers-gate" class="text-ice-blue-400 hover:text-ice-blue-300">Tiger's Gate</a> regional map</li>
+        <li class="flex items-center gap-2"><span class="text-ice-blue-400">→</span> <a href="/earth/serpents-gate" class="text-ice-blue-400 hover:text-ice-blue-300">Serpent's Gate</a> regional map</li>
+        <li class="flex items-center gap-2"><span class="text-ice-blue-400">→</span> <a href="/earth/leviathans-gate" class="text-ice-blue-400 hover:text-ice-blue-300">Leviathan's Gate</a> regional map</li>
+      </ul>
+    </div>
+
+    <div class="card aether-border p-6">
+      <h3 class="font-display text-parchment-100 text-lg mb-3">🗺️ Atlas Planet Map</h3>
+      <ul class="space-y-2 text-sm text-parchment-300">
+        <li class="flex items-center gap-2"><span class="text-aether-400">→</span> <a href="/atlas" class="text-aether-400 hover:text-aether-300">Full Atlas continent map</a></li>
+        <li class="flex items-center gap-2"><span class="text-aether-400">→</span> <a href="/atlas/thoth" class="text-aether-400 hover:text-aether-300">Thoth</a> rotation cycle visualization</li>
+        <li class="flex items-center gap-2"><span class="text-aether-400">→</span> <a href="/atlas/zura" class="text-aether-400 hover:text-aether-300">Zura</a> reality warp zones</li>
+        <li class="flex items-center gap-2"><span class="text-aether-400">→</span> <a href="/atlas/germania" class="text-aether-400 hover:text-aether-300">Germania</a> "pairs" phenomenon map</li>
+        <li class="flex items-center gap-2"><span class="text-aether-400">→</span> Ocean routes and currents</li>
+      </ul>
+    </div>
+
+    <div class="card ember-border p-6">
+      <h3 class="font-display text-parchment-100 text-lg mb-3">🐢 Akupara Planet Map</h3>
+      <ul class="space-y-2 text-sm text-parchment-300">
+        <li class="flex items-center gap-2"><span class="text-ember-400">→</span> <a href="/akupara" class="text-ember-400 hover:text-ember-300">Full Akupara continent map</a> (66 land masses)</li>
+        <li class="flex items-center gap-2"><span class="text-ember-400">→</span> <a href="/akupara/montaigne-ring" class="text-ember-400 hover:text-ember-300">Montaigne Ring</a> detail map</li>
+        <li class="flex items-center gap-2"><span class="text-ember-400">→</span> <a href="/akupara/iwas" class="text-ember-400 hover:text-ember-300">Iwas</a> levitation path</li>
+        <li class="flex items-center gap-2"><span class="text-ember-400">→</span> <a href="/akupara/shambala" class="text-ember-400 hover:text-ember-300">Shambala</a> cavern system / Agartha entrance</li>
+        <li class="flex items-center gap-2"><span class="text-ember-400">→</span> Aether density gradient visualization</li>
+      </ul>
+    </div>
+
+    <div class="card waste-border p-6">
+      <h3 class="font-display text-parchment-100 text-lg mb-3">💀 Outer Wastes Map</h3>
+      <ul class="space-y-2 text-sm text-parchment-300">
+        <li class="flex items-center gap-2"><span class="text-waste-400">→</span> <a href="/outer-wastes" class="text-waste-400 hover:text-waste-300">Wastes boundary map</a></li>
+        <li class="flex items-center gap-2"><span class="text-waste-400">→</span> <a href="/outer-wastes/frozen-wastes" class="text-waste-400 hover:text-waste-300">Spotlight Sea</a> location</li>
+        <li class="flex items-center gap-2"><span class="text-waste-400">→</span> <a href="/outer-wastes/asgard-valhalla" class="text-waste-400 hover:text-waste-300">Asgard / Hyperborea / Valhalla</a> positions</li>
+        <li class="flex items-center gap-2"><span class="text-waste-400">→</span> <a href="/outer-wastes/titanic-forest" class="text-waste-400 hover:text-waste-300">Titanic Forest</a> extent</li>
+        <li class="flex items-center gap-2"><span class="text-waste-400">→</span> <a href="/outer-wastes/scorched-wastes" class="text-waste-400 hover:text-waste-300">City of Iram</a> location</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Visual Guides -->
+  <div class="card p-6">
+    <h2 class="font-display text-parchment-100 text-xl mb-4">Visual Guides</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-navy-800/50 rounded-lg p-4 border border-navy-700/50">
+        <h4 class="font-display text-parchment-100 mb-2">Gaia Cross-Section</h4>
+        <p class="text-parchment-400 text-sm">Diagram showing the snowman structure: Earth (top), Atlas (middle), Akupara (bottom), with the Wastes as the eggshell.</p>
+      </div>
+      <div class="bg-navy-800/50 rounded-lg p-4 border border-navy-700/50">
+        <h4 class="font-display text-parchment-100 mb-2">Aether Density Gradient</h4>
+        <p class="text-parchment-400 text-sm">Visualization showing how Aether density decreases from Earth (high/normal) to Akupara (low/magical) to the Wastes (none/eldritch).</p>
+      </div>
+      <div class="bg-navy-800/50 rounded-lg p-4 border border-navy-700/50">
+        <h4 class="font-display text-parchment-100 mb-2">Size Comparison Chart</h4>
+        <p class="text-parchment-400 text-sm">Relative sizes of Earth, Atlas (2x Earth), and Akupara (6-7x Earth) with the Montaigne Ring and Ice Wall for scale.</p>
+      </div>
+    </div>
+  </div>
+</PageLayout>

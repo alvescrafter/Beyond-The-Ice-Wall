@@ -1,0 +1,59 @@
+---
+export interface Props {
+  items: Array<{
+    title: string;
+    subtitle?: string;
+    href: string;
+    description?: string;
+    globe?: string;
+    icon?: string;
+  }>;
+  title?: string;
+  columns?: 2 | 3 | 4;
+}
+
+const { items, title, columns = 3 } = Astro.props;
+
+const gridCols: Record<number, string> = {
+  2: 'md:grid-cols-2',
+  3: 'md:grid-cols-2 lg:grid-cols-3',
+  4: 'md:grid-cols-2 lg:grid-cols-4',
+};
+
+const globeAccents: Record<string, string> = {
+  earth: 'border-ice-blue-500/30 hover:border-ice-blue-500/60',
+  atlas: 'border-aether-400/30 hover:border-aether-400/60',
+  akupara: 'border-aether-300/30 hover:border-aether-300/60',
+  wastes: 'border-ember-500/30 hover:border-ember-500/60',
+  cosmology: 'border-ice-blue-500/30 hover:border-ice-blue-500/60',
+};
+---
+
+{title && (
+  <h2 class="section-title">{title}</h2>
+)}
+
+<div class={`grid grid-cols-1 ${gridCols[columns]} gap-4`}>
+  {items.map((item) => {
+    const accent = globeAccents[item.globe || 'cosmology'] || globeAccents.cosmology;
+    return (
+      <a
+        href={item.href}
+        class={`card card-hover border ${accent} group block`}
+      >
+        {item.icon && (
+          <span class="text-2xl mb-3 block">{item.icon}</span>
+        )}
+        <h3 class="font-display text-parchment-100 text-lg group-hover:text-ice-blue-400 transition-colors mb-1">
+          {item.title}
+        </h3>
+        {item.subtitle && (
+          <p class="font-subheading text-parchment-300 text-sm italic mb-2">{item.subtitle}</p>
+        )}
+        {item.description && (
+          <p class="text-parchment-400 text-sm leading-relaxed">{item.description}</p>
+        )}
+      </a>
+    );
+  })}
+</div>

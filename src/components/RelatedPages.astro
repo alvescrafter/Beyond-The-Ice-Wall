@@ -1,0 +1,38 @@
+---
+export interface Props {
+  items: Array<{
+    label: string;
+    href?: string;
+    type?: 'creature' | 'people' | 'location' | 'mythology';
+  }>;
+  title?: string;
+}
+
+const { items, title = 'Related Pages' } = Astro.props;
+---
+
+{items.length > 0 && (
+  <div class="mt-8 pt-6 border-t border-navy-700/50">
+    <h3 class="font-display text-parchment-100 text-lg mb-4">{title}</h3>
+    <div class="flex flex-wrap gap-2">
+      {items.map((item) => (
+        <a
+          href={item.href || '#'}
+          class:list={[
+            'inline-flex items-center gap-1.5 px-3 py-1.5 text-sm rounded-md border transition-colors duration-200',
+            item.type === 'creature' ? 'text-ember-400 border-ember-500/30 hover:bg-ember-500/10' :
+            item.type === 'people' ? 'text-aether-300 border-aether-400/30 hover:bg-aether-400/10' :
+            item.type === 'mythology' ? 'text-parchment-300 border-parchment-400/30 hover:bg-parchment-400/10' :
+            'text-ice-blue-400 border-ice-blue-500/30 hover:bg-ice-blue-500/10',
+          ]}
+        >
+          {item.type === 'creature' && <span>🐾</span>}
+          {item.type === 'people' && <span>👥</span>}
+          {item.type === 'location' && <span>📍</span>}
+          {item.type === 'mythology' && <span>📜</span>}
+          <span>{item.label}</span>
+        </a>
+      ))}
+    </div>
+  </div>
+)}

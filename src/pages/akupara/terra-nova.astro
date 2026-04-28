@@ -1,0 +1,51 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Terra Nova — Legacy of the Suminites"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Terra Nova' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Terra Nova"
+    subtitle="Legacy of the Suminites"
+    quote="The new earth — where the last strongholds of Suminite civilization stand among ancient ruins."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Terra Nova, also known as the <strong>New Earth</strong>, is the legacy of the Suminites — the ancient
+      race of sentient mammal-like lizard creatures that once built the most advanced civilization on Gaia.
+      After the Great Dying scattered them across the three globes, many Suminites came to Terra Nova and
+      built it up.
+    </p>
+
+    <h2>The Suminite Ruins</h2>
+    <p>
+      The ancient ruins of their cathedrals, buildings, and infrastructure still stand here — one of the
+      <strong>last strongholds of Suminite culture</strong>. These ruins predate any human civilization and
+      represent technology and architecture that humans have never achieved. The Suminites were driven by
+      pleasure and carnal desire rather than religion, and their buildings reflect this — grand, opulent,
+      and designed for indulgence rather than worship.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Ancient ruins interspersed with wild nature</li>
+      <li><strong>Inhabitants:</strong> Remnants of the Suminite civilization</li>
+      <li><strong>Significance:</strong> One of the last places where Suminite culture survives</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+    { label: 'Xia', href: '/akupara/xia', type: 'location' },
+    { label: 'Greater Lamuria', href: '/akupara/greater-lamuria', type: 'location' },
+  ]} />
+</PageLayout>

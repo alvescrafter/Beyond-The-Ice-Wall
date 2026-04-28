@@ -1,0 +1,83 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+
+<PageLayout
+  title="Gaia — The Planetary Snowman"
+  globe="cosmology"
+  breadcrumbs={[{ label: 'Cosmology', href: '/cosmology' }, { label: 'Gaia' }]}
+  depthLevel={4}
+  depthLabel="Overview"
+>
+  <HeroSection
+    title="Gaia"
+    subtitle="The Planetary Snowman"
+    quote="Three globes stacked like a snowman, wrapped in an eggshell of infinite wastes."
+    globe="cosmology"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      In the world beyond the ice wall, the actual shape of the world is not a sphere. It's not a flat Earth. 
+      Instead, it is more of a <strong>snowman shape</strong> with planets stacked on top of each other, 
+      connected like a snowman. This entire structure is known as <strong>Gaia</strong> (or Gaya).
+    </p>
+    <p>
+      Earth — with all its seven continents and everything we know — sits on the top of the snowman where 
+      the head would be. Below Antarctica, beyond the ice wall, is the next planet: <strong>Atlas</strong>, 
+      the body of the snowman. And below Atlas, on its southern tip, is the biggest planettoid body: 
+      <strong>Akupara</strong>, the base.
+    </p>
+
+    <h2>The Three Globes</h2>
+    <p>
+      The three globes of Gaia are arranged vertically, each with its own characteristics:
+    </p>
+    <ul>
+      <li><strong>Earth</strong> — The top globe. Highest Aether density. Most "normal" reality. Our world as we know it.</li>
+      <li><strong>Atlas</strong> — The middle globe. Roughly twice the size of Earth. Moderate Aether. Strange creatures and cultures exist, but reality still holds.</li>
+      <li><strong>Akupara</strong> — The bottom globe. 6-7 times the size of Earth. Minimal Aether. Magic is free-flowing. Gods walk the land. Nothing makes sense.</li>
+    </ul>
+
+    <h2>Suns & Moons</h2>
+    <p>
+      Earth and Atlas are each orbited by their own unique suns. They have their own rotations. 
+      But Akupara is so massive that it requires <strong>two suns</strong> that rotate around it. 
+      The only planetary body with a moon is Earth — making our world unique in that regard.
+    </p>
+
+    <h2>The Eggshell Concept</h2>
+    <p>
+      The outer wastes beyond all the planets extend outward infinitely into flat planes that 
+      eventually warp back on themselves, creating an <strong>eggshell-like structure</strong> 
+      around the planets. The outer wastes are the eggshell, and Earth, Atlas, and Akupara are 
+      the yolk inside. The Aether that holds everything together acts as the egg whites.
+    </p>
+
+    <h2>Other Snowmen</h2>
+    <p>
+      There are said to be other planetary structures like this — other snowmen — out in the void 
+      beyond our Wastes. Other Gaias, other realities. But these remain unexplored and are not 
+      the focus of the known lore.
+    </p>
+
+    <h2>Size Comparison</h2>
+    <p>
+      To grasp the scale: Atlas is roughly <strong>twice the size of Earth</strong>, while Akupara 
+      is <strong>6 to 7 times the size of Earth</strong>. The Montaigne Ring — the barrier between 
+      Atlas and Akupara — is itself bigger than Australia. A single continent that looks small on 
+      the Akupara map is likely bigger than almost all of Earth's continents combined.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Aether & Azoth', href: '/cosmology/aether-azoth', type: 'location' },
+    { label: 'The Wastes', href: '/cosmology/the-wastes', type: 'location' },
+    { label: 'Atlas', href: '/atlas', type: 'location' },
+    { label: 'Akupara', href: '/akupara', type: 'location' },
+    { label: 'The Outer Wastes', href: '/outer-wastes', type: 'location' },
+  ]} />
+</PageLayout>

@@ -1,0 +1,58 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Norse Connections"
+  globe="mythology"
+  breadcrumbs={[{ label: 'Mythology', href: '/mythology' }, { label: 'Norse Connections' }]}
+  depthLevel={0}
+  depthLabel="All Globes"
+>
+  <HeroSection
+    title="Norse Connections"
+    subtitle="Mythology Made Real"
+    quote="Asgard, Valhalla, Yotenheimar, Niflheim — the Norse realms exist beyond the ice wall."
+    globe="wastes"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Beyond the Ice Wall lore is deeply intertwined with <strong>Norse mythology</strong>. The entire
+      northwest quadrant of the map is filled with Norse-inspired lands, creatures, and beings. What the
+      Norse people described as mythological realms may have been real places beyond the ice wall.
+    </p>
+
+    <h2>Norse Realms in the Lore</h2>
+    <ul>
+      <li><strong>Asgard</strong> — Where the gods live; inhabited by Hyperboreans and Subnosians</li>
+      <li><strong>Valhalla</strong> — The hall of dead warriors; Hyperborea's vanguard against Ragnarok</li>
+      <li><strong>Hyperborea</strong> — The blessed land between Asgard and Valhalla</li>
+      <li><strong>Yotenheimar</strong> — The land of the divine; reserved for titans and high deities</li>
+      <li><strong>Niflheim</strong> — A dark, freezing hellscape in the Montaigne Ring</li>
+    </ul>
+
+    <h2>Creatures of Norse Legend</h2>
+    <p>
+      The northwest quadrant is home to creatures straight from Norse myth: <strong>stone giants the size
+      of mountains, trolls, goblins, water serpents, and Cthulhu-like entities</strong>. Logic doesn't
+      exist here and meaning has no meaning. 300-foot-long walruses, people with no eyes or mouths, and
+      gargantuan mushroom forests fill the landscape.
+    </p>
+
+    <h2>Ragnarok</h2>
+    <p>
+      Valhalla has vowed to protect Hyperborea if <strong>Ragnarok</strong> — the end of everything —
+      ever happens. This is why Valhalla is called the Vanguard. The Norse belief in an apocalyptic battle
+      may be based on a real prophecy about the outer wastes.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Asgard & Valhalla', href: '/outer-wastes/asgard-valhalla', type: 'location' },
+    { label: 'Frozen Wastes', href: '/outer-wastes/frozen-wastes', type: 'location' },
+    { label: 'Mythology', href: '/mythology', type: 'location' },
+  ]} />
+</PageLayout>

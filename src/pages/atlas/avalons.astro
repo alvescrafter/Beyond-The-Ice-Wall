@@ -1,0 +1,68 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Avalons — Nexus of Fantasies"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'The Avalons' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="The Avalons"
+    subtitle="Nexus of Fantasies"
+    quote="Founded by the kingdom of Camelot — where dragons and knights still roam."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Avalons are twin land masses sitting side by side, nicknamed the <strong>Nexus of Fantasies</strong>.
+      According to the great histories of the world beyond the ice wall, these lands were founded by
+      <strong>Camelot</strong> — the original kingdom of Arthurian legend. When Camelot disappeared from
+      Earth, its people found the Avalons and settled there. Continental drift eventually separated the
+      islands from the ice wall, carrying them to their current position.
+    </p>
+
+    <h2>Peoples & Culture</h2>
+    <p>
+      The people of the Avalons are descendants of <strong>feudal European peoples</strong> who settled the
+      area long ago. They still live in a medieval fashion — with battles, armor, shields, and spears.
+      They haven't evolved technologically to the degree that Earth has, preferring their traditional ways.
+      Knights ride through misty valleys, and feudal lords hold court in stone castles.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      When the Avalons split from the ice wall, they were icy and frozen. As they drifted south, they
+      transformed into mossy, primeval landscapes that look like something from a storybook. Thick fog
+      clings to ancient trees. Steep waterfalls cascade into deep valleys. Misty skies cast everything
+      in an ethereal light. It is a medieval paradise — or perhaps a medieval dream.
+    </p>
+
+    <h2>Creatures of the Avalons</h2>
+    <ul>
+      <li><strong>Dragons</strong> — Massive beasts of fantastical proportions said to live in the trees and valleys</li>
+      <li><strong>Knights & Lords</strong> — The feudal descendants of Camelot who maintain their ancient ways</li>
+      <li><strong>Fantasy Beasts</strong> — Creatures that look as though they've stepped from the pages of legend</li>
+    </ul>
+
+    <h2>Arthornia</h2>
+    <p>
+      Below the Avalons lies <strong>Arthornia</strong>, another land said to be founded by figures from
+      old-world tales — specifically <strong>Merlin and King Arthur</strong>. Arthornia is home to massive
+      forests of giant proportions and deep rocky valleys. A race of Neanderthal-like natives lives in
+      these valleys in small huts. The full reaches of Arthornia are not fully known — there simply
+      aren't enough people to explore it all.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Thoth', href: '/atlas/thoth', type: 'location' },
+    { label: 'Men & Nevice', href: '/atlas/men-nevice', type: 'location' },
+    { label: 'Arthornia', href: '/atlas/arthornia', type: 'location' },
+  ]} />
+</PageLayout>

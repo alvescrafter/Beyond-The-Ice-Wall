@@ -1,0 +1,50 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Prester John"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'Prester John' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Prester John"
+    subtitle="The Legendary Christian King"
+    quote="A king of a Christian nation surrounded by heathens and monsters — his kingdom is Visania."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Prester John is a <strong>legendary Christian king</strong> from medieval European folklore. In the
+      Beyond the Ice Wall lore, he is real — and his kingdom is <strong>Visania</strong> in Akupara. He
+      rules a Christian nation surrounded by heathens, half-humans, and monsters.
+    </p>
+
+    <h2>The Kingdom of Visania</h2>
+    <p>
+      Visania is a land of wonders and horrors. It is home to <strong>Nubians, harpies, half-humans,
+      half-animals, and every type of mythical creature</strong> described in medieval bestiaries. Prester
+      John's kingdom is the only Christian stronghold in this land of wonders, making it both a beacon of
+      faith and a target for the surrounding creatures.
+    </p>
+
+    <h2>Real-World Legend</h2>
+    <p>
+      Prester John was a legendary figure in European folklore from the 12th through 17th centuries. He was
+      said to be a Christian king of a nation lost among Muslims and pagans in the East. Letters purportedly
+      from Prester John described a kingdom of marvels, monsters, and impossible creatures. In the lore,
+      these letters were real — describing Visania.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Visania', href: '/akupara/visania', type: 'location' },
+    { label: 'Harpies', href: '/bestiary/harpies', type: 'creature' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

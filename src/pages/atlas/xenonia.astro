@@ -1,0 +1,62 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Xenonia — Land of the Blemier"
+  globe="atlas"
+  breadcrumbs={[{ label: 'Atlas', href: '/atlas' }, { label: 'Xenonia' }]}
+  depthLevel={3}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="Xenonia"
+    subtitle="Land of the Blemier"
+    quote="Where Spath's decapitations created a new species — headless warriors with faces on their torsos."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Xenonia is a massive cluster of islands known far and wide for its wildlife that seeks to attack anything
+      that moves, as well as the strange inhabitants that live on the islands — the <strong>Blemier</strong>.
+      These beings don't have heads; their facial features are on their torsos. They are the most notable
+      and legendary creatures in the Beyond the Ice Wall fandom.
+    </p>
+
+    <h2>The Origin of the Blemier</h2>
+    <p>
+      The history of the Blemier begins in 1200 BC, when native peoples and explorers were fighting blood,
+      tooth, and nail across the islands. Tribesmen fought tribesmen, family fought family — <strong>no head
+      was safe from noose nor axe</strong>. Into this chaos came an enigmatic and powerful being known only
+      as <strong>Spath</strong>.
+    </p>
+    <p>
+      Spath attempted to rule Xenonia with an iron fist, bringing madness, torture, and decapitation to the
+      islands. Over decades and centuries of beheadings, Spath inadvertently <strong>created the Blemier
+      population</strong> — beings that evolved to not need heads, with their faces on their torsos instead.
+      They became strong, fast, muscular warriors with bone plates in their weak spots.
+    </p>
+    <p>
+      Eventually, Spath realized he had created something he couldn't control and fled in disgrace. The Blemier
+      then fought and defeated the remaining "head people," forcing them off the islands. In modern day, the
+      Blemier are peaceful and share cultures and customs with others. The islands of Xenonia are now a calm,
+      cultural paradise with beaches, deserts, and forests.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <ul>
+      <li><strong>Terrain:</strong> Beaches, deserts, forests — a cultural paradise in modern day</li>
+      <li><strong>Climate:</strong> Nice and temperate across the islands</li>
+      <li><strong>Inhabitants:</strong> The Blemier — headless sapient beings with faces on their torsos</li>
+    </ul>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Dishipasu', href: '/atlas/dishipasu', type: 'location' },
+    { label: 'Aten', href: '/atlas/aten', type: 'location' },
+    { label: 'Zura', href: '/atlas/zura', type: 'location' },
+  ]} />
+</PageLayout>

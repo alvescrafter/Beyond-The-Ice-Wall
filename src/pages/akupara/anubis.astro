@@ -1,0 +1,48 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Anubis — The Super Colony"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Anubis' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Anubis"
+    subtitle="The Super Colony"
+    quote="A safe haven near the Montaigne Ring — where the god of the underworld watches over the living."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Anubis is a <strong>super colony</strong> located near the Montaigne Ring in Akupara. Named after the
+      Egyptian god who guides souls to the underworld and controls who enters and exits, Anubis serves a
+      similar function — it is a gateway and safe haven for those seeking to cross the Montaigne Ring.
+    </p>
+
+    <h2>The Colony</h2>
+    <p>
+      Anubis is described as a <strong>super colony</strong> — a massive, organized settlement that serves
+      as a staging ground for expeditions into the Montaigne Ring. It is one of the few safe places near
+      the ring, providing shelter, supplies, and guides for those brave enough to attempt the crossing.
+    </p>
+
+    <h2>Egyptian Connection</h2>
+    <p>
+      In Egyptian mythology, Anubis is the god who guides souls to the underworld and weighs their hearts
+      against the feather of Ma'at. The Anubis of Akupara serves a similar role — it is the gateway between
+      the known world and the dangerous unknown of the Montaigne Ring and beyond.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Montaigne Ring', href: '/akupara/montaigne-ring', type: 'location' },
+    { label: 'Egyptian Connections', href: '/mythology/egyptian-connections', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>

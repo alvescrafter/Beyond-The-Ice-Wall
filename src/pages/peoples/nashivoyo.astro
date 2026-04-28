@@ -1,0 +1,49 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="The Nashivoyo"
+  globe="peoples"
+  breadcrumbs={[{ label: 'Peoples', href: '/peoples' }, { label: 'The Nashivoyo' }]}
+  depthLevel={2}
+  depthLabel="Atlas"
+>
+  <HeroSection
+    title="The Nashivoyo"
+    subtitle="Lizard Riders of Kerva-Kabola"
+    quote="A tribe of lizard-riding warriors who have mastered the giant reptiles of their homeland."
+    globe="atlas"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      The Nashivoyo are the <strong>human inhabitants of Kerva-Kabola</strong>, the Land of the Lizards in
+      Atlas. They have developed a unique culture centered around their relationship with the giant lizards
+      that dominate their continent. They are skilled riders, hunters, and survivalists.
+    </p>
+
+    <h2>Culture</h2>
+    <p>
+      The Nashivoyo have <strong>tamed and domesticated several species of giant lizard</strong>, using them
+      for transportation, hunting, and warfare. Their entire society revolves around these creatures — from
+      their architecture (built to accommodate both humans and lizards) to their religion (which reveres
+      the lizards as sacred beings).
+    </p>
+
+    <h2>Relationship with Lizards</h2>
+    <p>
+      Unlike the dinosaur-riders of Patacia, the Nashivoyo ride <strong>giant lizards</strong> — creatures
+      that are more agile and cunning than the armored sauropods of Patacia. The Nashivoyo have developed
+      a deep bond with their lizard companions, communicating through a complex system of clicks and whistles.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Kerva-Kabola', href: '/atlas/kerva-kabola', type: 'location' },
+    { label: 'Patacia', href: '/atlas/patacia', type: 'location' },
+    { label: 'Peoples', href: '/peoples', type: 'location' },
+  ]} />
+</PageLayout>

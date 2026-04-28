@@ -1,0 +1,51 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import HeroSection from '../../components/HeroSection.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+---
+<PageLayout
+  title="Eden — The Garden"
+  globe="akupara"
+  breadcrumbs={[{ label: 'Akupara', href: '/akupara' }, { label: 'Eden' }]}
+  depthLevel={1}
+  depthLabel="Akupara"
+>
+  <HeroSection
+    title="Eden"
+    subtitle="The Garden"
+    quote="A vestige of what the Garden of Eden once was — lush, beautiful, and untouched by sin."
+    globe="akupara"
+  />
+
+  <div class="prose-btiw">
+    <h2>Overview</h2>
+    <p>
+      Yes, <em>that</em> Eden. In the Beyond the Ice Wall lore, the Garden of Eden from the Bible is a real
+      place — and it exists here in Akupara. This continent is a <strong>vestige of what the Garden of Eden
+      once was</strong>. It's lush and beautiful, with plants, animals, rivers, streams, and mist — just as
+      described in the biblical account.
+    </p>
+
+    <h2>Geography & Environment</h2>
+    <p>
+      Eden is a paradise of natural beauty. Rivers of crystal-clear water flow through verdant valleys. Plants
+      grow in abundance. Animals live in harmony. The mist that rolls through the gardens gives everything an
+      ethereal, dreamlike quality. It is, by all accounts, the closest thing to paradise that exists in the
+      known world.
+    </p>
+
+    <h2>Significance</h2>
+    <p>
+      In the lore system, Eden represents the origin point of life — the place where it all began before
+      humanity was expelled. That it exists in Akupara, the planet with the least Aether (and therefore the
+      most magic and strangeness), suggests that the original Garden was always beyond the reach of ordinary
+      humans.
+    </p>
+  </div>
+
+  <RelatedPages items={[
+    { label: 'Amanra', href: '/akupara/amanra', type: 'location' },
+    { label: 'Shangri-La', href: '/akupara/shangri-la', type: 'location' },
+    { label: 'Akupara Overview', href: '/akupara', type: 'location' },
+  ]} />
+</PageLayout>
